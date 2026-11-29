@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan Soal ASAS Bahasa Indonesia Kelas IX</title>
+  <!-- Memuat Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Memuat Font Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+    }
+    /* Menghilangkan scrollbar berlebih namun tetap fungsional */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #ffffff;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #000000;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-white text-black min-h-screen flex flex-col justify-between antialiased selection:bg-black selection:text-white">
+
+  <!-- Bagian Atas / Header Minimalis -->
+  <header class="border-b-2 border-black bg-white sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div>
+        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight uppercase">ASAS Bahasa Indonesia Kelas IX</h1>
+        <p class="text-xs sm:text-sm font-medium text-neutral-700">Fase D • 40 Butir Soal Lengkap Sesuai Kisi-Kisi</p>
+      </div>
+
+      <!-- Panel Statistik Realtime (Terlihat saat Kuis Dimulai) -->
+      <div id="stats-bar" class="hidden flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm font-bold">
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white font-mono">
+          Waktu: <span id="stat-timer">02:15:00</span>
+        </div>
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white">
+          Soal: <span id="stat-current">1</span>/<span id="stat-total">40</span>
+        </div>
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white">
+          Benar/Salah: <span id="stat-correct">0</span>/<span id="stat-wrong">0</span>
+        </div>
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-black text-white">
+          Belum Dijawab: <span id="stat-unanswered">40</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-6 sm:py-10">
+
+    <!-- 1. WELCOME CARD (Halaman Pembuka & Ringkasan Materi) -->
+    <section id="welcome-screen" class="border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+      <div class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+        Selamat Datang di Ruang Latihan ASAS
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-4 leading-tight">
+        Persiapan Asesmen Sumatif Akhir Semester (ASAS) Bahasa Indonesia Kelas IX
+      </h2>
+      <p class="text-sm sm:text-base leading-relaxed mb-6 text-neutral-800">
+        Aplikasi latihan interaktif ini disusun secara sistematis berdasarkan kisi-kisi resmi ASAS Bahasa Indonesia Kelas IX (Fase D) sebanyak <strong>40 butir soal</strong>. Sebelum memulai latihan, silakan pelajari ringkasan materi pokok dan aturan pengerjaan di bawah ini.
+      </p>
+
+      <!-- Ringkasan Pembahasan Materi -->
+      <div class="mb-8">
+        <h3 class="text-base sm:text-lg font-bold border-b-2 border-black pb-2 mb-4 uppercase tracking-wide">
+          Pokok Bahasan Materi Ujian
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="border-2 border-black rounded-xl p-4 bg-white">
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">1. Teks Deskripsi (Soal 1–20, 31–33)</h4>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              Mengidentifikasi isi utama dan ide pokok/pendukung, memahami pelestarian ekosistem (hutan mangrove), hubungan sebab-akibat, kohesi dan koherensi paragraf, penggunaan sudut pandang orang pertama, konjungsi (penambahan, pertentangan, kausalitas), sistem kekerabatan matrilineal, serta mengubah infografik menjadi deskripsi.
+            </p>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4 bg-white">
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">2. Teks Prosedur & Media Visual (Soal 21–25, 34, 38–39)</h4>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              Mengubah kutipan cerpen menjadi langkah prosedur yang runtut, menerapkan ejaan baku kata serapan (<em>komputer</em>), mengevaluasi prosedur peminjaman buku dan pengelolaan Taman Bacaan Masyarakat (TBM), ciri kebahasaan (kata kerja imperatif), serta merancang poster persuasif yang tepat sasaran.
+            </p>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4 bg-white">
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">3. Teks Rekon Faktual & Literasi Digital (Soal 26–30, 36–37, 40)</h4>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              Memahami struktur teks rekon faktual (orientasi, urutan peristiwa kronologis, reorientasi), menafsirkan diagram alir pengiriman surel (<em>email</em>), membedakan fakta, opini, dan asumsi secara cermat, menarik simpulan aplikatif, serta memahami kosakata media sosial (unggah ulang / <em>repost</em>).
+            </p>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4 bg-white">
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">4. Wawancara & Penulisan Esai (Soal 35)</h4>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              Merancang tahapan pengumpulan informasi melalui kegiatan wawancara dengan narasumber relawan secara objektif, mencatat hasil wawancara secara akurat, dan mengolahnya menjadi kerangka esai kesukarelawanan yang padu.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aturan Pengerjaan -->
+      <div class="border-2 border-black rounded-xl p-4 sm:p-5 mb-8 bg-neutral-50">
+        <h3 class="text-sm sm:text-base font-bold uppercase mb-2">Aturan Pengerjaan Soal:</h3>
+        <ul class="list-disc list-inside text-xs sm:text-sm space-y-1.5 text-neutral-900">
+          <li><strong>Waktu Ujian:</strong> Total waktu pengerjaan adalah <strong>2 jam 15 menit (135 menit)</strong>. Jika waktu habis, latihan akan otomatis selesai dan diarahkan ke halaman Rekapitulasi Hasil.</li>
+          <li><strong>Nomor 1–30:</strong> Pilihan Ganda Biasa (klik 1 jawaban paling tepat, popup hasil langsung muncul).</li>
+          <li><strong>Nomor 31–35:</strong> Pilihan Ganda Kompleks (pilih 2 atau 3 pernyataan benar sesuai petunjuk; popup hasil langsung muncul setelah jumlah pilihan terpenuhi).</li>
+          <li><strong>Nomor 36–40:</strong> Benar/Salah per Pernyataan (tentukan Benar atau Salah pada ketiga pernyataan; popup hasil langsung muncul setelah ketiga pernyataan terisi).</li>
+          <li><strong>Kunci Jawaban Permanen:</strong> Begitu jawaban selesai dipilih dan popup muncul, jawaban langsung dikunci permanen. Anda <strong>tidak dapat mengubah jawaban</strong> ataupun <strong>kembali ke soal yang sudah dijawab</strong>.</li>
+          <li>Anda hanya dapat berpindah ke soal lain apabila soal tersebut <strong>belum dijawab</strong>.</li>
+        </ul>
+      </div>
+
+      <button id="btn-start" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+        Mulai Mengerjakan 40 Soal →
+      </button>
+    </section>
+
+    <!-- 2. AREA SOAL KUIS -->
+    <section id="quiz-screen" class="hidden">
+      <!-- Navigasi Nomor Soal (Hanya untuk berpindah ke soal yang BELUM dijawab) -->
+      <div class="mb-6 border-2 border-black rounded-xl p-4 bg-white">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider">Navigasi Nomor Soal (Hanya Soal Belum Dijawab yang Dapat Dibuka)</span>
+          <span class="text-xs text-neutral-600 hidden sm:inline">Kotak Hitam = Sudah Terkunci</span>
+        </div>
+        <div id="question-nav-grid" class="grid grid-cols-8 sm:grid-cols-10 md:grid-cols-20 gap-1.5">
+          <!-- Tombol nomor 1 - 40 akan dirender via JS -->
+        </div>
+      </div>
+
+      <!-- Kartu Soal Utama -->
+      <div class="border-2 border-black rounded-2xl p-6 sm:p-8 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+        <!-- Label Metadata Soal -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-black">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="q-number-badge" class="bg-black text-white text-xs sm:text-sm font-extrabold px-3 py-1 rounded-lg">
+              Soal 1
+            </span>
+            <span id="q-type-badge" class="border-2 border-black text-xs font-bold px-3 py-1 rounded-lg">
+              Pilihan Ganda
+            </span>
+          </div>
+          <span id="q-topic-badge" class="text-xs font-semibold text-neutral-700">
+            Materi: Teks Deskripsi
+          </span>
+        </div>
+
+        <!-- Kutipan / Stimulus Bacaan (Jika ada) -->
+        <div id="q-stimulus-box" class="hidden mb-5 p-4 border-l-4 border-black bg-neutral-100 rounded-r-xl text-sm sm:text-base leading-relaxed whitespace-pre-line">
+        </div>
+
+        <!-- Pertanyaan -->
+        <h2 id="q-prompt" class="text-base sm:text-lg font-bold leading-relaxed mb-6">
+          Memuat pertanyaan...
+        </h2>
+
+        <!-- Wadah Opsi Jawaban -->
+        <div id="options-container" class="space-y-3 mb-8">
+          <!-- Opsi dirender dinamis sesuai tipe soal -->
+        </div>
+
+        <!-- Tombol Aksi Bawah -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-4 border-t-2 border-black">
+          <button id="btn-prev-unanswered" type="button" class="px-5 py-3 border-2 border-black rounded-xl font-bold text-xs sm:text-sm bg-white text-black hover:bg-black hover:text-white disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer">
+            ← Soal Sebelumnya (Belum Dijawab)
+          </button>
+
+          <button id="btn-next-unanswered" type="button" class="px-5 py-3 border-2 border-black rounded-xl font-bold text-xs sm:text-sm bg-white text-black hover:bg-black hover:text-white disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer">
+            Lewati ke Soal Berikutnya →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HALAMAN HASIL AKHIR (Setelah 40 Soal Terjawab) -->
+    <section id="result-screen" class="hidden border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+      <div class="text-center max-w-xl mx-auto">
+        <div class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+          Latihan Selesai
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">Rekapitulasi Hasil ASAS Bahasa Indonesia</h2>
+        <p class="text-sm sm:text-base text-neutral-700 mb-8">
+          Anda telah menyelesaikan seluruh 40 butir soal sesuai kisi-kisi ASAS Kelas IX. Berikut adalah rincian pencapaian Anda:
+        </p>
+
+        <div class="grid grid-cols-3 gap-3 sm:gap-4 mb-8">
+          <div class="border-2 border-black rounded-xl p-4">
+            <div class="text-xs font-bold uppercase mb-1">Total Soal</div>
+            <div class="text-2xl sm:text-3xl font-extrabold">40</div>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4">
+            <div class="text-xs font-bold uppercase mb-1">Benar</div>
+            <div id="final-correct" class="text-2xl sm:text-3xl font-extrabold">0</div>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4">
+            <div class="text-xs font-bold uppercase mb-1">Salah</div>
+            <div id="final-wrong" class="text-2xl sm:text-3xl font-extrabold">0</div>
+          </div>
+        </div>
+
+        <div class="border-2 border-black rounded-xl p-5 mb-8 bg-neutral-50">
+          <div class="text-xs font-bold uppercase tracking-wider mb-1">Nilai Akhir Anda</div>
+          <div id="final-score" class="text-4xl sm:text-5xl font-extrabold">0</div>
+        </div>
+
+        <button id="btn-restart" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+          Ulangi Latihan dari Awal
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- POPUP MODAL (Merah untuk Jawaban Salah, Hijau untuk Jawaban Benar, Hitam-Putih untuk Peringatan Validasi) -->
+  <div id="feedback-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-[1px]">
+    <div id="modal-card" class="w-full max-w-lg rounded-2xl border-4 p-6 sm:p-7 shadow-2xl transition-all">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span id="modal-badge" class="px-3 py-1 rounded-lg text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+          STATUS
+        </span>
+      </div>
+      <h3 id="modal-title" class="text-xl sm:text-2xl font-extrabold mb-3">
+        Judul Popup
+      </h3>
+      <div id="modal-body" class="text-sm sm:text-base leading-relaxed mb-6 space-y-2">
+        Penjelasan jawaban...
+      </div>
+      <button id="btn-modal-continue" type="button" class="w-full py-3.5 px-6 rounded-xl font-bold text-sm sm:text-base cursor-pointer transition-opacity hover:opacity-90">
+        Lanjutkan
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer Minimalis -->
+  <footer class="border-t-2 border-black py-4 px-4 text-center text-xs font-medium text-neutral-700 bg-white">
+    Latihan Soal ASAS Bahasa Indonesia Kelas IX (Fase D) • Disusun Sesuai Kisi-Kisi Resmi
+  </footer>
+
+  <!-- Skrip Logika Aplikasi & Bank 40 Soal -->
+  <script>
+    /**
+     * Bank Data 40 Soal ASAS Bahasa Indonesia Kelas IX
+     * Tipe soal:
+     * - 'single': Pilihan Ganda Biasa (Nomor 1 - 30)
+     * - 'complex': Pilihan Ganda Kompleks dengan jumlah pilihan wajib (Nomor 31 - 35)
+     * - 'tf': Benar / Salah per pernyataan (Nomor 36 - 40)
+     */
+    const questionsData = [
+      // ================= NOMOR 1 - 30: PILIHAN GANDA BIASA =================
+      {
+        number: 1,
+        type: 'single',
+        topic: 'Teks Deskripsi: Isi Utama',
+        stimulus: '“Hutan mangrove di pesisir utara membentang hijau bagai permadani raksasa. Akar-akar tunjangnya yang kokoh mencengkeram lumpur, menjadi rumah bagi kepiting bakau, udang, dan aneka burung air.”',
+        prompt: 'Isi utama kutipan teks deskripsi tersebut adalah ....',
+        options: [
+          'Cara menanam pohon mangrove di wilayah pesisir',
+          'Keindahan dan peran ekosistem hutan mangrove',
+          'Jenis-jenis kepiting yang hidup di daerah berlumpur',
+          'Ancaman kerusakan hutan di pesisir utara'
+        ],
+        correctIndex: 1,
+        explanation: 'Teks tersebut menggambarkan tampilan visual hutan mangrove (membentang hijau, akar kokoh) sekaligus perannya sebagai habitat satwa pesisir.'
+      },
+      {
+        number: 2,
+        type: 'single',
+        topic: 'Teks Deskripsi: Pelestarian',
+        stimulus: 'Berdasarkan teks deskripsi ekosistem pesisir, akar mangrove yang rapat berfungsi memecah gelombang laut sehingga mencegah pengikisan daratan (abrasi).',
+        prompt: 'Penerapan informasi teks tersebut dalam tindakan pelestarian mangrove yang paling tepat adalah ....',
+        options: [
+          'Menebang pohon mangrove tua untuk dijadikan kayu bakar',
+          'Mengubah seluruh lahan mangrove menjadi tambak udang modern',
+          'Melakukan penanaman kembali bibit mangrove di area pesisir yang gundul',
+          'Membuang limbah rumah tangga ke area berlumpur di sekitar bakau'
+        ],
+        correctIndex: 2,
+        explanation: 'Penanaman kembali (reboisasi) bibit mangrove merupakan tindakan pelestarian langsung untuk menjaga fungsi penahan abrasi.'
+      },
+      {
+        number: 3,
+        type: 'single',
+        topic: 'Teks Deskripsi: Sebab-Akibat',
+        stimulus: '',
+        prompt: 'Berdasarkan hubungan sebab-akibat, alasan utama kerusakan hutan mangrove perlu segera diperhatikan oleh masyarakat adalah ....',
+        options: [
+          'Karena pohon mangrove memiliki harga jual kayu yang sangat mahal',
+          'Karena rusaknya mangrove menyebabkan abrasi pantai dan hilangnya habitat biota laut',
+          'Karena hutan mangrove menghalangi pemandangan laut lepas dari permukiman',
+          'Karena lumpur di sekitar hutan mangrove sulit dibersihkan oleh warga'
+        ],
+        correctIndex: 1,
+        explanation: 'Kerusakan hutan mangrove (sebab) berdampak langsung pada erosi pantai dan rusaknya tempat hidup biota laut (akibat).'
+      },
+      {
+        number: 4,
+        type: 'single',
+        topic: 'Teks Deskripsi: Evaluasi Pernyataan',
+        stimulus: '“Selain mencegah intrusi air laut ke daratan, hutan mangrove mampu menyerap emisi karbon hingga lima kali lebih banyak dibandingkan hutan daratan biasa.”',
+        prompt: 'Evaluasi pernyataan yang paling tepat mengenai nilai hutan mangrove berdasarkan isi teks adalah ....',
+        options: [
+          'Hutan mangrove tidak memiliki manfaat bagi kualitas udara di sekitarnya',
+          'Hutan daratan biasa jauh lebih efektif menyerap karbon daripada hutan mangrove',
+          'Hutan mangrove memiliki nilai ekologis yang sangat tinggi bagi mitigasi perubahan iklim',
+          'Intrusi air laut hanya dapat dicegah dengan membangun tanggul beton di pantai'
+        ],
+        correctIndex: 2,
+        explanation: 'Kemampuan menyerap karbon lima kali lipat dan mencegah intrusi air laut membuktikan tingginya nilai ekologis hutan mangrove.'
+      },
+      {
+        number: 5,
+        type: 'single',
+        topic: 'Teks Deskripsi: Pengembangan Paragraf',
+        stimulus: 'Paragraf awal sebuah teks mendeskripsikan suasana pagi di kawasan ekowisata mangrove yang sejuk dan asri.',
+        prompt: 'Paragraf tambahan yang paling tepat untuk memperkaya deskripsi dan tetap relevan dengan topik adalah ....',
+        options: [
+          'Sejarah berdirinya kerajaan maritim di Nusantara pada abad ke-14',
+          'Rincian suara kicauan burung, gemerisik daun bakau tertiup angin, dan jembatan kayu yang membelah hutan',
+          'Cara mengolah buah mangrove menjadi sirup dan dodol kemasan siap jual',
+          'Daftar harga tiket pesawat dari ibu kota menuju kota pesisir tersebut'
+        ],
+        correctIndex: 1,
+        explanation: 'Rincian citraan pendengaran (suara burung, gemerisik daun) dan penglihatan (jembatan kayu) selaras dengan deskripsi suasana pagi.'
+      },
+      {
+        number: 6,
+        type: 'single',
+        topic: 'Ide Pokok Paragraf',
+        stimulus: '“Perpustakaan sekolah kami dirancang sangat nyaman untuk kegiatan literasi. Ruangannya berpendingin udara dengan pencahayaan lampu yang hangat. Di sudut ruangan tersedia sofa empuk dan karpet bersih bagi siswa yang ingin membaca santai.”',
+        prompt: 'Ide pokok paragraf tersebut adalah ....',
+        options: [
+          'Jenis-jenis buku fiksi di perpustakaan sekolah',
+          'Kenyamanan ruang perpustakaan sekolah untuk kegiatan literasi',
+          'Tata tertib meminjam buku di perpustakaan sekolah',
+          'Fasilitas pendingin ruangan di seluruh gedung sekolah'
+        ],
+        correctIndex: 1,
+        explanation: 'Paragraf bersifat deduktif; kalimat pertama memuat ide pokok mengenai kenyamanan ruang perpustakaan untuk literasi.'
+      },
+      {
+        number: 7,
+        type: 'single',
+        topic: 'Ide Pendukung',
+        stimulus: 'Ide pokok: “Koleksi bahan bacaan di perpustakaan sekolah sangat beragam.”',
+        prompt: 'Kalimat pendukung yang paling sesuai dengan ide pokok tersebut adalah ....',
+        options: [
+          'Petugas perpustakaan selalu datang tepat pukul tujuh pagi.',
+          'Tersedia ribuan buku mulai dari fiksi remaja, ensiklopedia sains, hingga majalah edukasi.',
+          'Siswa dilarang membawa makanan dan minuman ke dalam ruang baca.',
+          'Dinding perpustakaan dicat menggunakan warna biru muda yang menenangkan.'
+        ],
+        correctIndex: 1,
+        explanation: 'Kalimat tersebut merinci ragam koleksi bacaan (fiksi, ensiklopedia, majalah) yang mendukung ide pokok.'
+      },
+      {
+        number: 8,
+        type: 'single',
+        topic: 'Ide Pokok dan Ide Pendukung',
+        stimulus: 'Perhatikan empat pernyataan berikut:\n(1) Taman baca memiliki area diskusi terbuka.\n(2) Tersedia meja kayu panjang dan bangku taman di bawah pohon rindang.\n(3) Papan tulis kecil disediakan untuk mencatat hasil diskusi kelompok.\n(4) Akses internet nirkabel gratis memudahkan pengunjung mencari referensi.',
+        prompt: 'Pengelompokan ide pokok dan ide pendukung yang tepat adalah ....',
+        options: [
+          'Ide pokok: (2); Ide pendukung: (1), (3), dan (4)',
+          'Ide pokok: (1); Ide pendukung: (2), (3), dan (4)',
+          'Ide pokok: (4); Ide pendukung: (1), (2), dan (3)',
+          'Ide pokok: (3); Ide pendukung: (1), (2), dan (4)'
+        ],
+        correctIndex: 1,
+        explanation: 'Pernyataan (1) bersifat umum (area diskusi terbuka), sedangkan pernyataan (2), (3), dan (4) merinci fasilitas penunjangnya.'
+      },
+      {
+        number: 9,
+        type: 'single',
+        topic: 'Mengembangkan Paragraf Deskripsi',
+        stimulus: 'Ide pokok: “Taman sekolah tampak asri dengan aneka tanaman hias.”',
+        prompt: 'Kalimat pendukung yang sesuai untuk mengembangkan ide pokok taman sekolah tersebut adalah ....',
+        options: [
+          'Banyak siswa membeli jajanan sehat di kantin saat jam istirahat.',
+          'Bunga mawar merah, melati putih, dan pucuk merah tertata rapi di sepanjang jalan setapak.',
+          'Ruang guru terletak tepat di sebelah utara lapangan upacara bendera.',
+          'Kepala sekolah menyampaikan amanat tentang kedisiplinan setiap hari Senin.'
+        ],
+        correctIndex: 1,
+        explanation: 'Kalimat tersebut mendeskripsikan jenis dan penataan tanaman hias secara visual sehingga mendukung keasrian taman.'
+      },
+      {
+        number: 10,
+        type: 'single',
+        topic: 'Kohesi dan Koherensi',
+        stimulus: 'Perhatikan kalimat-kalimat acak berikut:\n(1) Di bagian tengah kolam, terdapat air mancur kecil yang gemericiknya menenangkan.\n(2) Sekolahku memiliki sebuah kolam ikan minimalis di depan ruang perpustakaan.\n(3) Ikan-ikan koi berwarna jingga dan putih tampak berenang lincah di dalamnya.\n(4) Kolam tersebut dikelilingi batu alam berwarna hitam yang tertata rapi.',
+        prompt: 'Urutan kalimat agar menjadi paragraf deskripsi yang padu adalah ....',
+        options: [
+          '(2) – (4) – (1) – (3)',
+          '(2) – (3) – (4) – (1)',
+          '(4) – (2) – (1) – (3)',
+          '(1) – (2) – (3) – (4)'
+        ],
+        correctIndex: 0,
+        explanation: 'Dimulai dengan pengenalan objek kolam (2), bagian tepi kolam (4), bagian tengah kolam (1), lalu isi di dalam kolam (3).'
+      },
+      {
+        number: 11,
+        type: 'single',
+        topic: 'Ide Pokok Teks Deskripsi',
+        stimulus: '“Saat berkumpul di ruang keluarga, suasana hangat begitu terasa. Ayah bercerita tentang masa kecilnya, ibu menyuguhkan teh hangat dan pisang goreng, sementara adik-adik tertawa riang mendengarkan kisah ayah. Kebersamaan sederhana ini selalu mempererat keakraban keluarga kami.”',
+        prompt: 'Ide pokok paragraf tersebut adalah ....',
+        options: [
+          'Resep membuat pisang goreng renyah buatan ibu',
+          'Kisah masa kecil ayah di kampung halaman',
+          'Kehangatan dan keakraban saat keluarga berkumpul',
+          'Kegiatan bermain adik-adik di ruang keluarga'
+        ],
+        correctIndex: 2,
+        explanation: 'Kalimat pertama dan kalimat penegas di akhir paragraf menyimpulkan inti tentang kehangatan dan keakraban keluarga.'
+      },
+      {
+        number: 12,
+        type: 'single',
+        topic: 'Makna Kata dalam Konteks',
+        stimulus: '“Acara reuni keluarga besar tahun ini berlangsung sangat semarak dengan hadirnya seluruh kerabat dari berbagai kota.”',
+        prompt: 'Makna kata “semarak” berdasarkan konteks kalimat tersebut adalah ....',
+        options: [
+          'Hening dan khidmat',
+          'Meriah dan ramai',
+          'Singkat dan sederhana',
+          'Mewah dan mahal'
+        ],
+        correctIndex: 1,
+        explanation: 'Dalam konteks perayaan atau pertemuan keluarga besar, kata “semarak” bermakna meriah, ramai, dan penuh sukacita.'
+      },
+      {
+        number: 13,
+        type: 'single',
+        topic: 'Menilai Isi Paragraf',
+        stimulus: '“Kue bolu pandan buatan nenek baru saja keluar dari panggangan. Warnanya hijau lembut, teksturnya empuk saat ditekan, dan aroma daun pandan aslinya langsung memenuhi seisi dapur.”',
+        prompt: 'Tanggapan evaluatif yang paling tepat mengenai unsur deskripsi dalam paragraf tersebut adalah ....',
+        options: [
+          'Paragraf kurang efektif karena tidak mencantumkan harga bahan baku kue',
+          'Paragraf sudah efektif karena melibatkan citraan penglihatan, perabaan, dan penciuman',
+          'Paragraf hanya menonjolkan citraan pendengaran saja',
+          'Paragraf termasuk teks prosedur karena menjelaskan langkah memanggang kue'
+        ],
+        correctIndex: 1,
+        explanation: 'Warna hijau lembut (penglihatan), tekstur empuk saat ditekan (perabaan), dan aroma pandan (penciuman) menghidupkan deskripsi.'
+      },
+      {
+        number: 14,
+        type: 'single',
+        topic: 'Sudut Pandang Orang Pertama',
+        stimulus: '',
+        prompt: 'Kalimat deskripsi acara keluarga berikut yang menggunakan sudut pandang orang pertama adalah ....',
+        options: [
+          'Rina tampak sibuk membantu ibunya menata piring di meja makan.',
+          'Mereka semua tersenyum bahagia saat sesi foto keluarga dimulai.',
+          'Aku merasa sangat terharu melihat kakek dan nenek tersenyum lebar di tengah anak cucunya.',
+          'Para tamu undangan mulai berdatangan sejak pukul sembilan pagi.'
+        ],
+        correctIndex: 2,
+        explanation: 'Penggunaan kata ganti orang pertama tunggal “aku” menunjukkan sudut pandang orang pertama.'
+      },
+      {
+        number: 15,
+        type: 'single',
+        topic: 'Keruntutan Teks Deskripsi',
+        stimulus: 'Perhatikan kalimat-kalimat berikut:\n(1) Setibanya di halaman rumah nenek, aku langsung mencium aroma masakan khas kampung.\n(2) Liburan akhir tahun ini, aku dan orang tuaku pulang ke kampung halaman di Bukittinggi.\n(3) Di teras rumah kayu itu, nenek sudah berdiri menyambut kedatangan kami dengan pelukan hangat.\n(4) Perjalanan darat selama tiga jam terasa tidak melelahkan karena pemandangan sawah yang hijau.',
+        prompt: 'Susunan kalimat agar menjadi teks deskripsi yang runtut dengan sudut pandang orang pertama adalah ....',
+        options: [
+          '(2) – (4) – (1) – (3)',
+          '(2) – (1) – (3) – (4)',
+          '(1) – (2) – (4) – (3)',
+          '(4) – (2) – (1) – (3)'
+        ],
+        correctIndex: 0,
+        explanation: 'Alur kronologis dimulai dari keberangkatan (2), suasana perjalanan (4), tiba di halaman rumah (1), lalu disambut nenek di teras (3).'
+      },
+      {
+        number: 16,
+        type: 'single',
+        topic: 'Konjungsi',
+        stimulus: '“Rumah adat ini memiliki ukiran kayu yang sangat rumit. Selain itu, bangunan ini tahan terhadap guncangan gempa karena konstruksi tiangnya tidak ditanam ke tanah, melainkan bertumpu pada batu datar.”',
+        prompt: 'Fungsi konjungsi “selain itu” dan “karena” dalam kutipan tersebut secara berurutan adalah ....',
+        options: [
+          'Menyatakan pertentangan dan tujuan',
+          'Menyatakan penambahan informasi dan hubungan sebab-akibat',
+          'Menyatakan pilihan dan urutan waktu',
+          'Menyatakan perbandingan dan syarat'
+        ],
+        correctIndex: 1,
+        explanation: '“Selain itu” berfungsi menambah informasi keunggulan rumah adat (aditif), sedangkan “karena” menjelaskan alasan ketahanan gempa (kausalitas).'
+      },
+      {
+        number: 17,
+        type: 'single',
+        topic: 'Matrilineal',
+        stimulus: 'Dalam teks deskripsi budaya Minangkabau, disebutkan bahwa masyarakatnya menganut sistem kekerabatan matrilineal.',
+        prompt: 'Konsep sistem kekerabatan matrilineal berarti ....',
+        options: [
+          'Garis keturunan dan pewarisan harta pusaka ditarik berdasarkan garis ayah',
+          'Garis keturunan dan pewarisan harta pusaka tinggi ditarik berdasarkan garis ibu',
+          'Kepemimpinan adat sepenuhnya dipegang oleh anak laki-laki tertua',
+          'Setiap keluarga wajib tinggal di rumah yang terpisah dari kerabat ibu'
+        ],
+        correctIndex: 1,
+        explanation: 'Matrilineal adalah sistem kekerabatan yang menarik garis keturunan serta pewarisan harta pusaka tinggi dari pihak ibu.'
+      },
+      {
+        number: 18,
+        type: 'single',
+        topic: 'Koherensi Paragraf',
+        stimulus: 'Perhatikan paragraf deskripsi pantai berikut:\n(1) Pantai Tanjung Tinggi memiliki hamparan pasir putih yang lembut.\n(2) Batu-batu granit raksasa berdiri megah di tepi perairan yang jernih.\n(3) Harga tiket masuk ke kebun binatang kota mengalami kenaikan saat akhir pekan.\n(4) Air lautnya yang berwarna biru kehijauan tampak berkilau diterpa sinar matahari.',
+        prompt: 'Kalimat yang tidak koheren dalam paragraf deskripsi tersebut ditunjukkan oleh nomor ....',
+        options: [
+          '(1)',
+          '(2)',
+          '(3)',
+          '(4)'
+        ],
+        correctIndex: 2,
+        explanation: 'Kalimat (3) membahas harga tiket kebun binatang kota yang tidak berkaitan dengan deskripsi keindahan Pantai Tanjung Tinggi.'
+      },
+      {
+        number: 19,
+        type: 'single',
+        topic: 'Ketepatan Konjungsi',
+        stimulus: '“Perjalanan menuju puncak bukit itu cukup terjal dan melelahkan, ... pemandangan lembah hijau di atas sana membayar lunas rasa lelah kami.”',
+        prompt: 'Konjungsi pertentangan yang paling tepat untuk melengkapi kalimat deskripsi tersebut adalah ....',
+        options: [
+          'sehingga',
+          'tetapi',
+          'melainkan',
+          'sebab'
+        ],
+        correctIndex: 1,
+        explanation: 'Konjungsi intrakalimat “tetapi” digunakan setelah tanda koma untuk mempertentangkan dua klausa yang berlawanan.'
+      },
+      {
+        number: 20,
+        type: 'single',
+        topic: 'Infografik/Deskripsi Visual',
+        stimulus: 'Data visual infografik Rumah Gadang:\n• Atap: melengkung runcing menyerupai tanduk kerbau (gonjong)\n• Dinding: papan kayu penuh ukiran motif flora dan fauna\n• Bentuk bangunan: rumah panggung dengan kolong tinggi',
+        prompt: 'Paragraf deskripsi yang paling tepat berdasarkan informasi visual tersebut adalah ....',
+        options: [
+          'Rumah Gadang adalah rumah adat yang hanya boleh dimasuki oleh pemimpin adat saat upacara besar.',
+          'Rumah Gadang memiliki ciri khas atap gonjong yang melengkung runcing bak tanduk kerbau. Bangunan ini berbentuk rumah panggung berkolong tinggi dengan dinding kayu berukir motif flora dan fauna.',
+          'Proses pembangunan Rumah Gadang memakan waktu bertahun-tahun karena harus mencari kayu terbaik di hutan.',
+          'Seluruh daerah di Pulau Sumatra memiliki bentuk atap rumah adat yang sama persis dengan tanduk kerbau.'
+        ],
+        correctIndex: 1,
+        explanation: 'Paragraf tersebut menyajikan seluruh detail visual dari infografik (atap gonjong, rumah panggung berkolong tinggi, dinding ukir) secara deskriptif.'
+      },
+      {
+        number: 21,
+        type: 'single',
+        topic: 'Cerpen Menjadi Prosedur',
+        stimulus: '“Ibu menggeprek dua ruas jahe yang sudah dicuci bersih, lalu memasukkannya ke dalam panci berisi air mendidih. Setelah air berubah warna dan harum, ibu menambahkan gula merah sisir dan mengaduknya hingga larut sebelum menuangkannya ke gelas.”',
+        prompt: 'Urutan langkah teks prosedur membuat minuman jahe berdasarkan petikan cerpen tersebut adalah ....',
+        options: [
+          '(1) Tuang ke gelas (2) Rebus air (3) Geprek jahe (4) Masukkan gula merah',
+          '(1) Cuci bersih dan geprek dua ruas jahe (2) Masukkan jahe ke dalam air mendidih (3) Tambahkan gula merah sisir dan aduk hingga larut (4) Tuang minuman ke dalam gelas',
+          '(1) Larutkan gula merah (2) Cuci jahe (3) Sajikan di gelas (4) Didihkan air',
+          '(1) Siapkan gelas saji (2) Geprek gula merah (3) Rebus jahe hingga kering (4) Saring airnya'
+        ],
+        correctIndex: 1,
+        explanation: 'Urutan tindakan tokoh ibu dikonversi menjadi kalimat perintah (imperatif) yang runtut sesuai kronologi.'
+      },
+      {
+        number: 22,
+        type: 'single',
+        topic: 'Kosakata Serapan',
+        stimulus: '“Katalog buku digital di perpustakaan kini dapat diakses siswa melalui perangkat ... yang tersedia di ruang baca.”',
+        prompt: 'Penulisan ejaan baku kata serapan untuk melengkapi kalimat tersebut adalah ....',
+        options: [
+          'computer',
+          'kompiuter',
+          'komputer',
+          'komputir'
+        ],
+        correctIndex: 2,
+        explanation: 'Sesuai kaidah penyerapan bahasa Inggris ke bahasa Indonesia dalam EYD V/KBBI, kata “computer” diserap secara baku menjadi “komputer”.'
+      },
+      {
+        number: 23,
+        type: 'single',
+        topic: 'Prosedur Pendirian TBM',
+        stimulus: 'Sebuah Taman Bacaan Masyarakat (TBM) mengalami masalah rendahnya jumlah pengunjung remaja. Hasil evaluasi menunjukkan koleksi bukunya didominasi buku pelajaran lama dan jam bukanya hanya pada pagi hari saat jam sekolah.',
+        prompt: 'Tindakan perbaikan yang paling tepat berdasarkan hasil evaluasi tersebut adalah ....',
+        options: [
+          'Menutup TBM secara permanen karena remaja dianggap tidak gemar membaca',
+          'Menambah koleksi novel remaja serta buku populer dan menyesuaikan jam buka pada sore hari serta akhir pekan',
+          'Mewajibkan seluruh warga membayar denda apabila tidak berkunjung ke TBM',
+          'Mengubah ruangan TBM menjadi gudang penyimpanan arsip kelurahan'
+        ],
+        correctIndex: 1,
+        explanation: 'Solusi tersebut langsung menjawab akar masalah hasil evaluasi: pembaruan koleksi sesuai minat remaja dan penyesuaian jam operasional.'
+      },
+      {
+        number: 24,
+        type: 'single',
+        topic: 'Prosedur Peminjaman Buku',
+        stimulus: 'Langkah peminjaman buku di perpustakaan:\n(1) Pemustaka mencari buku melalui katalog atau rak.\n(2) Pemustaka membawa buku dan kartu anggota ke meja sirkulasi.\n(3) ...\n(4) Pemustaka menerima buku beserta bukti tanggal pengembalian.',
+        prompt: 'Langkah yang paling tepat untuk mengisi bagian (3) agar prosedur peminjaman tertib dan efektif adalah ....',
+        options: [
+          'Pemustaka langsung membawa pulang buku tanpa melapor kepada petugas',
+          'Petugas memindai kode batang buku dan mencatat data peminjaman pada sistem',
+          'Pemustaka meletakkan kembali buku tersebut ke rak semula',
+          'Petugas meminta pemustaka menyampul buku terlebih dahulu di meja sirkulasi'
+        ],
+        correctIndex: 1,
+        explanation: 'Sebelum menyerahkan buku dan bukti tanggal kembali, petugas harus memverifikasi dan mencatat transaksi peminjaman pada sistem.'
+      },
+      {
+        number: 25,
+        type: 'single',
+        topic: 'Poster TBM',
+        stimulus: 'Pengurus TBM “Cahaya Ilmu” ingin membuat poster untuk menarik minat anak-anak dan remaja agar mengikuti kegiatan “Sabtu Membaca dan Mendongeng” secara gratis.',
+        prompt: 'Rancangan poster yang paling sesuai dengan sasaran dan tujuan kegiatan tersebut adalah ....',
+        options: [
+          'Teks penuh paragraf panjang berisi sejarah pendirian TBM dengan latar belakang hitam polos',
+          'Kalimat ajakan singkat: “Ayo Berpetualang Lewat Buku! Ikuti Sabtu Membaca & Mendongeng Gratis di TBM Cahaya Ilmu” disertai ilustrasi anak-anak membaca yang ceria',
+          'Pengumuman resmi berformat surat dinas lengkap dengan nomor surat dan tembusan',
+          'Tulisan kecil “Dilarang Berisik di Area TBM” dengan gambar tanda larangan berwarna merah'
+        ],
+        correctIndex: 1,
+        explanation: 'Poster harus menggunakan bahasa persuasif yang singkat, jelas (memuat kegiatan, waktu, tempat, gratis), dan ilustrasi menarik bagi anak/remaja.'
+      },
+      {
+        number: 26,
+        type: 'single',
+        topic: 'Teks Rekon: Perkembangan Teknologi',
+        stimulus: '“Sebelum ditemukannya telegraf oleh Samuel Morse pada tahun 1837, pengiriman pesan jarak jauh masih bergantung pada kurir berkuda atau merpati pos yang memakan waktu berhari-hari bahkan berbulan-bulan.”',
+        prompt: 'Informasi tersurat yang sesuai dengan kutipan teks rekon tersebut adalah ....',
+        options: [
+          'Telegraf ditemukan pada tahun 1873 oleh Alexander Graham Bell',
+          'Sebelum ditemukannya telegraf, pengiriman pesan jarak jauh memakan waktu berhari-hari hingga berbulan-bulan',
+          'Merpati pos jauh lebih cepat daripada pengiriman pesan melalui telegraf',
+          'Samuel Morse menggunakan kurir berkuda untuk mengirimkan kode Morse'
+        ],
+        correctIndex: 1,
+        explanation: 'Informasi tersebut tertulis secara eksplisit (tersurat) pada bagian akhir kalimat dalam kutipan teks.'
+      },
+      {
+        number: 27,
+        type: 'single',
+        topic: 'Diagram Alir/Prosedur',
+        stimulus: 'Dalam diagram alir prosedur mengirim surel (email), setelah menulis isi pesan dan melampirkan berkas, terdapat kotak keputusan bertuliskan: “Periksa kembali alamat tujuan dan lampiran: Sudah benar?” dengan cabang “Ya” menuju “Klik Kirim” dan cabang “Tidak” kembali ke “Sunting Surel”.',
+        prompt: 'Tafsiran yang tepat mengenai instruksi “periksa kembali” dalam diagram alir tersebut adalah ....',
+        options: [
+          'Pengguna harus menghapus semua lampiran berkas sebelum menekan tombol kirim',
+          'Pengguna wajib memastikan keakuratan alamat penerima dan kelengkapan berkas agar tidak terjadi kesalahan pengiriman',
+          'Surel akan terkirim secara otomatis meskipun alamat tujuan salah ketik',
+          'Pengguna tidak diperbolehkan menyunting surel yang sudah terlanjur ditulis'
+        ],
+        correctIndex: 1,
+        explanation: 'Tahap pengecekan ulang (verifikasi) berfungsi mencegah kesalahan alamat tujuan atau kelupaan melampirkan berkas sebelum surel dikirim.'
+      },
+      {
+        number: 28,
+        type: 'single',
+        topic: 'Fakta, Opini, dan Asumsi',
+        stimulus: 'Perhatikan tiga pernyataan berikut:\n(1) Pada tahun 1992, pesan singkat (SMS) pertama kali dikirimkan melalui jaringan seluler.\n(2) Menurut saya, berkomunikasi lewat panggilan video jauh lebih menyenangkan daripada sekadar berkirim pesan teks.\n(3) Tampaknya pada masa depan surat fisik akan benar-benar punah dan tidak digunakan lagi oleh siapa pun.',
+        prompt: 'Pernyataan yang merupakan OPINI ditunjukkan oleh nomor ....',
+        options: [
+          '(1) saja',
+          '(2) saja',
+          '(3) saja',
+          '(1) dan (3)'
+        ],
+        correctIndex: 1,
+        explanation: 'Pernyataan (1) adalah fakta sejarah yang dapat dibuktikan; pernyataan (2) adalah opini (penilaian subjektif “menurut saya / lebih menyenangkan”); pernyataan (3) adalah asumsi/dugaan masa depan.'
+      },
+      {
+        number: 29,
+        type: 'single',
+        topic: 'Teks Rekon: Simpulan',
+        stimulus: 'Teks rekon memaparkan perkembangan teknologi komunikasi mulai dari surat kertas, telegraf, telepon kabel, hingga ponsel pintar yang kini memungkinkan komunikasi lintas benua dalam hitungan detik.',
+        prompt: 'Simpulan yang dapat diterapkan dalam kehidupan sehari-hari berdasarkan teks tersebut adalah ....',
+        options: [
+          'Kita harus meninggalkan semua bentuk komunikasi langsung tatap muka',
+          'Kemajuan teknologi komunikasi hendaknya dimanfaatkan secara bijak untuk mempercepat pertukaran informasi positif dan mempererat silaturahmi',
+          'Teknologi komunikasi modern selalu membawa dampak buruk bagi generasi muda',
+          'Masyarakat sebaiknya kembali menggunakan telegraf agar lebih hemat biaya'
+        ],
+        correctIndex: 1,
+        explanation: 'Simpulan aplikatif mengambil nilai positif dari sejarah perkembangan komunikasi untuk diterapkan secara bijak di masa kini.'
+      },
+      {
+        number: 30,
+        type: 'single',
+        topic: 'Kosakata Media Sosial',
+        stimulus: '',
+        prompt: 'Dalam komunikasi digital di media sosial, istilah untuk tindakan membagikan ulang unggahan milik akun lain ke linimasa atau cerita akun pribadi adalah ....',
+        options: [
+          'Unggah (Upload)',
+          'Unduh (Download)',
+          'Unggah ulang (Repost)',
+          'Sunting (Edit)'
+        ],
+        correctIndex: 2,
+        explanation: 'Unggah ulang (repost) merupakan istilah khusus untuk memublikasikan kembali konten unggahan dari akun lain.'
+      },
+
+      // ================= NOMOR 31 - 35: PILIHAN GANDA KOMPLEKS =================
+      {
+        number: 31,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Ide Pokok dan Kosakata (Pilih 2 Jawaban Benar)',
+        stimulus: '“Festival literasi desa berlangsung meriah. Panitia menyulap balai desa menjadi galeri buku yang memukau. Para pengunjung antusias mengikuti bedah buku dan lokakarya menulis kreatif.”',
+        prompt: 'Pilihlah DUA pernyataan yang benar mengenai ide pokok dan arti kata dalam teks tersebut!',
+        options: [
+          'Ide pokok paragraf tersebut adalah kemeriahan pelaksanaan festival literasi desa.',
+          'Kata “menyulap” dalam kalimat tersebut bermakna melakukan pertunjukan sulap kartu.',
+          'Kata “antusias” bermakna bersemangat atau bergairah mengikuti kegiatan.',
+          'Ide pokok paragraf tersebut adalah cara membuat kerajinan tangan di balai desa.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Pernyataan 1 benar (kalimat utama di awal paragraf) dan Pernyataan 3 benar (arti kata antusias). Kata “menyulap” bermakna kias (mengubah dengan cepat menjadi indah).'
+      },
+      {
+        number: 32,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Sudut Pandang dan Konjungsi (Pilih 2 Jawaban Benar)',
+        stimulus: '“Kami tiba di lokasi penanaman mangrove pukul tujuh pagi. Meskipun matahari mulai terik, semangat kami tidak surut karena warga desa turut membantu menyiapkan bibit.”',
+        prompt: 'Pilihlah DUA analisis unsur kebahasaan dan sudut pandang yang tepat dari kutipan tersebut!',
+        options: [
+          'Teks menggunakan sudut pandang orang pertama jamak dengan kata ganti “kami”.',
+          'Teks menggunakan sudut pandang orang ketiga serba tahu.',
+          'Konjungsi “meskipun” berfungsi menyatakan hubungan pertentangan atau konsesif.',
+          'Konjungsi “karena” berfungsi menyatakan hubungan urutan waktu kejadian.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Kata ganti “kami” menandakan sudut pandang orang pertama jamak, dan konjungsi “meskipun” menyatakan hubungan pertentangan/konsesif.'
+      },
+      {
+        number: 33,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Koherensi dan Infografik (Pilih 2 Jawaban Benar)',
+        stimulus: '',
+        prompt: 'Pilihlah DUA pernyataan yang benar mengenai koherensi paragraf dan fungsi infografik!',
+        options: [
+          'Paragraf yang koheren memiliki kalimat-kalimat yang saling berkaitan secara logis dan mendukung satu gagasan utama.',
+          'Kalimat sumbang perlu dipertahankan dalam paragraf agar variasi topiknya semakin luas.',
+          'Infografik berfungsi menyederhanakan data atau informasi kompleks melalui perpaduan teks singkat dan elemen visual.',
+          'Infografik yang baik hanya boleh berisi paragraf panjang tanpa ikon atau ilustrasi.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Koherensi adalah kepaduan makna antaride dalam paragraf, sedangkan infografik memadukan teks ringkas dan visual agar informasi mudah dipahami.'
+      },
+      {
+        number: 34,
+        type: 'complex',
+        requiredCount: 3,
+        topic: 'Cerpen Menjadi Prosedur/TBM (Pilih 3 Jawaban Benar)',
+        stimulus: 'Sebuah cerpen mengisahkan tokoh Dito yang mendirikan TBM di teras rumahnya: ia membersihkan teras, menyusun rak buku bekas, mengelompokkan buku berdasarkan genre, lalu menempelkan poster jadwal buka di pagar.',
+        prompt: 'Pilihlah TIGA langkah yang relevan untuk mengubah petikan cerpen tersebut menjadi teks prosedur pendirian TBM!',
+        options: [
+          'Bersihkan area teras atau ruangan yang akan dijadikan tempat membaca.',
+          'Tuliskan dialog percakapan panjang antara Dito dan tetangganya tentang cuaca.',
+          'Susun rak buku secara rapi dan kelompokkan koleksi bacaan berdasarkan genre.',
+          'Pasang papan nama atau poster jadwal operasional di tempat yang mudah terlihat pengunjung.',
+          'Ceritakan perasaan sedih tokoh Dito saat kehilangan mainan masa kecilnya.'
+        ],
+        correctIndices: [0, 2, 3],
+        explanation: 'Tiga langkah yang relevan berisi instruksi tindakan prosedural (membersihkan area, menyusun/mengelompokkan buku, dan memasang jadwal operasional).'
+      },
+      {
+        number: 35,
+        type: 'complex',
+        requiredCount: 3,
+        topic: 'Wawancara dan Esai Kesukarelawanan (Pilih 3 Jawaban Benar)',
+        stimulus: 'Siswa kelas IX mendapat tugas merancang kegiatan wawancara dengan relawan taman bacaan, kemudian mengolah hasilnya menjadi esai bertema kesukarelawanan.',
+        prompt: 'Pilihlah TIGA langkah rancangan kegiatan yang tepat untuk tugas tersebut!',
+        options: [
+          'Menyusun daftar pertanyaan wawancara yang berfokus pada motivasi, tantangan, dan dampak kegiatan relawan.',
+          'Memaksakan pendapat pribadi pewawancara agar narasumber mengubah jawabannya.',
+          'Mencatat dan merekam keterangan narasumber secara akurat selama wawancara berlangsung.',
+          'Mengolah data hasil wawancara menjadi kerangka esai (pendahuluan, isi, penutup) yang padu.',
+          'Mengumpulkan rekaman suara mentah tanpa menuliskannya menjadi bentuk esai.'
+        ],
+        correctIndices: [0, 2, 3],
+        explanation: 'Rancangan yang tepat mencakup penyusunan pedoman pertanyaan (opsi 1), pencatatan data akurat (opsi 3), serta pengolahan hasil menjadi kerangka esai utuh (opsi 4).'
+      },
+
+      // ================= NOMOR 36 - 40: BENAR / SALAH PER PERNYATAAN =================
+      {
+        number: 36,
+        type: 'tf',
+        topic: 'Teks Rekon Faktual (Benar/Salah per Pernyataan)',
+        stimulus: '',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan berikut mengenai ciri dan struktur teks rekon faktual!',
+        statements: [
+          {
+            text: 'Teks rekon faktual disusun berdasarkan imajinasi atau khayalan penulis semata.',
+            answer: false
+          },
+          {
+            text: 'Peristiwa dalam teks rekon disajikan secara kronologis (berurutan berdasarkan waktu kejadian).',
+            answer: true
+          },
+          {
+            text: 'Bagian struktur yang berisi pengenalan latar waktu, tempat, dan tokoh disebut orientasi.',
+            answer: true
+          }
+        ],
+        explanation: '1) Salah, teks rekon faktual berdasarkan peristiwa nyata. 2) Benar, urutan waktu kronologis adalah ciri utama rekon. 3) Benar, orientasi merupakan bagian pembuka.'
+      },
+      {
+        number: 37,
+        type: 'tf',
+        topic: 'Teks Rekon/Fakta-Opini (Benar/Salah per Pernyataan)',
+        stimulus: '“Minggu pagi, 15 November, warga RT 04 melaksanakan kerja bakti membersihkan saluran air. Sebanyak 45 warga hadir membawa peralatan masing-masing. Kegiatan ini sungguh luar biasa dan menjadi bukti bahwa warga desa kami paling kompak se-kecamatan.”',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan analisis isi dan jenis teks tersebut!',
+        statements: [
+          {
+            text: 'Kalimat pertama dan kedua merupakan fakta karena memuat data waktu, lokasi, dan jumlah peserta yang dapat dibuktikan.',
+            answer: true
+          },
+          {
+            text: 'Kalimat ketiga merupakan opini karena memuat penilaian subjektif penulis (“sungguh luar biasa”, “paling kompak”).',
+            answer: true
+          },
+          {
+            text: 'Teks tersebut termasuk teks prosedur karena berisi langkah-langkah membersihkan saluran air.',
+            answer: false
+          }
+        ],
+        explanation: '1) Benar, data waktu dan jumlah warga merupakan fakta. 2) Benar, frasa “paling kompak” bersifat subjektif (opini). 3) Salah, teks tersebut adalah teks rekon peristiwa kerja bakti.'
+      },
+      {
+        number: 38,
+        type: 'tf',
+        topic: 'Teks Prosedur (Benar/Salah per Pernyataan)',
+        stimulus: '',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan mengenai tujuan, ciri kebahasaan, dan urutan teks prosedur!',
+        statements: [
+          {
+            text: 'Teks prosedur bertujuan memandu pembaca untuk melakukan, menggunakan, atau membuat sesuatu secara tepat.',
+            answer: true
+          },
+          {
+            text: 'Ciri kebahasaan teks prosedur banyak menggunakan kata kerja imperatif seperti “siapkan”, “tuangkan”, dan “tekan”.',
+            answer: true
+          },
+          {
+            text: 'Urutan langkah dalam teks prosedur dapat diacak sesuka hati tanpa memengaruhi hasil akhir.',
+            answer: false
+          }
+        ],
+        explanation: '1) Benar. 2) Benar, kata kerja perintah (imperatif) adalah ciri utama teks prosedur. 3) Salah, langkah dalam teks prosedur bersifat sistematis dan tidak boleh diacak.'
+      },
+      {
+        number: 39,
+        type: 'tf',
+        topic: 'Prosedur Peminjaman Buku (Benar/Salah per Pernyataan)',
+        stimulus: '',
+        prompt: 'Evaluasilah kelogisan dan ketepatan langkah dalam prosedur peminjaman buku perpustakaan berikut!',
+        statements: [
+          {
+            text: 'Langkah “Mengembalikan buku ke petugas setelah selesai dibaca” harus diletakkan sebelum langkah “Memilih buku di rak”.',
+            answer: false
+          },
+          {
+            text: 'Langkah “Menunjukkan kartu anggota perpustakaan kepada petugas” logis dilakukan saat proses pencatatan di meja sirkulasi.',
+            answer: true
+          },
+          {
+            text: 'Mencantumkan batas waktu pengembalian pada bukti pinjam membantu menjaga ketertiban sirkulasi buku.',
+            answer: true
+          }
+        ],
+        explanation: '1) Salah, tidak logis mengembalikan buku sebelum memilih dan meminjamnya. 2) Benar, kartu anggota memvalidasi identitas peminjam. 3) Benar, tenggat waktu menjaga ketertiban.'
+      },
+      {
+        number: 40,
+        type: 'tf',
+        topic: 'Teks Rekon dan Teks Prosedur (Benar/Salah per Pernyataan)',
+        stimulus: '',
+        prompt: 'Tentukan BENAR atau SALAH mengenai perbedaan tujuan, struktur, dan ciri teks rekon serta teks prosedur!',
+        statements: [
+          {
+            text: 'Teks rekon berorientasi pada peristiwa yang telah terjadi di masa lampau, sedangkan teks prosedur berorientasi pada panduan tindakan yang akan dilakukan.',
+            answer: true
+          },
+          {
+            text: 'Struktur teks prosedur terdiri atas orientasi, urutan peristiwa, dan reorientasi.',
+            answer: false
+          },
+          {
+            text: 'Keduanya sama-sama memperhatikan kronologi atau urutan, baik urutan waktu kejadian (rekon) maupun urutan langkah kerja (prosedur).',
+            answer: true
+          }
+        ],
+        explanation: '1) Benar. 2) Salah, struktur orientasi–urutan peristiwa–reorientasi adalah milik teks rekon, sedangkan teks prosedur memiliki struktur tujuan, alat/bahan, dan langkah-langkah. 3) Benar.'
+      }
+    ];
+
+    // ================= STATE APLIKASI =================
+    let currentIndex = 0;
+    // Menyimpan status setiap soal: null (belum dijawab), atau objek { isCorrect: boolean }
+    let questionStatus = new Array(questionsData.length).fill(null);
+
+    // State sementara untuk soal yang sedang aktif (belum dikunci)
+    let tempSingleSelection = null;
+    let tempComplexSelections = [];
+    let tempTfSelections = [null, null, null];
+
+    // State Timer Ujian: 2 jam 15 menit = (2 * 3600) + (15 * 60) = 8100 detik
+    const EXAM_DURATION_SECONDS = (2 * 3600) + (15 * 60);
+    let remainingSeconds = EXAM_DURATION_SECONDS;
+    let timerInterval = null;
+
+    // ================= REFERENSI ELEMEN DOM =================
+    const welcomeScreen = document.getElementById('welcome-screen');
+    const quizScreen = document.getElementById('quiz-screen');
+    const resultScreen = document.getElementById('result-screen');
+    const statsBar = document.getElementById('stats-bar');
+
+    const statTimer = document.getElementById('stat-timer');
+    const statCurrent = document.getElementById('stat-current');
+    const statTotal = document.getElementById('stat-total');
+    const statCorrect = document.getElementById('stat-correct');
+    const statWrong = document.getElementById('stat-wrong');
+    const statUnanswered = document.getElementById('stat-unanswered');
+
+    const questionNavGrid = document.getElementById('question-nav-grid');
+    const qNumberBadge = document.getElementById('q-number-badge');
+    const qTypeBadge = document.getElementById('q-type-badge');
+    const qTopicBadge = document.getElementById('q-topic-badge');
+    const qStimulusBox = document.getElementById('q-stimulus-box');
+    const qPrompt = document.getElementById('q-prompt');
+    const optionsContainer = document.getElementById('options-container');
+
+    const btnStart = document.getElementById('btn-start');
+    const btnPrevUnanswered = document.getElementById('btn-prev-unanswered');
+    const btnNextUnanswered = document.getElementById('btn-next-unanswered');
+    const btnRestart = document.getElementById('btn-restart');
+
+    // Elemen Modal Popup
+    const feedbackModal = document.getElementById('feedback-modal');
+    const modalCard = document.getElementById('modal-card');
+    const modalBadge = document.getElementById('modal-badge');
+    const modalTitle = document.getElementById('modal-title');
+    const modalBody = document.getElementById('modal-body');
+    const btnModalContinue = document.getElementById('btn-modal-continue');
+
+    // ================= FUNGSI PEMBANTU STATISTIK & NAVIGASI =================
+    function getStats() {
+      let correct = 0;
+      let wrong = 0;
+      let unanswered = 0;
+
+      for (let i = 0; i < questionStatus.length; i++) {
+        if (questionStatus[i] === null) {
+          unanswered++;
+        } else if (questionStatus[i].isCorrect) {
+          correct++;
+        } else {
+          wrong++;
+        }
+      }
+      return { correct, wrong, unanswered };
+    }
+
+    function updateStatsUI() {
+      const { correct, wrong, unanswered } = getStats();
+      statCurrent.textContent = currentIndex + 1;
+      statTotal.textContent = questionsData.length;
+      statCorrect.textContent = correct;
+      statWrong.textContent = wrong;
+      statUnanswered.textContent = unanswered;
+    }
+
+    // Format detik ke JJ:MM:DD (contoh: 02:15:00)
+    function formatTime(totalSec) {
+      const hrs = Math.floor(totalSec / 3600);
+      const mins = Math.floor((totalSec % 3600) / 60);
+      const secs = totalSec % 60;
+      return [
+        String(hrs).padStart(2, '0'),
+        String(mins).padStart(2, '0'),
+        String(secs).padStart(2, '0')
+      ].join(':');
+    }
+
+    function stopExamTimer() {
+      if (timerInterval !== null) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    function startExamTimer() {
+      stopExamTimer();
+      remainingSeconds = EXAM_DURATION_SECONDS;
+      statTimer.textContent = formatTime(remainingSeconds);
+
+      timerInterval = setInterval(() => {
+        remainingSeconds--;
+        if (remainingSeconds <= 0) {
+          remainingSeconds = 0;
+          statTimer.textContent = '00:00:00';
+          handleTimeUp();
+        } else {
+          statTimer.textContent = formatTime(remainingSeconds);
+        }
+      }, 1000);
+    }
+
+    // Otomatis menyelesaikan ujian dan mengumpulkan jawaban saat waktu habis
+    function handleTimeUp() {
+      stopExamTimer();
+      feedbackModal.classList.add('hidden');
+
+      // Semua soal yang belum dijawab otomatis dikunci sebagai belum dijawab (tidak benar)
+      for (let i = 0; i < questionStatus.length; i++) {
+        if (questionStatus[i] === null) {
+          questionStatus[i] = { isCorrect: false, isTimeUp: true };
+        }
+      }
+      updateStatsUI();
+
+      showModal({
+        mode: 'wrong',
+        badgeText: 'WAKTU HABIS',
+        titleText: 'Waktu Ujian Telah Berakhir!',
+        bodyHtml: '<p>Durasi ujian <strong>2 jam 15 menit</strong> telah habis. Seluruh jawaban Anda telah dikumpulkan secara otomatis.</p>',
+        buttonText: 'Lihat Rekapitulasi Hasil →',
+        onClose: () => {
+          showFinalResult();
+        }
+      });
+    }
+
+    // Mencari indeks soal belum dijawab sebelum currentIndex
+    function findPrevUnansweredIndex(fromIdx) {
+      for (let i = fromIdx - 1; i >= 0; i--) {
+        if (questionStatus[i] === null) return i;
+      }
+      return -1;
+    }
+
+    // Mencari indeks soal belum dijawab setelah currentIndex (melingkar jika di ujung)
+    function findNextUnansweredIndex(fromIdx) {
+      for (let i = fromIdx + 1; i < questionsData.length; i++) {
+        if (questionStatus[i] === null) return i;
+      }
+      for (let i = 0; i < fromIdx; i++) {
+        if (questionStatus[i] === null) return i;
+      }
+      return -1;
+    }
+
+    // Render grid tombol nomor 1-40 (Soal yang sudah dijawab dikunci mati / disabled)
+    function renderNavGrid() {
+      questionNavGrid.innerHTML = '';
+      questionsData.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = q.number;
+
+        const isAnswered = questionStatus[idx] !== null;
+        const isActive = idx === currentIndex;
+
+        if (isAnswered) {
+          // Terkunci permanen: tidak bisa diklik kembali
+          btn.disabled = true;
+          btn.title = `Soal ${q.number} sudah dijawab dan dikunci`;
+          btn.className = 'py-1.5 text-xs font-bold rounded border-2 border-black bg-black text-white opacity-40 cursor-not-allowed';
+        } else if (isActive) {
+          btn.className = 'py-1.5 text-xs font-extrabold rounded border-2 border-black bg-black text-white ring-2 ring-black ring-offset-1 cursor-pointer';
+        } else {
+          btn.title = `Buka Soal ${q.number} (Belum dijawab)`;
+          btn.className = 'py-1.5 text-xs font-bold rounded border-2 border-black bg-white text-black hover:bg-black hover:text-white transition-colors cursor-pointer';
+          btn.addEventListener('click', () => {
+            loadQuestion(idx);
+          });
+        }
+
+        questionNavGrid.appendChild(btn);
+      });
+    }
+
+    // ================= RENDER SOAL AKTIF =================
+    function loadQuestion(index) {
+      // Pastikan hanya soal yang belum dijawab yang bisa dibuka
+      if (questionStatus[index] !== null) {
+        const nextIdx = findNextUnansweredIndex(index);
+        if (nextIdx === -1) {
+          showFinalResult();
+          return;
+        }
+        index = nextIdx;
+      }
+
+      currentIndex = index;
+      const q = questionsData[currentIndex];
+
+      // Reset pilihan sementara untuk soal yang baru dibuka
+      tempSingleSelection = null;
+      tempComplexSelections = [];
+      tempTfSelections = [null, null, null];
+
+      updateStatsUI();
+      renderNavGrid();
+
+      // Atur tombol navigasi sebelumnya/berikutnya (hanya aktif jika ada soal lain yang belum dijawab)
+      const prevIdx = findPrevUnansweredIndex(currentIndex);
+      const nextIdx = findNextUnansweredIndex(currentIndex);
+      btnPrevUnanswered.disabled = (prevIdx === -1);
+      btnNextUnanswered.disabled = (nextIdx === -1 || nextIdx === currentIndex);
+
+      // Isi header soal
+      qNumberBadge.textContent = `Soal ${q.number} dari ${questionsData.length}`;
+      qTopicBadge.textContent = q.topic;
+
+      if (q.type === 'single') {
+        qTypeBadge.textContent = 'Pilihan Ganda';
+      } else if (q.type === 'complex') {
+        qTypeBadge.textContent = `Pilihan Ganda Kompleks (Pilih ${q.requiredCount})`;
+      } else {
+        qTypeBadge.textContent = 'Benar / Salah per Pernyataan';
+      }
+
+      // Isi kutipan bacaan jika ada
+      if (q.stimulus && q.stimulus.trim() !== '') {
+        qStimulusBox.textContent = q.stimulus;
+        qStimulusBox.classList.remove('hidden');
+      } else {
+        qStimulusBox.textContent = '';
+        qStimulusBox.classList.add('hidden');
+      }
+
+      qPrompt.textContent = q.prompt;
+      optionsContainer.innerHTML = '';
+
+      // Render opsi berdasarkan tipe soal
+      if (q.type === 'single') {
+        renderSingleOptions(q);
+      } else if (q.type === 'complex') {
+        renderComplexOptions(q);
+      } else if (q.type === 'tf') {
+        renderTrueFalseOptions(q);
+      }
+    }
+
+    function renderSingleOptions(q) {
+      optionsContainer.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isSelected = tempSingleSelection === idx;
+
+        btn.className = `w-full text-left p-4 rounded-xl border-2 border-black flex items-start gap-3 transition-colors cursor-pointer ${
+          isSelected ? 'bg-black text-white font-semibold' : 'bg-white text-black hover:bg-neutral-100'
+        }`;
+
+        btn.innerHTML = `
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg border-2 ${
+            isSelected ? 'border-white bg-white text-black' : 'border-black bg-white text-black'
+          } text-xs font-extrabold shrink-0 mt-0.5">${letters[idx]}</span>
+          <span class="text-sm sm:text-base leading-relaxed">${optText}</span>
+        `;
+
+        btn.addEventListener('click', () => {
+          tempSingleSelection = idx;
+          renderSingleOptions(q);
+          handleSubmitAnswer();
+        });
+
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function renderComplexOptions(q) {
+      optionsContainer.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isSelected = tempComplexSelections.includes(idx);
+
+        btn.className = `w-full text-left p-4 rounded-xl border-2 border-black flex items-start gap-3 transition-colors cursor-pointer ${
+          isSelected ? 'bg-black text-white font-semibold' : 'bg-white text-black hover:bg-neutral-100'
+        }`;
+
+        btn.innerHTML = `
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg border-2 ${
+            isSelected ? 'border-white bg-white text-black' : 'border-black bg-white text-black'
+          } text-xs font-extrabold shrink-0 mt-0.5">${isSelected ? '✓' : letters[idx]}</span>
+          <span class="text-sm sm:text-base leading-relaxed">${optText}</span>
+        `;
+
+        btn.addEventListener('click', () => {
+          if (tempComplexSelections.includes(idx)) {
+            tempComplexSelections = tempComplexSelections.filter(item => item !== idx);
+          } else {
+            tempComplexSelections.push(idx);
+          }
+          renderComplexOptions(q);
+          if (tempComplexSelections.length === q.requiredCount) {
+            handleSubmitAnswer();
+          }
+        });
+
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function renderTrueFalseOptions(q) {
+      optionsContainer.innerHTML = '';
+      q.statements.forEach((stmt, idx) => {
+        const row = document.createElement('div');
+        row.className = 'p-4 rounded-xl border-2 border-black bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-4';
+
+        const textDiv = document.createElement('div');
+        textDiv.className = 'text-sm sm:text-base leading-relaxed font-medium';
+        textDiv.innerHTML = `<span class="font-extrabold mr-1.5">${idx + 1}.</span> ${stmt.text}`;
+
+        const btnGroup = document.createElement('div');
+        btnGroup.className = 'flex items-center gap-2 shrink-0';
+
+        const btnTrue = document.createElement('button');
+        btnTrue.type = 'button';
+        btnTrue.textContent = 'BENAR';
+        const isTrueSelected = tempTfSelections[idx] === true;
+        btnTrue.className = `px-4 py-2 rounded-lg border-2 border-black text-xs font-extrabold cursor-pointer transition-colors ${
+          isTrueSelected ? 'bg-black text-white' : 'bg-white text-black hover:bg-neutral-100'
+        }`;
+        btnTrue.addEventListener('click', () => {
+          tempTfSelections[idx] = true;
+          renderTrueFalseOptions(q);
+          if (!tempTfSelections.includes(null)) {
+            handleSubmitAnswer();
+          }
+        });
+
+        const btnFalse = document.createElement('button');
+        btnFalse.type = 'button';
+        btnFalse.textContent = 'SALAH';
+        const isFalseSelected = tempTfSelections[idx] === false;
+        btnFalse.className = `px-4 py-2 rounded-lg border-2 border-black text-xs font-extrabold cursor-pointer transition-colors ${
+          isFalseSelected ? 'bg-black text-white' : 'bg-white text-black hover:bg-neutral-100'
+        }`;
+        btnFalse.addEventListener('click', () => {
+          tempTfSelections[idx] = false;
+          renderTrueFalseOptions(q);
+          if (!tempTfSelections.includes(null)) {
+            handleSubmitAnswer();
+          }
+        });
+
+        btnGroup.appendChild(btnTrue);
+        btnGroup.appendChild(btnFalse);
+        row.appendChild(textDiv);
+        row.appendChild(btnGroup);
+        optionsContainer.appendChild(row);
+      });
+    }
+
+    // ================= POPUP MODAL (HIJAU BENAR / MERAH SALAH / HITAM-PUTIH PERINGATAN) =================
+    function showModal({ mode, badgeText, titleText, bodyHtml, buttonText, onClose }) {
+      // Reset kelas warna modal
+      modalCard.className = 'w-full max-w-lg rounded-2xl border-4 p-6 sm:p-7 shadow-2xl transition-all';
+      modalBadge.className = 'px-3 py-1 rounded-lg text-xs sm:text-sm font-extrabold uppercase tracking-wider';
+      btnModalContinue.className = 'w-full py-3.5 px-6 rounded-xl font-bold text-sm sm:text-base cursor-pointer transition-opacity hover:opacity-90 border-2';
+
+      if (mode === 'correct') {
+        // HIJAU untuk Popup Jawaban Benar
+        modalCard.classList.add('bg-green-50', 'border-green-700', 'text-green-950');
+        modalBadge.classList.add('bg-green-700', 'text-white');
+        btnModalContinue.classList.add('bg-green-700', 'text-white', 'border-green-800');
+      } else if (mode === 'wrong') {
+        // MERAH untuk Popup Jawaban Salah
+        modalCard.classList.add('bg-red-50', 'border-red-700', 'text-red-950');
+        modalBadge.classList.add('bg-red-700', 'text-white');
+        btnModalContinue.classList.add('bg-red-700', 'text-white', 'border-red-800');
+      } else {
+        // HITAM PUTIH untuk peringatan kelengkapan isian
+        modalCard.classList.add('bg-white', 'border-black', 'text-black');
+        modalBadge.classList.add('bg-black', 'text-white');
+        btnModalContinue.classList.add('bg-black', 'text-white', 'border-black');
+      }
+
+      modalBadge.textContent = badgeText;
+      modalTitle.textContent = titleText;
+      modalBody.innerHTML = bodyHtml;
+      btnModalContinue.textContent = buttonText;
+
+      feedbackModal.classList.remove('hidden');
+
+      btnModalContinue.onclick = () => {
+        feedbackModal.classList.add('hidden');
+        if (typeof onClose === 'function') {
+          onClose();
+        }
+      };
+    }
+
+    // ================= PEMERIKSAAN & PENGUNCIAN JAWABAN =================
+    function handleSubmitAnswer() {
+      const q = questionsData[currentIndex];
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+
+      // 1. Validasi apakah user sudah memilih jawaban sesuai ketentuan soal
+      if (q.type === 'single') {
+        if (tempSingleSelection === null) {
+          showModal({
+            mode: 'warning',
+            badgeText: 'Perhatian',
+            titleText: 'Jawaban Belum Dipilih',
+            bodyHtml: '<p>Silakan pilih salah satu opsi jawaban (A, B, C, atau D) terlebih dahulu sebelum memeriksa jawaban.</p>',
+            buttonText: 'Mengerti'
+          });
+          return;
+        }
+      } else if (q.type === 'complex') {
+        if (tempComplexSelections.length !== q.requiredCount) {
+          showModal({
+            mode: 'warning',
+            badgeText: 'Perhatian',
+            titleText: `Pilih Tepat ${q.requiredCount} Jawaban`,
+            bodyHtml: `<p>Soal pilihan ganda kompleks ini mewajibkan Anda memilih tepat <strong>${q.requiredCount} pernyataan</strong>. Saat ini Anda memilih ${tempComplexSelections.length} pernyataan.</p>`,
+            buttonText: 'Perbaiki Pilihan'
+          });
+          return;
+        }
+      } else if (q.type === 'tf') {
+        if (tempTfSelections.includes(null)) {
+          showModal({
+            mode: 'warning',
+            badgeText: 'Perhatian',
+            titleText: 'Pernyataan Belum Lengkap',
+            bodyHtml: '<p>Silakan tentukan <strong>BENAR</strong> atau <strong>SALAH</strong> untuk ketiga pernyataan terlebih dahulu.</p>',
+            buttonText: 'Lengkapi Jawaban'
+          });
+          return;
+        }
+      }
+
+      // 2. Evaluasi kebenaran jawaban
+      let isCorrect = false;
+      let correctAnswerText = '';
+
+      if (q.type === 'single') {
+        isCorrect = (tempSingleSelection === q.correctIndex);
+        correctAnswerText = `${letters[q.correctIndex]}. ${q.options[q.correctIndex]}`;
+      } else if (q.type === 'complex') {
+        const sortedUser = [...tempComplexSelections].sort((a, b) => a - b);
+        const sortedCorrect = [...q.correctIndices].sort((a, b) => a - b);
+        isCorrect = (
+          sortedUser.length === sortedCorrect.length &&
+          sortedUser.every((val, i) => val === sortedCorrect[i])
+        );
+        correctAnswerText = sortedCorrect.map(i => `${letters[i]}. ${q.options[i]}`).join('<br>');
+      } else if (q.type === 'tf') {
+        isCorrect = q.statements.every((stmt, idx) => tempTfSelections[idx] === stmt.answer);
+        correctAnswerText = q.statements
+          .map((stmt, idx) => `${idx + 1}. <strong>${stmt.answer ? 'BENAR' : 'SALAH'}</strong>`)
+          .join(' &nbsp;|&nbsp; ');
+      }
+
+      // 3. Kunci permanen jawaban soal ini
+      questionStatus[currentIndex] = { isCorrect };
+      updateStatsUI();
+      renderNavGrid();
+
+      // 4. Tampilkan Popup Hijau (Benar) atau Merah (Salah)
+      const nextUnansweredIdx = findNextUnansweredIndex(currentIndex);
+      const isAllFinished = (nextUnansweredIdx === -1);
+
+      showModal({
+        mode: isCorrect ? 'correct' : 'wrong',
+        badgeText: isCorrect ? 'JAWABAN BENAR' : 'JAWABAN SALAH',
+        titleText: isCorrect ? 'Tepat Sekali!' : 'Kurang Tepat!',
+        bodyHtml: `
+          <div class="p-3 rounded-xl border ${isCorrect ? 'border-green-700 bg-green-100/70' : 'border-red-700 bg-red-100/70'}">
+            <div class="text-xs font-extrabold uppercase mb-1">Kunci Jawaban:</div>
+            <div class="text-sm font-semibold">${correctAnswerText}</div>
+          </div>
+          <p class="pt-1"><strong>Pembahasan:</strong> ${q.explanation}</p>
+          <p class="text-xs italic opacity-80 pt-1">*Jawaban pada soal nomor ${q.number} telah dikunci dan tidak dapat diubah.</p>
+        `,
+        buttonText: isAllFinished ? 'Lihat Rekapitulasi Hasil Akhir →' : 'Lanjut ke Soal Berikutnya →',
+        onClose: () => {
+          if (isAllFinished) {
+            showFinalResult();
+          } else {
+            loadQuestion(nextUnansweredIdx);
+          }
+        }
+      });
+    }
+
+    // ================= TAMPILKAN HASIL AKHIR =================
+    function showFinalResult() {
+      stopExamTimer();
+      const { correct, wrong } = getStats();
+      const score = Math.round((correct / questionsData.length) * 100);
+
+      quizScreen.classList.add('hidden');
+      resultScreen.classList.remove('hidden');
+
+      document.getElementById('final-correct').textContent = correct;
+      document.getElementById('final-wrong').textContent = wrong;
+      document.getElementById('final-score').textContent = score;
+    }
+
+    // ================= EVENT LISTENERS =================
+    btnStart.addEventListener('click', () => {
+      welcomeScreen.classList.add('hidden');
+      quizScreen.classList.remove('hidden');
+      statsBar.classList.remove('hidden');
+      startExamTimer();
+      loadQuestion(0);
+    });
+
+    btnPrevUnanswered.addEventListener('click', () => {
+      const prevIdx = findPrevUnansweredIndex(currentIndex);
+      if (prevIdx !== -1) {
+        loadQuestion(prevIdx);
+      }
+    });
+
+    btnNextUnanswered.addEventListener('click', () => {
+      const nextIdx = findNextUnansweredIndex(currentIndex);
+      if (nextIdx !== -1 && nextIdx !== currentIndex) {
+        loadQuestion(nextIdx);
+      }
+    });
+
+    btnRestart.addEventListener('click', () => {
+      stopExamTimer();
+      questionStatus = new Array(questionsData.length).fill(null);
+      currentIndex = 0;
+      remainingSeconds = EXAM_DURATION_SECONDS;
+      statTimer.textContent = formatTime(remainingSeconds);
+      resultScreen.classList.add('hidden');
+      statsBar.classList.add('hidden');
+      welcomeScreen.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
