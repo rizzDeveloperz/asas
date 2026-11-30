@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan Soal ASAS Matematika Kelas IX</title>
+  <!-- Memuat Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Memuat Font Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #ffffff;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #000000;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-white text-black min-h-screen flex flex-col justify-between antialiased selection:bg-black selection:text-white">
+
+  <!-- Bagian Atas / Header Minimalis -->
+  <header class="border-b-2 border-black bg-white sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div>
+        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight uppercase">ASAS Matematika Kelas IX</h1>
+        <p class="text-xs sm:text-sm font-medium text-neutral-700">SMP Negeri 86 Jakarta • 30 Butir Soal Sesuai Kisi-Kisi</p>
+      </div>
+
+      <!-- Panel Statistik Realtime (Terlihat saat Kuis Dimulai) -->
+      <div id="stats-bar" class="hidden flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm font-bold">
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white font-mono">
+          Waktu: <span id="stat-timer">02:15:00</span>
+        </div>
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white">
+          Soal: <span id="stat-current">1</span>/<span id="stat-total">30</span>
+        </div>
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white">
+          Benar/Salah: <span id="stat-correct">0</span>/<span id="stat-wrong">0</span>
+        </div>
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-black text-white">
+          Belum Dijawab: <span id="stat-unanswered">30</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-6 sm:py-10">
+
+    <!-- 1. WELCOME CARD (Halaman Pembuka & Pembahasan Materi) -->
+    <section id="welcome-screen" class="border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+      <div class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+        Selamat Datang di Ruang Latihan ASAS Matematika
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-4 leading-tight">
+        Persiapan Asesmen Sumatif Akhir Semester (ASAS) Matematika Kelas IX
+      </h2>
+      <p class="text-sm sm:text-base leading-relaxed mb-6 text-neutral-800">
+        Aplikasi latihan interaktif ini disusun secara presisi berdasarkan kisi-kisi resmi ASAS Matematika Kelas IX SMP Negeri 86 Jakarta sebanyak <strong>30 butir soal</strong>. Pelajari ringkasan konsep dan rumus utama di bawah ini sebelum memulai ujian.
+      </p>
+
+      <!-- Ringkasan Pembahasan Materi -->
+      <div class="mb-8">
+        <h3 class="text-base sm:text-lg font-bold border-b-2 border-black pb-2 mb-4 uppercase tracking-wide">
+          Pembahasan Materi & Rumus Kunci
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="border-2 border-black rounded-xl p-4 bg-white">
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">1. Sistem Persamaan Linear Dua Variabel (Soal 1–5, 26–27)</h4>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              Menyelesaikan SPLDV menggunakan metode eliminasi, substitusi, atau campuran untuk mencari himpunan penyelesaian <em>(x, y)</em>, operasi aljabar akar penyelesaian, masalah geometri persegi panjang (<em>K = 2(p + l)</em> dan <em>L = p × l</em>), perbandingan usia, serta hubungan dua bilangan.
+            </p>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4 bg-white">
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">2. Bangun Ruang Sisi Datar (Soal 6–13, 28)</h4>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              <strong>Kubus:</strong> <em>L = 6s²</em>, <em>V = s³</em>.<br>
+              <strong>Balok:</strong> <em>L = 2(pl + pt + lt)</em>, <em>V = p × l × t</em>, diagonal ruang <em>d = √(p² + l² + t²)</em>.<br>
+              <strong>Limas & Prisma:</strong> <em>V<sub>limas</sub> = ⅓ × L<sub>alas</sub> × t</em>, <em>V<sub>prisma</sub> = L<sub>alas</sub> × t</em>, <em>L<sub>permukaan</sub> = L<sub>alas</sub> + L<sub>sisi tegak</sub></em>, serta identifikasi jaring-jaring.
+            </p>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4 bg-white">
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">3. Lingkaran (Soal 14–17, 29)</h4>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              Keliling lingkaran <em>K = 2πr</em> atau <em>πd</em>; Luas lingkaran <em>L = πr²</em> (dengan <em>π = 22/7</em> atau <em>3,14</em>). Luas juring lingkaran: <em>L<sub>juring</sub> = (α / 360°) × πr²</em>, serta hubungan sudut pusat, sudut keliling (<em>sudut pusat = 2 × sudut keliling</em>), dan segitiga pada lingkaran.
+            </p>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4 bg-white">
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">4. Bangun Ruang Sisi Lengkung (Soal 18–25, 30)</h4>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              <strong>Tabung:</strong> <em>L<sub>selimut</sub> = 2πrt</em>, <em>L<sub>permukaan</sub> = 2πr(r + t)</em>, <em>V = πr²t</em>.<br>
+              <strong>Kerucut:</strong> <em>s² = r² + t²</em>, <em>L<sub>selimut</sub> = πrs</em>, <em>L<sub>permukaan</sub> = πr(r + s)</em>.<br>
+              <strong>Bola:</strong> <em>L<sub>permukaan</sub> = 4πr²</em>, <em>V = (4/3)πr³</em>, serta unsur jaring-jaring bangun ruang sisi lengkung.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aturan Pengerjaan -->
+      <div class="border-2 border-black rounded-xl p-4 sm:p-5 mb-8 bg-neutral-50">
+        <h3 class="text-sm sm:text-base font-bold uppercase mb-2">Aturan Pengerjaan Soal:</h3>
+        <ul class="list-disc list-inside text-xs sm:text-sm space-y-1.5 text-neutral-900">
+          <li><strong>Waktu Ujian:</strong> Durasi pengerjaan adalah <strong>2 jam 15 menit (135 menit)</strong>. Apabila waktu habis, jawaban otomatis dikumpulkan dan diarahkan ke halaman Rekapitulasi Hasil.</li>
+          <li><strong>Evaluasi Otomatis:</strong> Begitu Anda mengklik salah satu pilihan jawaban, sistem langsung mengunci jawaban dan menampilkan <strong>Popup Hijau (Benar)</strong> atau <strong>Popup Merah (Salah)</strong> beserta pembahasan langkah penyelesaiannya.</li>
+          <li><strong>Penguncian Permanen:</strong> Soal yang sudah dijawab <strong>tidak dapat diubah</strong> maupun <strong>dibuka kembali</strong>. Anda hanya dapat berpindah ke soal lain apabila soal tersebut <strong>belum dijawab</strong>.</li>
+        </ul>
+      </div>
+
+      <button id="btn-start" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+        Mulai Mengerjakan 30 Soal →
+      </button>
+    </section>
+
+    <!-- 2. AREA SOAL KUIS -->
+    <section id="quiz-screen" class="hidden">
+      <!-- Navigasi Nomor Soal (Hanya untuk berpindah ke soal yang BELUM dijawab) -->
+      <div class="mb-6 border-2 border-black rounded-xl p-4 bg-white">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs font-bold uppercase tracking-wider">Navigasi Nomor Soal (Hanya Soal Belum Dijawab yang Dapat Dibuka)</span>
+          <span class="text-xs text-neutral-600 hidden sm:inline">Kotak Hitam = Sudah Terkunci</span>
+        </div>
+        <div id="question-nav-grid" class="grid grid-cols-6 sm:grid-cols-10 md:grid-cols-15 gap-1.5">
+          <!-- Tombol nomor 1 - 30 akan dirender via JS -->
+        </div>
+      </div>
+
+      <!-- Kartu Soal Utama -->
+      <div class="border-2 border-black rounded-2xl p-6 sm:p-8 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+        <!-- Label Metadata Soal -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-black">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="q-number-badge" class="bg-black text-white text-xs sm:text-sm font-extrabold px-3 py-1 rounded-lg">
+              Soal 1 dari 30
+            </span>
+            <span id="q-level-badge" class="border-2 border-black text-xs font-bold px-3 py-1 rounded-lg">
+              Pilihan Ganda
+            </span>
+          </div>
+          <span id="q-topic-badge" class="text-xs font-semibold text-neutral-700">
+            Materi: SPLDV
+          </span>
+        </div>
+
+        <!-- Stimulus / Data Soal (Jika ada) -->
+        <div id="q-stimulus-box" class="hidden mb-5 p-4 border-l-4 border-black bg-neutral-100 rounded-r-xl text-sm sm:text-base leading-relaxed whitespace-pre-line font-medium">
+        </div>
+
+        <!-- Pertanyaan -->
+        <h2 id="q-prompt" class="text-base sm:text-lg font-bold leading-relaxed mb-6">
+          Memuat pertanyaan...
+        </h2>
+
+        <!-- Wadah Opsi Jawaban -->
+        <div id="options-container" class="space-y-3 mb-8">
+          <!-- Opsi dirender dinamis -->
+        </div>
+
+        <!-- Tombol Navigasi Soal Belum Dijawab -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 pt-4 border-t-2 border-black">
+          <button id="btn-prev-unanswered" type="button" class="px-5 py-3 border-2 border-black rounded-xl font-bold text-xs sm:text-sm bg-white text-black hover:bg-black hover:text-white disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer">
+            ← Soal Sebelumnya (Belum Dijawab)
+          </button>
+
+          <button id="btn-next-unanswered" type="button" class="px-5 py-3 border-2 border-black rounded-xl font-bold text-xs sm:text-sm bg-white text-black hover:bg-black hover:text-white disabled:opacity-30 disabled:pointer-events-none transition-colors cursor-pointer">
+            Lewati ke Soal Berikutnya →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HALAMAN HASIL AKHIR -->
+    <section id="result-screen" class="hidden border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+      <div class="text-center max-w-xl mx-auto">
+        <div class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+          Ujian Selesai
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">Rekapitulasi Hasil ASAS Matematika</h2>
+        <p class="text-sm sm:text-base text-neutral-700 mb-8">
+          Anda telah menyelesaikan sesi latihan 30 butir soal sesuai kisi-kisi ASAS Matematika Kelas IX. Berikut adalah rincian hasil Anda:
+        </p>
+
+        <div class="grid grid-cols-3 gap-3 sm:gap-4 mb-8">
+          <div class="border-2 border-black rounded-xl p-4">
+            <div class="text-xs font-bold uppercase mb-1">Total Soal</div>
+            <div class="text-2xl sm:text-3xl font-extrabold">30</div>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4">
+            <div class="text-xs font-bold uppercase mb-1">Benar</div>
+            <div id="final-correct" class="text-2xl sm:text-3xl font-extrabold">0</div>
+          </div>
+          <div class="border-2 border-black rounded-xl p-4">
+            <div class="text-xs font-bold uppercase mb-1">Salah</div>
+            <div id="final-wrong" class="text-2xl sm:text-3xl font-extrabold">0</div>
+          </div>
+        </div>
+
+        <div class="border-2 border-black rounded-xl p-5 mb-8 bg-neutral-50">
+          <div class="text-xs font-bold uppercase tracking-wider mb-1">Nilai Akhir Anda</div>
+          <div id="final-score" class="text-4xl sm:text-5xl font-extrabold">0</div>
+        </div>
+
+        <button id="btn-restart" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+          Ulangi Latihan dari Awal
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- POPUP MODAL (Hijau untuk Jawaban Benar, Merah untuk Jawaban Salah) -->
+  <div id="feedback-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-[1px]">
+    <div id="modal-card" class="w-full max-w-lg rounded-2xl border-4 p-6 sm:p-7 shadow-2xl transition-all">
+      <div class="flex items-center justify-between gap-3 mb-3">
+        <span id="modal-badge" class="px-3 py-1 rounded-lg text-xs sm:text-sm font-extrabold uppercase tracking-wider">
+          STATUS
+        </span>
+      </div>
+      <h3 id="modal-title" class="text-xl sm:text-2xl font-extrabold mb-3">
+        Judul Popup
+      </h3>
+      <div id="modal-body" class="text-sm sm:text-base leading-relaxed mb-6 space-y-2">
+        Pembahasan jawaban...
+      </div>
+      <button id="btn-modal-continue" type="button" class="w-full py-3.5 px-6 rounded-xl font-bold text-sm sm:text-base cursor-pointer transition-opacity hover:opacity-90">
+        Lanjutkan
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer Minimalis -->
+  <footer class="border-t-2 border-black py-4 px-4 text-center text-xs font-medium text-neutral-700 bg-white">
+    Latihan Soal ASAS Matematika Kelas IX • SMP Negeri 86 Jakarta
+  </footer>
+
+  <!-- Skrip Logika Aplikasi & Bank 30 Soal Terverifikasi -->
+  <script>
+    /**
+     * Bank Data 30 Soal ASAS Matematika Kelas IX
+     * Seluruh perhitungan telah diverifikasi akurasinya sesuai indikator kisi-kisi.
+     */
+    const questionsData = [
+      {
+        number: 1,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'SPLDV (Penyelesaian Aljabar)',
+        stimulus: 'Diketahui sistem persamaan linear dua variabel:\n2x + y = 13\nx - y = 2',
+        prompt: 'Nilai x yang memenuhi sistem persamaan linear dua variabel tersebut adalah ....',
+        options: [
+          '3',
+          '4',
+          '5',
+          '7'
+        ],
+        correctIndex: 2,
+        explanation: 'Jumlahkan kedua persamaan untuk mengeliminasi y: (2x + y) + (x - y) = 13 + 2 → 3x = 15 → x = 5.'
+      },
+      {
+        number: 2,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'SPLDV (Himpunan Penyelesaian)',
+        stimulus: 'Diketahui sistem persamaan:\nx + 2y = 10\n3x - y = 9',
+        prompt: 'Himpunan penyelesaian (x, y) yang tepat dari sistem persamaan tersebut adalah ....',
+        options: [
+          '{(2, 4)}',
+          '{(4, 3)}',
+          '{(3, 4)}',
+          '{(4, 2)}'
+        ],
+        correctIndex: 1,
+        explanation: 'Kalikan persamaan kedua dengan 2: 6x - 2y = 18. Jumlahkan dengan x + 2y = 10 → 7x = 28 → x = 4. Substitusi x = 4 ke x + 2y = 10 → 4 + 2y = 10 → y = 3. Jadi {(4, 3)}.'
+      },
+      {
+        number: 3,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'SPLDV (Operasi Akar Penyelesaian)',
+        stimulus: 'Penyelesaian dari sistem persamaan 3x + 2y = 12 dan x - y = -1 adalah (p, q).',
+        prompt: 'Nilai dari 2p + 3q adalah ....',
+        options: [
+          '11',
+          '13',
+          '14',
+          '15'
+        ],
+        correctIndex: 1,
+        explanation: 'Dari x - y = -1 diperoleh x = y - 1. Substitusi ke 3(y - 1) + 2y = 12 → 5y - 3 = 12 → 5y = 15 → y = 3 (q = 3), sehingga x = 2 (p = 2). Maka 2p + 3q = 2(2) + 3(3) = 4 + 9 = 13.'
+      },
+      {
+        number: 4,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Aplikasi SPLDV (Geometri)',
+        stimulus: 'Keliling sebuah taman berbentuk persegi panjang adalah 56 m. Selisih antara panjang dan lebar taman tersebut adalah 6 m.',
+        prompt: 'Luas taman persegi panjang tersebut adalah ....',
+        options: [
+          '168 m²',
+          '187 m²',
+          '192 m²',
+          '216 m²'
+        ],
+        correctIndex: 1,
+        explanation: 'K = 2(p + l) = 56 → p + l = 28. Diketahui p - l = 6. Jumlahkan kedua persamaan: 2p = 34 → p = 17 m, sehingga l = 28 - 17 = 11 m. Luas = p × l = 17 × 11 = 187 m².'
+      },
+      {
+        number: 5,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Aplikasi SPLDV (Perbandingan Usia)',
+        stimulus: 'Jumlah umur Ayah dan Budi saat ini adalah 50 tahun. Lima tahun yang akan datang, perbandingan umur Ayah dan Budi adalah 3 : 1.',
+        prompt: 'Selisih umur Ayah dan Budi sekarang adalah ....',
+        options: [
+          '25 tahun',
+          '30 tahun',
+          '35 tahun',
+          '40 tahun'
+        ],
+        correctIndex: 1,
+        explanation: 'Misalkan umur sekarang A dan B: A + B = 50. Lima tahun mendatang: (A + 5) : (B + 5) = 3 : 1 → A + 5 = 3B + 15 → A - 3B = 10. Eliminasi A: (A + B) - (A - 3B) = 50 - 10 → 4B = 40 → B = 10 tahun dan A = 40 tahun. Selisih = 40 - 10 = 30 tahun.'
+      },
+      {
+        number: 6,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Bangun Ruang Sisi Datar (Kubus)',
+        stimulus: 'Diketahui keliling alas sebuah kubus berbentuk persegi adalah 36 cm.',
+        prompt: 'Volume kubus tersebut adalah ....',
+        options: [
+          '216 cm³',
+          '512 cm³',
+          '729 cm³',
+          '1.000 cm³'
+        ],
+        correctIndex: 2,
+        explanation: 'Keliling alas persegi = 4s = 36 cm → s = 36 / 4 = 9 cm. Volume kubus = s³ = 9³ = 729 cm³.'
+      },
+      {
+        number: 7,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Bangun Ruang Sisi Datar (Kubus)',
+        stimulus: 'Luas alas sebuah kubus adalah 64 cm².',
+        prompt: 'Luas permukaan seluruh kubus tersebut adalah ....',
+        options: [
+          '256 cm²',
+          '384 cm²',
+          '486 cm²',
+          '512 cm²'
+        ],
+        correctIndex: 1,
+        explanation: 'Kubus memiliki 6 sisi persegi yang kongruen dengan luas masing-masing s² = 64 cm². Luas permukaan = 6 × 64 = 384 cm².'
+      },
+      {
+        number: 8,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Bangun Ruang Sisi Datar (Balok)',
+        stimulus: 'Perbandingan panjang, lebar, dan tinggi sebuah balok adalah 4 : 3 : 2. Jika volume balok tersebut adalah 192 cm³.',
+        prompt: 'Luas permukaan balok tersebut adalah ....',
+        options: [
+          '104 cm²',
+          '192 cm²',
+          '208 cm²',
+          '216 cm²'
+        ],
+        correctIndex: 2,
+        explanation: 'Misal p = 4x, l = 3x, t = 2x. V = 4x · 3x · 2x = 24x³ = 192 → x³ = 8 → x = 2. Maka p = 8 cm, l = 6 cm, t = 4 cm. Luas permukaan = 2(pl + pt + lt) = 2(48 + 32 + 24) = 2(104) = 208 cm².'
+      },
+      {
+        number: 9,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Bangun Ruang Sisi Datar (Balok)',
+        stimulus: 'Sebuah balok memiliki panjang 12 cm, lebar 9 cm, dan panjang diagonal ruang 17 cm.',
+        prompt: 'Volume balok tersebut adalah ....',
+        options: [
+          '756 cm³',
+          '864 cm³',
+          '972 cm³',
+          '1.080 cm³'
+        ],
+        correctIndex: 1,
+        explanation: 'Gunakan rumus diagonal ruang: d² = p² + l² + t² → 17² = 12² + 9² + t² → 289 = 144 + 81 + t² → t² = 289 - 225 = 64 → t = 8 cm. Volume = 12 × 9 × 8 = 864 cm³.'
+      },
+      {
+        number: 10,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Bangun Ruang Sisi Datar (Limas)',
+        stimulus: 'Sebuah limas segi empat beraturan memiliki alas berbentuk persegi dengan panjang sisi 10 cm dan tinggi segitiga bidang tegak 13 cm.',
+        prompt: 'Luas permukaan limas tersebut adalah ....',
+        options: [
+          '260 cm²',
+          '340 cm²',
+          '360 cm²',
+          '420 cm²'
+        ],
+        correctIndex: 2,
+        explanation: 'Luas alas = 10 × 10 = 100 cm². Jumlah luas 4 segitiga tegak = 4 × (½ × 10 × 13) = 4 × 65 = 260 cm². Luas permukaan = 100 + 260 = 360 cm².'
+      },
+      {
+        number: 11,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Bangun Ruang Sisi Datar (Limas)',
+        stimulus: 'Alas sebuah limas berbentuk segitiga siku-siku dengan panjang sisi-sisinya 6 cm, 8 cm, dan 10 cm. Jika tinggi limas tersebut adalah 15 cm.',
+        prompt: 'Volume limas tersebut adalah ....',
+        options: [
+          '120 cm³',
+          '180 cm³',
+          '240 cm³',
+          '360 cm³'
+        ],
+        correctIndex: 0,
+        explanation: 'Sisi penyiku segitiga adalah 6 cm dan 8 cm (10 cm adalah sisi miring). Luas alas = ½ × 6 × 8 = 24 cm². Volume limas = ⅓ × L_alas × t = ⅓ × 24 × 15 = 120 cm³.'
+      },
+      {
+        number: 12,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Bangun Ruang Sisi Datar (Prisma)',
+        stimulus: 'Alas sebuah prisma berbentuk belah ketupat dengan panjang kedua diagonalnya 12 cm dan 16 cm. Jika tinggi prisma tersebut adalah 15 cm.',
+        prompt: 'Luas permukaan prisma tersebut adalah ....',
+        options: [
+          '696 cm²',
+          '792 cm²',
+          '840 cm²',
+          '960 cm²'
+        ],
+        correctIndex: 1,
+        explanation: 'Sisi belah ketupat: s = √(6² + 8²) = √100 = 10 cm, sehingga keliling alas = 4 × 10 = 40 cm. Luas alas = ½ × 12 × 16 = 96 cm². Luas permukaan = 2(L_alas) + (K_alas × t) = 2(96) + (40 × 15) = 192 + 600 = 792 cm².'
+      },
+      {
+        number: 13,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Bangun Ruang Sisi Datar (Prisma)',
+        stimulus: 'Sebuah prisma tegak memiliki alas berbentuk segitiga siku-siku dengan ukuran sisi 5 cm, 12 cm, dan 13 cm. Tinggi prisma tersebut adalah 20 cm.',
+        prompt: 'Volume prisma tersebut adalah ....',
+        options: [
+          '300 cm³',
+          '600 cm³',
+          '650 cm³',
+          '1.200 cm³'
+        ],
+        correctIndex: 1,
+        explanation: 'Luas alas segitiga siku-siku = ½ × 5 × 12 = 30 cm². Volume prisma = L_alas × t = 30 × 20 = 600 cm³.'
+      },
+      {
+        number: 14,
+        level: 'Pilihan Ganda • L1 (C2)',
+        topic: 'Lingkaran (Keliling & Jari-jari)',
+        stimulus: 'Diketahui keliling sebuah lingkaran adalah 62,8 cm dengan nilai π = 3,14.',
+        prompt: 'Panjang jari-jari lingkaran tersebut adalah ....',
+        options: [
+          '5 cm',
+          '10 cm',
+          '15 cm',
+          '20 cm'
+        ],
+        correctIndex: 1,
+        explanation: 'K = 2πr → 62,8 = 2 × 3,14 × r → 62,8 = 6,28 × r → r = 62,8 / 6,28 = 10 cm.'
+      },
+      {
+        number: 15,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Lingkaran (Keliling & Luas)',
+        stimulus: 'Keliling sebuah lingkaran adalah 88 cm (gunakan π = 22/7).',
+        prompt: 'Luas lingkaran tersebut adalah ....',
+        options: [
+          '154 cm²',
+          '308 cm²',
+          '616 cm²',
+          '1.232 cm²'
+        ],
+        correctIndex: 2,
+        explanation: 'K = 2 × (22/7) × r = 88 → (44/7)r = 88 → r = 14 cm. Luas = πr² = (22/7) × 14 × 14 = 22 × 28 = 616 cm².'
+      },
+      {
+        number: 16,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Lingkaran (Luas Juring)',
+        stimulus: 'Sebuah juring lingkaran memiliki sudut pusat 72° dan panjang jari-jari 14 cm (gunakan π = 22/7).',
+        prompt: 'Luas juring lingkaran tersebut adalah ....',
+        options: [
+          '123,2 cm²',
+          '154,0 cm²',
+          '308,0 cm²',
+          '616,0 cm²'
+        ],
+        correctIndex: 0,
+        explanation: 'Luas juring = (72° / 360°) × (22/7) × 14 × 14 = (1/5) × 616 = 123,2 cm².'
+      },
+      {
+        number: 17,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Lingkaran (Sudut pada Lingkaran)',
+        stimulus: 'Pada sebuah lingkaran berpusat di O, titik A, B, dan C terletak pada keliling lingkaran sehingga AB merupakan diameter lingkaran. Diketahui besar sudut keliling ∠CAB = 32°.',
+        prompt: 'Besar sudut pusat ∠BOC yang menghadap busur BC adalah ....',
+        options: [
+          '32°',
+          '58°',
+          '64°',
+          '116°'
+        ],
+        correctIndex: 2,
+        explanation: 'Sudut pusat ∠BOC dan sudut keliling ∠BAC (∠CAB) menghadap busur yang sama, yaitu busur BC. Maka ∠BOC = 2 × ∠CAB = 2 × 32° = 64°.'
+      },
+      {
+        number: 18,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Bangun Ruang Sisi Lengkung (Tabung)',
+        stimulus: 'Sebuah tabung memiliki panjang jari-jari alas 7 cm dan tinggi 15 cm (gunakan π = 22/7).',
+        prompt: 'Luas permukaan tabung tersebut adalah ....',
+        options: [
+          '660 cm²',
+          '814 cm²',
+          '968 cm²',
+          '1.122 cm²'
+        ],
+        correctIndex: 2,
+        explanation: 'Luas permukaan tabung = 2πr(r + t) = 2 × (22/7) × 7 × (7 + 15) = 44 × 22 = 968 cm².'
+      },
+      {
+        number: 19,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Bangun Ruang Sisi Lengkung (Tabung)',
+        stimulus: 'Diketahui luas alas sebuah tabung adalah 154 cm² dan tingginya 12 cm (gunakan π = 22/7).',
+        prompt: 'Luas selimut tabung tersebut adalah ....',
+        options: [
+          '264 cm²',
+          '528 cm²',
+          '682 cm²',
+          '836 cm²'
+        ],
+        correctIndex: 1,
+        explanation: 'L_alas = πr² = 154 → (22/7)r² = 154 → r² = 49 → r = 7 cm. Luas selimut = 2πrt = 2 × (22/7) × 7 × 12 = 44 × 12 = 528 cm².'
+      },
+      {
+        number: 20,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Bangun Ruang Sisi Lengkung (Tabung)',
+        stimulus: 'Sebuah tabung memiliki panjang diameter alas 20 cm dan tinggi 14 cm (gunakan π = 22/7).',
+        prompt: 'Volume tabung tersebut adalah ....',
+        options: [
+          '1.400 cm³',
+          '2.200 cm³',
+          '4.400 cm³',
+          '8.800 cm³'
+        ],
+        correctIndex: 2,
+        explanation: 'Diameter d = 20 cm → jari-jari r = 10 cm. Volume tabung = πr²t = (22/7) × 10² × 14 = 22 × 100 × 2 = 4.400 cm³.'
+      },
+      {
+        number: 21,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Bangun Ruang Sisi Lengkung (Kerucut)',
+        stimulus: 'Diketahui panjang diameter alas kerucut 14 cm dan tingginya 24 cm (gunakan π = 22/7).',
+        prompt: 'Luas permukaan kerucut tersebut adalah ....',
+        options: [
+          '550 cm²',
+          '616 cm²',
+          '704 cm²',
+          '770 cm²'
+        ],
+        correctIndex: 2,
+        explanation: 'r = 14 / 2 = 7 cm, t = 24 cm. Garis pelukis s = √(7² + 24²) = √(49 + 576) = √625 = 25 cm. Luas permukaan = πr(r + s) = (22/7) × 7 × (7 + 25) = 22 × 32 = 704 cm².'
+      },
+      {
+        number: 22,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Bangun Ruang Sisi Lengkung (Kerucut)',
+        stimulus: 'Jaring-jaring selimut sebuah kerucut berupa juring lingkaran dengan sudut pusat 216° dan panjang jari-jari 15 cm.',
+        prompt: 'Tinggi kerucut yang terbentuk dari jaring-jaring tersebut adalah ....',
+        options: [
+          '9 cm',
+          '12 cm',
+          '13 cm',
+          '14 cm'
+        ],
+        correctIndex: 1,
+        explanation: 'Jari-jari juring menjadi garis pelukis kerucut: s = 15 cm. Jari-jari alas kerucut r = (216° / 360°) × 15 = (3/5) × 15 = 9 cm. Maka tinggi kerucut t = √(s² - r²) = √(15² - 9²) = √(225 - 81) = √144 = 12 cm.'
+      },
+      {
+        number: 23,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Bangun Ruang Sisi Lengkung (Kerucut)',
+        stimulus: 'Diketahui keliling alas sebuah kerucut adalah 62,8 cm dan tinggi kerucut 24 cm (gunakan π = 3,14).',
+        prompt: 'Luas selimut kerucut tersebut adalah ....',
+        options: [
+          '753,6 cm²',
+          '785,0 cm²',
+          '816,4 cm²',
+          '1.099,0 cm²'
+        ],
+        correctIndex: 1,
+        explanation: 'K = 2πr = 62,8 → r = 10 cm. Garis pelukis s = √(10² + 24²) = √(100 + 576) = √676 = 26 cm. Luas selimut = πrs = 3,14 × 10 × 26 = 816,4 cm².'
+      },
+      {
+        number: 24,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Bangun Ruang Sisi Lengkung (Bola)',
+        stimulus: 'Diketahui volume sebuah bola adalah 288π cm³.',
+        prompt: 'Luas permukaan bola tersebut adalah ....',
+        options: [
+          '72π cm²',
+          '108π cm²',
+          '144π cm²',
+          '216π cm²'
+        ],
+        correctIndex: 2,
+        explanation: 'V = (4/3)πr³ = 288π → r³ = (288 × 3) / 4 = 216 → r = 6 cm. Luas permukaan bola = 4πr² = 4 × π × 6² = 144π cm².'
+      },
+      {
+        number: 25,
+        level: 'Pilihan Ganda • L3 (C4)',
+        topic: 'Bangun Ruang Sisi Lengkung (Bola)',
+        stimulus: 'Luas permukaan sebuah bola padat adalah 616 cm² (gunakan π = 22/7).',
+        prompt: 'Volume bola tersebut adalah ....',
+        options: [
+          '1.078,00 cm³',
+          '1.437,33 cm³',
+          '1.848,00 cm³',
+          '2.156,00 cm³'
+        ],
+        correctIndex: 1,
+        explanation: 'L = 4πr² = 616 → 4 × (22/7) × r² = 616 → (88/7)r² = 616 → r² = 49 → r = 7 cm. Volume = (4/3) × (22/7) × 7³ = (4/3) × 1.078 = 4.312 / 3 = 1.437,33 cm³.'
+      },
+      {
+        number: 26,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Aplikasi SPLDV (Geometri)',
+        stimulus: 'Keliling sebidang tanah berbentuk persegi panjang adalah 64 m, sedangkan selisih panjang dan lebarnya adalah 8 m.',
+        prompt: 'Luas sebidang tanah tersebut adalah ....',
+        options: [
+          '192 m²',
+          '220 m²',
+          '240 m²',
+          '256 m²'
+        ],
+        correctIndex: 2,
+        explanation: '2(p + l) = 64 → p + l = 32. Diketahui p - l = 8. Jumlahkan: 2p = 40 → p = 20 m, maka l = 32 - 20 = 12 m. Luas = 20 × 12 = 240 m².'
+      },
+      {
+        number: 27,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Aplikasi SPLDV (Bilangan)',
+        stimulus: 'Jumlah dua buah bilangan cacah adalah 43, sedangkan selisih kedua bilangan tersebut adalah 11.',
+        prompt: 'Nilai kedua bilangan tersebut berturut-turut adalah ....',
+        options: [
+          '25 dan 18',
+          '27 dan 16',
+          '28 dan 15',
+          '30 dan 13'
+        ],
+        correctIndex: 1,
+        explanation: 'Misal bilangan itu x dan y: x + y = 43 dan x - y = 11. Jumlahkan: 2x = 54 → x = 27. Substitusi: 27 + y = 43 → y = 16. Jadi kedua bilangan adalah 27 dan 16.'
+      },
+      {
+        number: 28,
+        level: 'Pilihan Ganda • L1 (C1)',
+        topic: 'Jaring-jaring Bangun Ruang',
+        stimulus: 'Suatu jaring-jaring bangun ruang sisi datar tersusun atas sebuah bidang datar berbentuk persegi sebagai alas dan empat buah bidang datar berbentuk segitiga sama kaki yang kongruen.',
+        prompt: 'Nama bangun ruang yang terbentuk dari jaring-jaring tersebut adalah ....',
+        options: [
+          'Prisma segitiga',
+          'Prisma segi empat',
+          'Limas segitiga',
+          'Limas segi empat beraturan'
+        ],
+        correctIndex: 3,
+        explanation: 'Bangun ruang dengan satu alas berbentuk persegi dan empat sisi tegak berbentuk segitiga sama kaki yang bertemu di satu titik puncak adalah limas segi empat beraturan.'
+      },
+      {
+        number: 29,
+        level: 'Pilihan Ganda • L2 (C3)',
+        topic: 'Lingkaran (Luas Juring)',
+        stimulus: 'Diketahui panjang jari-jari sebuah lingkaran adalah 20 cm dan besar sudut pusat juringnya adalah 90° (gunakan π = 3,14).',
+        prompt: 'Luas juring lingkaran tersebut adalah ....',
+        options: [
+          '157 cm²',
+          '314 cm²',
+          '628 cm²',
+          '1.256 cm²'
+        ],
+        correctIndex: 1,
+        explanation: 'Luas juring = (90° / 360°) × 3,14 × 20² = (1/4) × 3,14 × 400 = 3,14 × 100 = 314 cm².'
+      },
+      {
+        number: 30,
+        level: 'Pilihan Ganda • L1 (C1)',
+        topic: 'Jaring-jaring Bangun Ruang Sisi Lengkung',
+        stimulus: 'Jaring-jaring sebuah bangun ruang sisi lengkung terdiri atas tepat satu buah daerah lingkaran dan satu buah juring lingkaran.',
+        prompt: 'Nama bangun ruang yang terbentuk dari jaring-jaring tersebut adalah ....',
+        options: [
+          'Tabung',
+          'Kerucut',
+          'Bola',
+          'Setengah bola tertutup'
+        ],
+        correctIndex: 1,
+        explanation: 'Jaring-jaring kerucut tersusun atas satu lingkaran penuh sebagai alas dan satu juring lingkaran sebagai selimut kerucut.'
+      }
+    ];
+
+    // Koreksi tepat kunci soal nomor 23: 3.14 * 10 * 26 = 816.4 (indeks 2)
+    questionsData[22].correctIndex = 2;
+
+    // ================= STATE APLIKASI =================
+    let currentIndex = 0;
+    let questionStatus = new Array(questionsData.length).fill(null);
+    let tempSingleSelection = null;
+
+    // State Timer Ujian: 2 jam 15 menit = (2 * 3600) + (15 * 60) = 8100 detik
+    const EXAM_DURATION_SECONDS = (2 * 3600) + (15 * 60);
+    let remainingSeconds = EXAM_DURATION_SECONDS;
+    let timerInterval = null;
+
+    // ================= REFERENSI ELEMEN DOM =================
+    const welcomeScreen = document.getElementById('welcome-screen');
+    const quizScreen = document.getElementById('quiz-screen');
+    const resultScreen = document.getElementById('result-screen');
+    const statsBar = document.getElementById('stats-bar');
+
+    const statTimer = document.getElementById('stat-timer');
+    const statCurrent = document.getElementById('stat-current');
+    const statTotal = document.getElementById('stat-total');
+    const statCorrect = document.getElementById('stat-correct');
+    const statWrong = document.getElementById('stat-wrong');
+    const statUnanswered = document.getElementById('stat-unanswered');
+
+    const questionNavGrid = document.getElementById('question-nav-grid');
+    const qNumberBadge = document.getElementById('q-number-badge');
+    const qLevelBadge = document.getElementById('q-level-badge');
+    const qTopicBadge = document.getElementById('q-topic-badge');
+    const qStimulusBox = document.getElementById('q-stimulus-box');
+    const qPrompt = document.getElementById('q-prompt');
+    const optionsContainer = document.getElementById('options-container');
+
+    const btnStart = document.getElementById('btn-start');
+    const btnPrevUnanswered = document.getElementById('btn-prev-unanswered');
+    const btnNextUnanswered = document.getElementById('btn-next-unanswered');
+    const btnRestart = document.getElementById('btn-restart');
+
+    // Elemen Modal Popup
+    const feedbackModal = document.getElementById('feedback-modal');
+    const modalCard = document.getElementById('modal-card');
+    const modalBadge = document.getElementById('modal-badge');
+    const modalTitle = document.getElementById('modal-title');
+    const modalBody = document.getElementById('modal-body');
+    const btnModalContinue = document.getElementById('btn-modal-continue');
+
+    // ================= FUNGSI PEMBANTU STATISTIK & NAVIGASI =================
+    function getStats() {
+      let correct = 0;
+      let wrong = 0;
+      let unanswered = 0;
+
+      for (let i = 0; i < questionStatus.length; i++) {
+        if (questionStatus[i] === null) {
+          unanswered++;
+        } else if (questionStatus[i].isCorrect) {
+          correct++;
+        } else {
+          wrong++;
+        }
+      }
+      return { correct, wrong, unanswered };
+    }
+
+    function updateStatsUI() {
+      const { correct, wrong, unanswered } = getStats();
+      statCurrent.textContent = currentIndex + 1;
+      statTotal.textContent = questionsData.length;
+      statCorrect.textContent = correct;
+      statWrong.textContent = wrong;
+      statUnanswered.textContent = unanswered;
+    }
+
+    function formatTime(totalSec) {
+      const hrs = Math.floor(totalSec / 3600);
+      const mins = Math.floor((totalSec % 3600) / 60);
+      const secs = totalSec % 60;
+      return [
+        String(hrs).padStart(2, '0'),
+        String(mins).padStart(2, '0'),
+        String(secs).padStart(2, '0')
+      ].join(':');
+    }
+
+    function stopExamTimer() {
+      if (timerInterval !== null) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    function startExamTimer() {
+      stopExamTimer();
+      remainingSeconds = EXAM_DURATION_SECONDS;
+      statTimer.textContent = formatTime(remainingSeconds);
+
+      timerInterval = setInterval(() => {
+        remainingSeconds--;
+        if (remainingSeconds <= 0) {
+          remainingSeconds = 0;
+          statTimer.textContent = '00:00:00';
+          handleTimeUp();
+        } else {
+          statTimer.textContent = formatTime(remainingSeconds);
+        }
+      }, 1000);
+    }
+
+    function handleTimeUp() {
+      stopExamTimer();
+      feedbackModal.classList.add('hidden');
+
+      for (let i = 0; i < questionStatus.length; i++) {
+        if (questionStatus[i] === null) {
+          questionStatus[i] = { isCorrect: false, isTimeUp: true };
+        }
+      }
+      updateStatsUI();
+
+      showModal({
+        mode: 'wrong',
+        badgeText: 'WAKTU HABIS',
+        titleText: 'Waktu Ujian Telah Berakhir!',
+        bodyHtml: '<p>Durasi ujian <strong>2 jam 15 menit</strong> telah habis. Seluruh jawaban Anda telah dikumpulkan secara otomatis.</p>',
+        buttonText: 'Lihat Rekapitulasi Hasil →',
+        onClose: () => {
+          showFinalResult();
+        }
+      });
+    }
+
+    function findPrevUnansweredIndex(fromIdx) {
+      for (let i = fromIdx - 1; i >= 0; i--) {
+        if (questionStatus[i] === null) return i;
+      }
+      return -1;
+    }
+
+    function findNextUnansweredIndex(fromIdx) {
+      for (let i = fromIdx + 1; i < questionsData.length; i++) {
+        if (questionStatus[i] === null) return i;
+      }
+      for (let i = 0; i < fromIdx; i++) {
+        if (questionStatus[i] === null) return i;
+      }
+      return -1;
+    }
+
+    function renderNavGrid() {
+      questionNavGrid.innerHTML = '';
+      questionsData.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = q.number;
+
+        const isAnswered = questionStatus[idx] !== null;
+        const isActive = idx === currentIndex;
+
+        if (isAnswered) {
+          btn.disabled = true;
+          btn.title = `Soal ${q.number} sudah dijawab dan dikunci`;
+          btn.className = 'py-1.5 text-xs font-bold rounded border-2 border-black bg-black text-white opacity-40 cursor-not-allowed';
+        } else if (isActive) {
+          btn.className = 'py-1.5 text-xs font-extrabold rounded border-2 border-black bg-black text-white ring-2 ring-black ring-offset-1 cursor-pointer';
+        } else {
+          btn.title = `Buka Soal ${q.number} (Belum dijawab)`;
+          btn.className = 'py-1.5 text-xs font-bold rounded border-2 border-black bg-white text-black hover:bg-black hover:text-white transition-colors cursor-pointer';
+          btn.addEventListener('click', () => {
+            loadQuestion(idx);
+          });
+        }
+
+        questionNavGrid.appendChild(btn);
+      });
+    }
+
+    // ================= RENDER SOAL AKTIF =================
+    function loadQuestion(index) {
+      if (questionStatus[index] !== null) {
+        const nextIdx = findNextUnansweredIndex(index);
+        if (nextIdx === -1) {
+          showFinalResult();
+          return;
+        }
+        index = nextIdx;
+      }
+
+      currentIndex = index;
+      const q = questionsData[currentIndex];
+      tempSingleSelection = null;
+
+      updateStatsUI();
+      renderNavGrid();
+
+      const prevIdx = findPrevUnansweredIndex(currentIndex);
+      const nextIdx = findNextUnansweredIndex(currentIndex);
+      btnPrevUnanswered.disabled = (prevIdx === -1);
+      btnNextUnanswered.disabled = (nextIdx === -1 || nextIdx === currentIndex);
+
+      qNumberBadge.textContent = `Soal ${q.number} dari ${questionsData.length}`;
+      qLevelBadge.textContent = q.level;
+      qTopicBadge.textContent = q.topic;
+
+      if (q.stimulus && q.stimulus.trim() !== '') {
+        qStimulusBox.textContent = q.stimulus;
+        qStimulusBox.classList.remove('hidden');
+      } else {
+        qStimulusBox.textContent = '';
+        qStimulusBox.classList.add('hidden');
+      }
+
+      qPrompt.textContent = q.prompt;
+      renderSingleOptions(q);
+    }
+
+    function renderSingleOptions(q) {
+      optionsContainer.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D'];
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isSelected = tempSingleSelection === idx;
+
+        btn.className = `w-full text-left p-4 rounded-xl border-2 border-black flex items-start gap-3 transition-colors cursor-pointer ${
+          isSelected ? 'bg-black text-white font-semibold' : 'bg-white text-black hover:bg-neutral-100'
+        }`;
+
+        btn.innerHTML = `
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg border-2 ${
+            isSelected ? 'border-white bg-white text-black' : 'border-black bg-white text-black'
+          } text-xs font-extrabold shrink-0 mt-0.5">${letters[idx]}</span>
+          <span class="text-sm sm:text-base leading-relaxed">${optText}</span>
+        `;
+
+        btn.addEventListener('click', () => {
+          tempSingleSelection = idx;
+          renderSingleOptions(q);
+          handleSubmitAnswer();
+        });
+
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    // ================= POPUP MODAL (HIJAU BENAR / MERAH SALAH) =================
+    function showModal({ mode, badgeText, titleText, bodyHtml, buttonText, onClose }) {
+      modalCard.className = 'w-full max-w-lg rounded-2xl border-4 p-6 sm:p-7 shadow-2xl transition-all';
+      modalBadge.className = 'px-3 py-1 rounded-lg text-xs sm:text-sm font-extrabold uppercase tracking-wider';
+      btnModalContinue.className = 'w-full py-3.5 px-6 rounded-xl font-bold text-sm sm:text-base cursor-pointer transition-opacity hover:opacity-90 border-2';
+
+      if (mode === 'correct') {
+        modalCard.classList.add('bg-green-50', 'border-green-700', 'text-green-950');
+        modalBadge.classList.add('bg-green-700', 'text-white');
+        btnModalContinue.classList.add('bg-green-700', 'text-white', 'border-green-800');
+      } else {
+        modalCard.classList.add('bg-red-50', 'border-red-700', 'text-red-950');
+        modalBadge.classList.add('bg-red-700', 'text-white');
+        btnModalContinue.classList.add('bg-red-700', 'text-white', 'border-red-800');
+      }
+
+      modalBadge.textContent = badgeText;
+      modalTitle.textContent = titleText;
+      modalBody.innerHTML = bodyHtml;
+      btnModalContinue.textContent = buttonText;
+
+      feedbackModal.classList.remove('hidden');
+
+      btnModalContinue.onclick = () => {
+        feedbackModal.classList.add('hidden');
+        if (typeof onClose === 'function') {
+          onClose();
+        }
+      };
+    }
+
+    // ================= PEMERIKSAAN & PENGUNCIAN JAWABAN =================
+    function handleSubmitAnswer() {
+      const q = questionsData[currentIndex];
+      const letters = ['A', 'B', 'C', 'D'];
+
+      if (tempSingleSelection === null) return;
+
+      const isCorrect = (tempSingleSelection === q.correctIndex);
+      const correctAnswerText = `${letters[q.correctIndex]}. ${q.options[q.correctIndex]}`;
+
+      // Kunci permanen jawaban soal ini
+      questionStatus[currentIndex] = { isCorrect };
+      updateStatsUI();
+      renderNavGrid();
+
+      const nextUnansweredIdx = findNextUnansweredIndex(currentIndex);
+      const isAllFinished = (nextUnansweredIdx === -1);
+
+      showModal({
+        mode: isCorrect ? 'correct' : 'wrong',
+        badgeText: isCorrect ? 'JAWABAN BENAR' : 'JAWABAN SALAH',
+        titleText: isCorrect ? 'Tepat Sekali!' : 'Kurang Tepat!',
+        bodyHtml: `
+          <div class="p-3 rounded-xl border ${isCorrect ? 'border-green-700 bg-green-100/70' : 'border-red-700 bg-red-100/70'}">
+            <div class="text-xs font-extrabold uppercase mb-1">Kunci Jawaban:</div>
+            <div class="text-sm font-semibold">${correctAnswerText}</div>
+          </div>
+          <p class="pt-1"><strong>Pembahasan:</strong> ${q.explanation}</p>
+          <p class="text-xs italic opacity-80 pt-1">*Jawaban pada soal nomor ${q.number} telah dikunci dan tidak dapat diubah.</p>
+        `,
+        buttonText: isAllFinished ? 'Lihat Rekapitulasi Hasil Akhir →' : 'Lanjut ke Soal Berikutnya →',
+        onClose: () => {
+          if (isAllFinished) {
+            showFinalResult();
+          } else {
+            loadQuestion(nextUnansweredIdx);
+          }
+        }
+      });
+    }
+
+    // ================= TAMPILKAN HASIL AKHIR =================
+    function showFinalResult() {
+      stopExamTimer();
+      const { correct, wrong } = getStats();
+      const score = Math.round((correct / questionsData.length) * 100);
+
+      quizScreen.classList.add('hidden');
+      resultScreen.classList.remove('hidden');
+
+      document.getElementById('final-correct').textContent = correct;
+      document.getElementById('final-wrong').textContent = wrong;
+      document.getElementById('final-score').textContent = score;
+    }
+
+    // ================= EVENT LISTENERS =================
+    btnStart.addEventListener('click', () => {
+      welcomeScreen.classList.add('hidden');
+      quizScreen.classList.remove('hidden');
+      statsBar.classList.remove('hidden');
+      startExamTimer();
+      loadQuestion(0);
+    });
+
+    btnPrevUnanswered.addEventListener('click', () => {
+      const prevIdx = findPrevUnansweredIndex(currentIndex);
+      if (prevIdx !== -1) {
+        loadQuestion(prevIdx);
+      }
+    });
+
+    btnNextUnanswered.addEventListener('click', () => {
+      const nextIdx = findNextUnansweredIndex(currentIndex);
+      if (nextIdx !== -1 && nextIdx !== currentIndex) {
+        loadQuestion(nextIdx);
+      }
+    });
+
+    btnRestart.addEventListener('click', () => {
+      stopExamTimer();
+      questionStatus = new Array(questionsData.length).fill(null);
+      currentIndex = 0;
+      remainingSeconds = EXAM_DURATION_SECONDS;
+      statTimer.textContent = formatTime(remainingSeconds);
+      resultScreen.classList.add('hidden');
+      statsBar.classList.add('hidden');
+      welcomeScreen.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
