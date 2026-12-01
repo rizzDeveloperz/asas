@@ -15,10 +15,6 @@
       font-family: 'Inter', sans-serif;
       background-color: #ffffff;
       color: #000000;
-      -webkit-user-select: none;
-      -moz-user-select: none;
-      -ms-user-select: none;
-      user-select: none;
     }
     ::-webkit-scrollbar {
       width: 6px;
@@ -33,24 +29,7 @@
     }
   </style>
 </head>
-<body class="bg-white text-black min-h-screen flex flex-col justify-between antialiased select-none">
-
-  <!-- Banner Notifikasi Peringatan Keamanan di Bagian Atas -->
-  <div id="top-alert-banner" class="hidden fixed top-0 left-0 right-0 z-50 border-b-4 border-black bg-black text-white px-4 py-3.5 shadow-xl transition-all">
-    <div class="max-w-4xl mx-auto flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3">
-        <span id="top-alert-badge" class="bg-white text-black text-xs font-extrabold px-2.5 py-1 rounded uppercase tracking-wider shrink-0">
-          PERINGATAN
-        </span>
-        <p id="top-alert-text" class="text-xs sm:text-sm font-bold leading-snug">
-          Pesan peringatan keamanan...
-        </p>
-      </div>
-      <button id="btn-close-top-alert" type="button" class="text-xs font-extrabold uppercase border border-white px-2.5 py-1 rounded hover:bg-white hover:text-black transition-colors shrink-0 cursor-pointer">
-        Tutup
-      </button>
-    </div>
-  </div>
+<body class="bg-white text-black min-h-screen flex flex-col justify-between antialiased selection:bg-black selection:text-white">
 
   <!-- Header Minimalis Hitam Putih -->
   <header class="border-b-2 border-black bg-white sticky top-0 z-30">
@@ -134,7 +113,6 @@
           <li><strong>Sistem Evaluasi Langsung:</strong> Klik salah satu pilihan jawaban yang tersedia, maka sistem langsung mengunci jawaban tersebut dan memunculkan <strong>Popup Hijau (Jawaban Benar)</strong> atau <strong>Popup Merah (Jawaban Salah)</strong> lengkap dengan pembahasan sesuai isi buku.</li>
           <li><strong>Penguncian Permanen:</strong> Jika Anda sudah menjawab suatu soal, Anda <strong>tidak diperbolehkan mengubah jawaban</strong> maupun <strong>kembali ke soal tersebut</strong>.</li>
           <li><strong>Navigasi Soal:</strong> Anda hanya dapat berpindah atau melewati ke soal lain apabila soal tersebut <strong>belum dijawab</strong>.</li>
-          <li><strong>Aturan Anti-Kecurangan (Anti-Salin & Anti-Pindah Tab):</strong> Menyalin teks soal, klik kanan, maupun pintasan salin dilarang. Selama kuis aktif, Anda hanya diberi maksimal <strong>3 kali kesempatan</strong> berpindah tab/jendela; pada pelanggaran ke-3 ujian otomatis dikumpulkan.</li>
         </ul>
       </div>
 
@@ -926,13 +904,6 @@
     let questionStatus = new Array(questionsData.length).fill(null);
     let tempSingleSelection = null;
 
-    // State Keamanan Anti-Curang
-    let isQuizActive = false;
-    let tabSwitchCount = 0;
-    const MAX_TAB_SWITCHES = 3;
-    let lastTabSwitchTimestamp = 0;
-    let topAlertTimeout = null;
-
     // State Timer Ujian: 1 jam 15 menit = (1 * 3600) + (15 * 60) = 4500 detik
     const EXAM_DURATION_SECONDS = (1 * 3600) + (15 * 60);
     let remainingSeconds = EXAM_DURATION_SECONDS;
@@ -943,11 +914,6 @@
     const quizScreen = document.getElementById('quiz-screen');
     const resultScreen = document.getElementById('result-screen');
     const statsBar = document.getElementById('stats-bar');
-
-    const topAlertBanner = document.getElementById('top-alert-banner');
-    const topAlertBadge = document.getElementById('top-alert-badge');
-    const topAlertText = document.getElementById('top-alert-text');
-    const btnCloseTopAlert = document.getElementById('btn-close-top-alert');
 
     const statTimer = document.getElementById('stat-timer');
     const statCurrent = document.getElementById('stat-current');
@@ -976,140 +942,6 @@
     const modalTitle = document.getElementById('modal-title');
     const modalBody = document.getElementById('modal-body');
     const btnModalContinue = document.getElementById('btn-modal-continue');
-
-    // ================= NOTIFIKASI BANNER ATAS & SISTEM ANTI-CURANG =================
-    function showTopBanner(badgeText, messageText, isCritical = false) {
-      if (topAlertTimeout !== null) {
-        clearTimeout(topAlertTimeout);
-        topAlertTimeout = null;
-      }
-
-      topAlertBadge.textContent = badgeText;
-      topAlertText.textContent = messageText;
-
-      topAlertBanner.className = 'fixed top-0 left-0 right-0 z-50 border-b-4 px-4 py-3.5 shadow-xl transition-all';
-      if (isCritical) {
-        topAlertBanner.classList.add('bg-red-700', 'text-white', 'border-red-950');
-        topAlertBadge.className = 'bg-white text-red-800 text-xs font-extrabold px-2.5 py-1 rounded uppercase tracking-wider shrink-0';
-      } else {
-        topAlertBanner.classList.add('bg-black', 'text-white', 'border-neutral-700');
-        topAlertBadge.className = 'bg-white text-black text-xs font-extrabold px-2.5 py-1 rounded uppercase tracking-wider shrink-0';
-      }
-
-      topAlertBanner.classList.remove('hidden');
-
-      topAlertTimeout = setTimeout(() => {
-        topAlertBanner.classList.add('hidden');
-      }, 6500);
-    }
-
-    btnCloseTopAlert.addEventListener('click', () => {
-      topAlertBanner.classList.add('hidden');
-    });
-
-    // 1. Proteksi Anti-Salin Soal & Anti-Salin Website
-    function triggerAntiCopyAlert() {
-      if (window.getSelection) {
-        const sel = window.getSelection();
-        if (sel) sel.removeAllRanges();
-      }
-      showTopBanner(
-        'ANTI-SALIN AKTIF',
-        'Tindakan menyalin teks soal atau konten halaman dilarang demi menjaga kejujuran latihan!',
-        true
-      );
-    }
-
-    document.addEventListener('copy', (e) => {
-      e.preventDefault();
-      triggerAntiCopyAlert();
-    });
-
-    document.addEventListener('cut', (e) => {
-      e.preventDefault();
-      triggerAntiCopyAlert();
-    });
-
-    document.addEventListener('contextmenu', (e) => {
-      e.preventDefault();
-      triggerAntiCopyAlert();
-    });
-
-    document.addEventListener('selectstart', (e) => {
-      e.preventDefault();
-    });
-
-    document.addEventListener('dragstart', (e) => {
-      e.preventDefault();
-    });
-
-    document.addEventListener('keydown', (e) => {
-      const key = e.key.toLowerCase();
-      const isCtrlOrCmd = e.ctrlKey || e.metaKey;
-
-      // Blokir Ctrl+C, Ctrl+X, Ctrl+A, Ctrl+U, Ctrl+S, Ctrl+P, F12, serta Ctrl+Shift+I/J/C
-      if (
-        (isCtrlOrCmd && ['c', 'x', 'a', 'u', 's', 'p'].includes(key)) ||
-        (isCtrlOrCmd && e.shiftKey && ['i', 'j', 'c'].includes(key)) ||
-        e.key === 'F12'
-      ) {
-        e.preventDefault();
-        triggerAntiCopyAlert();
-      }
-    });
-
-    // 2. Proteksi Anti-Pindah Tab (Maksimal 3x Kesempatan)
-    function handleTabLeaveViolation() {
-      if (!isQuizActive) return;
-
-      const now = Date.now();
-      // Cegah penghitungan ganda apabila event visibilitychange dan blur terpicu bersamaan
-      if (now - lastTabSwitchTimestamp < 1200) return;
-      lastTabSwitchTimestamp = now;
-
-      tabSwitchCount++;
-      const remainingChances = MAX_TAB_SWITCHES - tabSwitchCount;
-
-      if (remainingChances > 0) {
-        showTopBanner(
-          `PERINGATAN TAB (${tabSwitchCount}/${MAX_TAB_SWITCHES})`,
-          `Anda terdeteksi meninggalkan halaman ujian! Sisa kesempatan berpindah tab Anda tinggal ${remainingChances} kali lagi sebelum jawaban dikumpulkan otomatis.`,
-          true
-        );
-      } else {
-        // Kesempatan habis (pelanggaran ke-3): Kumpulkan semua jawaban otomatis
-        isQuizActive = false;
-        stopExamTimer();
-        feedbackModal.classList.add('hidden');
-
-        for (let i = 0; i < questionStatus.length; i++) {
-          if (questionStatus[i] === null) {
-            questionStatus[i] = { isCorrect: false, isDisqualified: true };
-          }
-        }
-        updateStatsUI();
-
-        showTopBanner(
-          'BATAS PINDAH TAB HABIS',
-          'Kesempatan berpindah tab (3/3) telah habis! Seluruh jawaban Anda dikumpulkan otomatis dan ujian diakhiri.',
-          true
-        );
-
-        showFinalResult(
-          'Ujian dihentikan dan jawaban dikumpulkan otomatis karena batas maksimal berpindah tab (3 kali) telah habis.'
-        );
-      }
-    }
-
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) {
-        handleTabLeaveViolation();
-      }
-    });
-
-    window.addEventListener('blur', () => {
-      handleTabLeaveViolation();
-    });
 
     // ================= FUNGSI PEMBANTU STATISTIK & NAVIGASI =================
     function getStats() {
@@ -1175,7 +1007,6 @@
     }
 
     function handleTimeUp() {
-      isQuizActive = false;
       stopExamTimer();
       feedbackModal.classList.add('hidden');
 
@@ -1390,7 +1221,6 @@
 
     // ================= TAMPILKAN HASIL AKHIR =================
     function showFinalResult(customSummary) {
-      isQuizActive = false;
       stopExamTimer();
       const { correct, wrong } = getStats();
       const score = Math.round((correct / questionsData.length) * 100);
@@ -1414,8 +1244,6 @@
     btnStart.addEventListener('click', () => {
       questionsData = buildRandomizedQuestions();
       questionStatus = new Array(questionsData.length).fill(null);
-      tabSwitchCount = 0;
-      isQuizActive = true;
 
       welcomeScreen.classList.add('hidden');
       quizScreen.classList.remove('hidden');
@@ -1439,15 +1267,12 @@
     });
 
     btnRestart.addEventListener('click', () => {
-      isQuizActive = false;
       stopExamTimer();
       questionsData = buildRandomizedQuestions();
       questionStatus = new Array(questionsData.length).fill(null);
       currentIndex = 0;
-      tabSwitchCount = 0;
       remainingSeconds = EXAM_DURATION_SECONDS;
       statTimer.textContent = formatTime(remainingSeconds);
-      topAlertBanner.classList.add('hidden');
       resultScreen.classList.add('hidden');
       statsBar.classList.add('hidden');
       welcomeScreen.classList.remove('hidden');
