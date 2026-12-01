@@ -247,148 +247,222 @@
     /**
      * Bank Data 40 Soal Pemahaman Bacaan PJOK Kelas IX (Semester Gasal)
      * Sumber teks bacaan diambil langsung dari Buku Siswa PJOK SMP/MTs Kelas IX (Kemendikdasmen, 2025)
-     * Bab 1 (Mengoptimalkan Gerak dalam Berbagai Situasi) dan Bab 2 (Strategi Bermain dalam Tim melalui Liga Kelas)
-     * Cakupan cabang: Sepak Bola/Futsal, Bola Voli, Bola Basket, Bulu Tangkis, dan Pencak Silat.
+     * Urutan soal Bab 1 dan Bab 2 disusun secara acak (non-urut bab & non-zig-zag)
+     * serta distribusi kunci jawaban A, B, C, D telah diacak secara proporsional.
      */
     const questionsData = [
-      // ==================== BAGIAN I: BAB 1 MENGOPTIMALKAN GERAK ====================
       {
         number: 1,
-        chapter: 'Bab 1 • Hal. 3',
-        topic: 'Sepak Bola / Futsal (Integrasi Gerak)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Pernahkah kamu saat bermain futsal tiba-tiba harus mengubah arah karena pemain lawan menutup jalurmu? Otak dan kakimu seolah langsung bekerja sama sehingga kamu dapat menahan bola sebentar, mengamati situasi, lalu cepat mengoper ke teman di sisi lain. Semua terjadi hanya dalam hitungan detik, tetapi keputusan itu tepat dan timmu terhindar dari kehilangan bola.”',
-        prompt: 'Berdasarkan bacaan tersebut, hal utama yang membuat tim terhindar dari kehilangan bola saat jalur ditutup lawan adalah ....',
+        chapter: 'Bab 2 • Hal. 63',
+        topic: 'Lima Peran Liga Kelas: Pemain dan Pelatih',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“a. Pemain: Sebagai pemain, kamu menjadi ujung tombak dalam setiap pertandingan. Tugas utamamu adalah mengikuti latihan secara aktif, menjalankan strategi yang telah disusun tim, serta bermain dengan penuh semangat dan sportivitas.\nb. Pelatih: Sebagai pelatih, kamu bertanggung jawab menyusun strategi permainan, memimpin jalannya latihan, serta memberi masukan kepada teman-teman tim. Pelatih yang baik bukan yang paling keras, melainkan yang paling bisa mendengarkan dan membimbing.”',
+        prompt: 'Karakteristik pelatih yang baik dalam pembelajaran Liga Kelas menurut bacaan tersebut adalah ....',
         options: [
-          'Kekuatan tendangan jarak jauh ke arah gawang lawan secara langsung',
-          'Kerja sama otak dan kaki untuk menahan bola, mengamati situasi, lalu mengoper secara cepat dan tepat',
-          'Kecepatan berlari lurus tanpa memperhatikan posisi rekan satu tim',
-          'Menggiring bola terus-menerus seorang diri melewati seluruh pemain lawan'
+          'Pelatih yang paling keras berteriak dan memarahi pemain saat melakukan kesalahan',
+          'Pelatih yang menggantikan tugas wasit meniup peluit pelanggaran di lapangan',
+          'Pelatih yang hanya duduk diam mencatat skor pertandingan di meja panitia',
+          'Pelatih yang menyusun strategi, memimpin latihan, memotivasi, serta paling bisa mendengarkan dan membimbing tim'
         ],
-        correctIndex: 1,
-        explanation: 'Dalam bacaan halaman 3 dijelaskan bahwa kerja sama otak dan kaki untuk menahan bola sebentar, mengamati situasi, dan cepat mengoper ke teman di sisi lain membuat tim terhindar dari kehilangan bola.'
+        correctIndex: 3,
+        explanation: 'Bacaan halaman 63 menyebutkan: “Pelatih yang baik bukan yang paling keras, melainkan yang paling bisa mendengarkan dan membimbing.”'
       },
       {
         number: 2,
-        chapter: 'Bab 1 • Hal. 4',
-        topic: 'Bola Voli (Integrasi Gerak dalam Situasi Nyata)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Atau saat bermain voli, kamu melihat bola meluncur rendah ke arahmu. Dalam waktu sepersekian detik, kamu harus memutuskan, apakah bola itu perlu di-passing, atau justru dibiarkan keluar karena terlihat akan melewati garis. Keputusan yang kamu ambil dapat langsung mengubah arah permainan tim. Gerakan yang kamu lakukan bukan sekadar hasil latihan teknik dasar. Gerakan tersebut juga merupakan hasil dari kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh dengan presisi tinggi. Inilah yang disebut integrasi gerak dalam situasi nyata.”',
-        prompt: 'Pengertian “integrasi gerak dalam situasi nyata” berdasarkan bacaan tersebut adalah ....',
-        options: [
-          'Kemampuan menghafal seluruh peraturan pertandingan bola voli sebelum bertanding',
-          'Perpaduan teknik dasar dengan kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh secara presisi',
-          'Latihan fisik berulang-ulang tanpa melibatkan pengambilan keputusan taktis di lapangan',
-          'Gerakan membiarkan setiap bola yang datang dari arah lawan jatuh di lapangan sendiri'
-        ],
-        correctIndex: 1,
-        explanation: 'Integrasi gerak dalam situasi nyata didefinisikan pada halaman 4 sebagai gerakan yang lahir dari perpaduan teknik dasar, kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh dengan presisi tinggi.'
-      },
-      {
-        number: 3,
-        chapter: 'Bab 1 • Hal. 3 & 7',
-        topic: 'Konsep Dasar Gerak (Linier, Kurvilinier, Angular)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Ingatlah kembali materi pelajaran di kelas VIII tentang mengefektifkan gerak. Pada bab tersebut, kamu mempelajari berbagai jenis gerak seperti gerak linier (lari sprint), gerak kurvilinier (lintasan bola saat shooting), dan gerak angular (ayunan lengan saat melempar). Misalnya, saat kamu berlari lalu melempar bola, dalam gerak itu terjadi kombinasi antara gerak linier (lari) dan gerak angular (melempar).”',
-        prompt: 'Berdasarkan bacaan tersebut, pasangan jenis gerak dan contohnya yang paling tepat adalah ....',
-        options: [
-          'Gerak linier: ayunan lengan saat melempar; Gerak angular: lari sprint',
-          'Gerak kurvilinier: lari sprint; Gerak linier: lintasan bola saat shooting',
-          'Gerak linier: lari sprint; Gerak kurvilinier: lintasan bola saat shooting; Gerak angular: ayunan lengan saat melempar',
-          'Gerak angular: lintasan parabola bola voli; Gerak kurvilinier: sikap diam berdiri tegak'
-        ],
-        correctIndex: 2,
-        explanation: 'Bacaan menyebutkan secara eksplisit: gerak linier (lari sprint), gerak kurvilinier (lintasan bola saat shooting), dan gerak angular (ayunan lengan saat melempar).'
-      },
-      {
-        number: 4,
-        chapter: 'Bab 1 • Hal. 7–8',
-        topic: 'Bola Basket (Catch-and-Shoot)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Catch-and-shoot merupakan gerakan menembak bola ke ring secara langsung segera setelah pemain menerima umpan tanpa melakukan dribble atau langkah tambahan. Gerakan ini membutuhkan koordinasi yang cepat antara mata, tangan, dan tubuh agar tembakan bisa tepat sasaran. Teknik ini sering digunakan saat pemain mendapat ruang tembak yang sempit dan harus segera mengambil kesempatan sebelum dijaga lawan.”',
-        prompt: 'Ciri utama teknik catch-and-shoot dalam permainan bola basket berdasarkan teks tersebut adalah ....',
-        options: [
-          'Menangkap bola lalu menggiringnya melewati dua pemain lawan sebelum menembak',
-          'Menembak bola ke ring secara langsung setelah menerima umpan tanpa melakukan dribble atau langkah tambahan',
-          'Melakukan tiga langkah panjang sambil memantulkan bola sebelum melompat ke ring',
-          'Mengoper kembali bola ke rekan satu tim ketika berada di ruang tembak yang sempit'
-        ],
-        correctIndex: 1,
-        explanation: 'Sesuai bacaan halaman 8, catch-and-shoot adalah menembak bola ke ring secara langsung segera setelah menerima umpan tanpa melakukan dribble atau langkah tambahan.'
-      },
-      {
-        number: 5,
         chapter: 'Bab 1 • Hal. 8',
         topic: 'Sepak Bola (Kombinasi Dribble and Pass)',
         stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Dalam permainan sepak bola, kamu sering melihat pemain menggiring bola (dribble) terlebih dahulu sebelum mengoper (pass) kepada temannya. Gerakan ini disebut sebagai kombinasi dribble dan pass. Artinya, pemain melakukan dua gerak dasar secara berurutan: menguasai bola sambil bergerak maju, lalu langsung memberikan umpan ke arah yang tepat. Keduanya harus dilakukan dengan cepat dan tepat agar bola tidak direbut lawan. Kombinasi ini penting dalam menciptakan peluang gol dan menjaga alur permainan tetap hidup.”',
         prompt: 'Tujuan utama dilakukannya kombinasi dribble dan pass secara cepat dan tepat dalam permainan sepak bola adalah ....',
         options: [
-          'Mengulur waktu pertandingan agar pemain lawan kelelahan mengejar bola',
           'Mencegah bola direbut lawan, menciptakan peluang gol, dan menjaga alur permainan tetap hidup',
+          'Mengulur waktu pertandingan agar pemain lawan kelelahan mengejar bola',
           'Menunjukkan keterampilan individu menggiring bola di area pertahanan sendiri',
           'Memaksa wasit menghentikan pertandingan karena pelanggaran lawan'
         ],
-        correctIndex: 1,
+        correctIndex: 0,
         explanation: 'Bacaan menjelaskan bahwa dribble dan pass harus dilakukan cepat dan tepat agar bola tidak direbut lawan, menciptakan peluang gol, dan menjaga alur permainan tetap hidup.'
       },
       {
-        number: 6,
-        chapter: 'Bab 1 • Hal. 8',
-        topic: 'Bulu Tangkis (Kombinasi Step-and-Hit)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Step-and-Hit dilakukan dalam permainan bulu tangkis. Saat bermain bulu tangkis, pemain sering kali melakukan langkah cepat (step) untuk mendekati shuttlecock, lalu langsung melakukan pukulan (hit). Kombinasi gerakan ini disebut step-and-hit. Gerakannya terlihat sederhana, tetapi memerlukan koordinasi antara kaki dan tangan agar pemain bisa tepat waktu memukul shuttlecock. Jika langkahnya terlambat atau ayunannya tidak pas, pukulan bisa meleset atau tidak bertenaga. Step-and-hit membantu pemain tetap agresif dan responsif dalam permainan yang cepat seperti bulu tangkis.”',
-        prompt: 'Dampak yang terjadi apabila langkah kaki pemain terlambat saat melakukan teknik step-and-hit adalah ....',
+        number: 3,
+        chapter: 'Bab 1 • Hal. 18–20',
+        topic: 'Bulu Tangkis (Gerak Lanjutan Kompleks)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Gerak lanjutan kompleks merupakan kemampuan menggabungkan berbagai gerak dasar menjadi satu rangkaian yang cerdas, adaptif, dan efektif. Kemampuan ini merupakan bentuk tertinggi dari keterampilan gerak. Misalnya ketika bermain bulu tangkis, saat lawan menyerang kamu bergerak cepat ke belakang, melompat, dan memukul shuttlecock ke sudut lapangan. Itu bukan satu gerakan, melainkan gabungan dari beberapa gerakan dasar seperti langkah kaki (footwork), lompatan, dan ayunan raket. Karena sudah terlatih, semua gerakan itu menyatu menjadi satu rangkaian yang mulus.”',
+        prompt: 'Tiga gerakan dasar yang menyatu menjadi gerak lanjutan kompleks saat mengantisipasi serangan lawan di sudut belakang lapangan bulu tangkis adalah ....',
         options: [
-          'Shuttlecock akan melambung lebih tinggi dan sulit dijangkau lawan',
-          'Pukulan dapat meleset atau menjadi tidak bertenaga',
-          'Koordinasi antara kaki dan tangan otomatis menjadi lebih seimbang',
-          'Pemain memperoleh tambahan poin karena menghemat tenaga'
+          'Duduk, mengayun raket, dan menangkap shuttlecock',
+          'Lari zig-zag, melempar bola, dan mendarat satu kaki',
+          'Langkah kaki (footwork), lompatan, dan ayunan raket',
+          'Sikap kuda-kuda, tangkisan tangan, dan tendangan lurus'
+        ],
+        correctIndex: 2,
+        explanation: 'Bacaan halaman 19–20 menyebutkan bahwa bergerak cepat ke belakang, melompat, dan memukul shuttlecock merupakan gabungan langkah kaki (footwork), lompatan, dan ayunan raket.'
+      },
+      {
+        number: 4,
+        chapter: 'Bab 2 • Hal. 79–80',
+        topic: 'Sistem Pertandingan Round Robin dan Perhitungan Poin',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Sistem round robin adalah format pertandingan yang setiap tim bertemu dengan semua tim lain satu kali (atau lebih, bila putarannya ganda). Jika ada empat tim, setiap tim akan bermain 3 kali (melawan 3 lawan yang berbeda). Poin dihitung berdasarkan hasil: Menang = 3 poin, seri = 1 poin, kalah = 0 poin. Pemenang liga ditentukan oleh jumlah poin terbanyak dan jika sama biasanya dilihat dari selisih gol atau kriteria tambahan lain.”',
+        prompt: 'Jika dalam Liga Kelas sistem round robin terdapat 4 tim dan sebuah tim meraih hasil 2 kali menang serta 1 kali seri, total poin yang diperoleh tim tersebut adalah ....',
+        options: [
+          '5 poin',
+          '7 poin',
+          '6 poin',
+          '9 poin'
         ],
         correctIndex: 1,
-        explanation: 'Dalam teks halaman 8 disebutkan dengan jelas: “Jika langkahnya terlambat atau ayunannya tidak pas, pukulan bisa meleset atau tidak bertenaga.”'
+        explanation: 'Berdasarkan aturan poin halaman 80 (menang = 3, seri = 1, kalah = 0): (2 × 3 poin) + (1 × 1 poin) = 6 + 1 = 7 poin.'
+      },
+      {
+        number: 5,
+        chapter: 'Bab 2 • Hal. 53',
+        topic: 'Klasifikasi Olahraga Perorangan dan Beregu (Tabel 2.1)',
+        stimulus: 'Bacalah Tabel 2.1 Aktivitas Olahraga Perorangan dan Beregu:\n• Olahraga Perorangan: Bulu tangkis (tunggal atau ganda), Tenis meja, Lari cepat/sprint, Senam irama atau kreasi individu, Pencak silat.\n• Olahraga Beregu atau Tim: Futsal, Bola voli, Bola basket, Bola tangan, Kasti.',
+        prompt: 'Kelompok cabang olahraga yang termasuk kategori “Olahraga Beregu atau Tim” dalam Tabel 2.1 adalah ....',
+        options: [
+          'Bulu tangkis, pencak silat, dan tenis meja',
+          'Pencak silat, bola voli, dan lari cepat',
+          'Bola basket, bulu tangkis, dan senam irama',
+          'Futsal, bola voli, dan bola basket'
+        ],
+        correctIndex: 3,
+        explanation: 'Berdasarkan Tabel 2.1 halaman 53, olahraga beregu atau tim mencakup Futsal, Bola voli, Bola basket, Bola tangan, dan Kasti; sedangkan Bulu tangkis dan Pencak silat masuk kategori perorangan.'
+      },
+      {
+        number: 6,
+        chapter: 'Bab 1 • Hal. 35–37',
+        topic: 'Pencak Silat (Kontrol Tubuh dan Ketepatan Gerak)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kontrol tubuh artinya kemampuan untuk menjaga keseimbangan, posisi, dan arah tubuh, baik saat diam maupun saat bergerak. Misalnya, saat kamu melakukan tendangan, elakan, atau menjatuhkan lawan dalam pencak silat, tubuh kamu harus tetap stabil agar tidak kehilangan keseimbangan atau mudah terkena serangan balasan. Gambar 1.35: Kontrol tubuh untuk mempertahankan keseimbangan dalam pencak silat ketika lawan melakukan guntingan.”',
+        prompt: 'Mengapa kontrol tubuh yang stabil sangat krusial saat pesilat melakukan tendangan, elakan, atau menghadapi guntingan lawan?',
+        options: [
+          'Agar pesilat dapat bergerak lambat tanpa mengeluarkan keringat',
+          'Agar wasit langsung menghentikan pertandingan sebelum ronde pertama usai',
+          'Agar tubuh tetap stabil, tidak kehilangan keseimbangan, dan tidak mudah terkena serangan balasan lawan',
+          'Agar pesilat tidak perlu menggunakan sikap kuda-kuda dasar lagi'
+        ],
+        correctIndex: 2,
+        explanation: 'Bacaan halaman 36 menjelaskan bahwa kontrol tubuh menjaga keseimbangan dan kestabilan saat melakukan tendangan, elakan, atau menghadapi guntingan agar tidak mudah terkena serangan balasan.'
       },
       {
         number: 7,
-        chapter: 'Bab 1 • Hal. 9',
-        topic: 'Perbedaan Kombinasi Gerak dan Rangkaian Gerak',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kombinasi gerak merupakan penggabungan dua atau lebih gerak dasar dalam satu tindakan atau momen tertentu. Fokusnya adalah gerakan yang saling melengkapi dalam satu aksi. Adapun rangkaian gerak adalah serangkaian kombinasi gerak yang dilakukan secara berurutan dan terencana. Fokusnya ada pada alur atau urutan gerakan yang saling terhubung tanpa jeda.”',
-        prompt: 'Perbedaan mendasar antara kombinasi gerak dan rangkaian gerak menurut bacaan tersebut terletak pada ....',
+        chapter: 'Bab 1 • Hal. 7–8',
+        topic: 'Bola Basket (Catch-and-Shoot)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Catch-and-shoot merupakan gerakan menembak bola ke ring secara langsung segera setelah pemain menerima umpan tanpa melakukan dribble atau langkah tambahan. Gerakan ini membutuhkan koordinasi yang cepat antara mata, tangan, dan tubuh agar tembakan bisa tepat sasaran. Teknik ini sering digunakan saat pemain mendapat ruang tembak yang sempit dan harus segera mengambil kesempatan sebelum dijaga lawan.”',
+        prompt: 'Ciri utama teknik catch-and-shoot dalam permainan bola basket berdasarkan teks tersebut adalah ....',
         options: [
-          'Kombinasi gerak hanya dilakukan pada olahraga perorangan, sedangkan rangkaian gerak pada olahraga beregu',
-          'Kombinasi gerak berfokus pada penggabungan gerak yang saling melengkapi dalam satu aksi, sedangkan rangkaian gerak berfokus pada alur urutan gerakan terencana yang terhubung tanpa jeda',
-          'Kombinasi gerak memerlukan jeda istirahat lama, sedangkan rangkaian gerak tidak memerlukan latihan',
-          'Kombinasi gerak menggunakan alat bantu bola, sedangkan rangkaian gerak tidak menggunakan alat apa pun'
+          'Menembak bola ke ring secara langsung setelah menerima umpan tanpa melakukan dribble atau langkah tambahan',
+          'Menangkap bola lalu menggiringnya melewati dua pemain lawan sebelum menembak',
+          'Melakukan tiga langkah panjang sambil memantulkan bola sebelum melompat ke ring',
+          'Mengoper kembali bola ke rekan satu tim ketika berada di ruang tembak yang sempit'
         ],
-        correctIndex: 1,
-        explanation: 'Bacaan halaman 9 membedakan keduanya: kombinasi gerak berfokus pada gerak yang saling melengkapi dalam satu aksi/momen, sedangkan rangkaian gerak berfokus pada alur atau urutan gerakan berurutan yang saling terhubung tanpa jeda.'
+        correctIndex: 0,
+        explanation: 'Sesuai bacaan halaman 8, catch-and-shoot adalah menembak bola ke ring secara langsung segera setelah menerima umpan tanpa melakukan dribble atau langkah tambahan.'
       },
       {
         number: 8,
+        chapter: 'Bab 2 • Hal. 87–88',
+        topic: 'Futsal (Strategi Menyerang & Bertahan pada Uji Kompetensi Bab 2)',
+        stimulus: 'Bacalah kutipan Uji Kompetensi Bab 2 (halaman 87–88) berikut:\n“a. Strategi Menyerang (Offense): Peragakan pola serangan sederhana seperti Wall pass (umpan satu-dua di sayap lalu tembakan ke gawang) dan Rotasi 3–2 (3 pemain depan + 2 pendukung belakang).\nb. Strategi Bertahan (Defense): Peragakan pola bertahan seperti Man to man marking (menjaga lawan satu-satu) dan Zone defense (menutup area lapangan tertentu).”',
+        prompt: 'Berdasarkan bacaan tersebut, pengertian pola serangan “wall pass” dan pola bertahan “zone defense” secara berurutan adalah ....',
+        options: [
+          'Menjaga lawan satu-satu; dan menutup area lapangan tertentu',
+          'Umpan satu-dua di sayap lalu tembakan ke gawang; dan menutup area lapangan tertentu',
+          'Formasi 3 pemain depan + 2 belakang; dan menjaga lawan satu-satu',
+          'Menendang bola langsung ke dinding pantul; dan menyerang dengan lima pemain'
+        ],
+        correctIndex: 1,
+        explanation: 'Uji Kompetensi Bab 2 mendefinisikan wall pass sebagai umpan satu-dua di sayap lalu tembakan ke gawang, dan zone defense sebagai strategi menutup area lapangan tertentu.'
+      },
+      {
+        number: 9,
         chapter: 'Bab 1 • Hal. 10–11',
         topic: 'Bola Voli (Kombinasi dan Rangkaian Gerak Smash)',
         stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Perhatikan gambar gerakan smash dalam permainan bola voli: Lari Awalan → Tolakan → Melayang → Pukulan → Mendarat. Amatilah setiap tahap dalam gerakan smash. Jelaskan alasannya, misalnya: \'melibatkan tolakan kaki dan ayunan tangan secara bersamaan\' atau \'menyatu dalam urutan tanpa jeda\'.”',
         prompt: 'Urutan tahapan rangkaian gerak smash dalam permainan bola voli yang tepat sesuai bacaan adalah ....',
         options: [
           'Tolakan → Lari awalan → Pukulan → Melayang → Mendarat',
-          'Lari awalan → Tolakan → Melayang → Pukulan → Mendarat',
           'Melayang → Lari awalan → Tolakan → Mendarat → Pukulan',
-          'Lari awalan → Melayang → Pukulan → Tolakan → Mendarat'
+          'Lari awalan → Melayang → Pukulan → Tolakan → Mendarat',
+          'Lari awalan → Tolakan → Melayang → Pukulan → Mendarat'
         ],
-        correctIndex: 1,
+        correctIndex: 3,
         explanation: 'Berdasarkan Gambar 1.7 pada halaman 10, urutan rangkaian gerak smash bola voli yang tepat adalah: Lari Awalan → Tolakan → Melayang → Pukulan → Mendarat.'
       },
       {
-        number: 9,
-        chapter: 'Bab 1 • Hal. 12',
-        topic: 'Sepak Bola / Futsal (Kombinasi & Rangkaian Gerak)',
-        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.8 & 1.9) berikut:\n“1. Futsal:\nKombinasi Gerak: Menerima bola → Menggiring → Mengoper ke teman.\nRangkaian Gerak: Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang.”',
-        prompt: 'Berdasarkan bagan tersebut, urutan rangkaian gerak dasar saat menyentuh/mengoper bola dalam futsal adalah ....',
+        number: 10,
+        chapter: 'Bab 1 • Hal. 26–27',
+        topic: 'Penerapan Gerak dalam Situasi Nyata (Tabel 1.4)',
+        stimulus: 'Bacalah kutipan Tabel 1.4 buku PJOK berikut:\n“1. Permainan Invasi (Futsal): Situasi berada di tengah lapangan dan lawan sedang menekan → Gerak: Menutup ruang tembak, menggiring, membuka ruang, mengoper, menendang.\n2. Permainan Net/Wall (Bola Voli): Bola datang dari lawan dan harus dikembalikan secara terorganisasi → Gerak: Receive, set, smash.\n4. Permainan Net/Wall (Bulu Tangkis): Lawan mengarahkan shuttlecock ke sudut lapangan → Gerak: Footwork, antisipasi arah shuttlecock, pukulan cepat.”',
+        prompt: 'Berdasarkan Tabel 1.4, tindakan gerak yang tepat ketika lawan mengarahkan shuttlecock ke sudut lapangan dalam permainan bulu tangkis adalah ....',
         options: [
-          'Sentuh bola dengan kaki bagian dalam → Tarik kaki → Posisi awal → Gerakan seimbang',
-          'Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang',
-          'Gerakan seimbang → Posisi awal → Sentuh bola dengan ujung kaki → Tarik kaki',
-          'Tarik kaki → Gerakan seimbang → Posisi awal → Sentuh bola dengan tumit'
+          'Melakukan footwork, mengantisipasi arah shuttlecock, dan melakukan pukulan cepat',
+          'Menutup ruang tembak, menggiring, dan melakukan tendangan keras',
+          'Melakukan receive bawah, set ke pengumpan, lalu melompat smash',
+          'Berlari zig-zag mengelilingi garis lapangan sambil menjaga tiang'
         ],
-        correctIndex: 1,
-        explanation: 'Sesuai Gambar 1.9 pada halaman 12, urutan rangkaian gerak dalam futsal adalah: Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang.'
+        correctIndex: 0,
+        explanation: 'Tabel 1.4 baris nomor 4 menyatakan bahwa saat lawan mengarahkan shuttlecock ke sudut lapangan, gerak yang dilakukan adalah footwork, antisipasi arah shuttlecock, dan pukulan cepat.'
       },
       {
-        number: 10,
+        number: 11,
+        chapter: 'Bab 1 • Hal. 3',
+        topic: 'Sepak Bola / Futsal (Integrasi Gerak)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Pernahkah kamu saat bermain futsal tiba-tiba harus mengubah arah karena pemain lawan menutup jalurmu? Otak dan kakimu seolah langsung bekerja sama sehingga kamu dapat menahan bola sebentar, mengamati situasi, lalu cepat mengoper ke teman di sisi lain. Semua terjadi hanya dalam hitungan detik, tetapi keputusan itu tepat dan timmu terhindar dari kehilangan bola.”',
+        prompt: 'Berdasarkan bacaan tersebut, hal utama yang membuat tim terhindar dari kehilangan bola saat jalur ditutup lawan adalah ....',
+        options: [
+          'Kekuatan tendangan jarak jauh ke arah gawang lawan secara langsung',
+          'Kecepatan berlari lurus tanpa memperhatikan posisi rekan satu tim',
+          'Kerja sama otak dan kaki untuk menahan bola, mengamati situasi, lalu mengoper secara cepat dan tepat',
+          'Menggiring bola terus-menerus seorang diri melewati seluruh pemain lawan'
+        ],
+        correctIndex: 2,
+        explanation: 'Dalam bacaan halaman 3 dijelaskan bahwa kerja sama otak dan kaki untuk menahan bola sebentar, mengamati situasi, dan cepat mengoper ke teman di sisi lain membuat tim terhindar dari kehilangan bola.'
+      },
+      {
+        number: 12,
+        chapter: 'Bab 2 • Hal. 66–67',
+        topic: 'Pembagian Peran Non-Pemain (Aktivitas 2.6)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Contoh berikut untuk kelas berisi 36 siswa. Kelas dibagi menjadi empat tim: A, B, C, dan D. Setiap tim terdiri atas sembilan orang dengan pembagian peran sebagai berikut: Lima Pemain (bertanding di lapangan), Satu Pelatih, Satu Wasit, Satu Skorer, dan Satu Jurnalis. Catatan penting: Peran non-pemain (pelatih, wasit, skorer, jurnalis) akan bertugas saat timnya tidak bermain.”',
+        prompt: 'Kapan siswa yang memegang peran non-pemain (wasit, skorer, jurnalis) melaksanakan tugas perangkat pertandingannya?',
+        options: [
+          'Saat timnya sendiri sedang bertanding melawan tim lawan di lapangan',
+          'Saat timnya sedang tidak bermain (mengawasi dan mencatat laga dua tim lain)',
+          'Hanya pada pertemuan terakhir saat upacara penyerahan sertifikat juara',
+          'Sebelum jam pelajaran PJOK dimulai di dalam ruang kelas'
+        ],
+        correctIndex: 1,
+        explanation: 'Catatan penting pada halaman 67 menyebutkan bahwa peran non-pemain bertugas memimpin, mencatat, dan meliput pertandingan saat timnya sendiri tidak bermain.'
+      },
+      {
+        number: 13,
+        chapter: 'Bab 2 • Hal. 82',
+        topic: 'Perhitungan Durasi dan Pertemuan Liga Kelas',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Jika Liga Kelas menggunakan sistem setengah kompetisi dengan empat tim (A, B, C, D) dan total 6 pertandingan, lama waktu yang dibutuhkan tergantung durasi satu pertandingan dan jumlah pertandingan yang dimainkan dalam satu pertemuan. Durasi satu pertandingan: misalnya 20–30 menit. Jumlah pertandingan per pertemuan idealnya dua pertandingan supaya semua peran dapat bergantian dengan nyaman. Total pertandingan adalah enam. Dua pertandingan per pertemuan dapat selesai dalam tiga pertemuan.”',
+        prompt: 'Berapa pertemuan yang dibutuhkan untuk menyelesaikan seluruh 6 pertandingan Liga Kelas apabila dalam satu pertemuan hanya dapat diadakan satu pertandingan karena keterbatasan waktu?',
+        options: [
+          '2 pertemuan',
+          '3 pertemuan',
+          '4 pertemuan',
+          '6 pertemuan'
+        ],
+        correctIndex: 3,
+        explanation: 'Pada halaman 82–83 dijelaskan bahwa jika total ada 6 pertandingan dan hanya bisa mengadakan 1 pertandingan per pertemuan, maka Liga Kelas membutuhkan waktu 6 pertemuan.'
+      },
+      {
+        number: 14,
+        chapter: 'Bab 1 • Hal. 21–22',
+        topic: 'Bola Basket (Ciri Gerak Lanjutan Kompleks pada Lay-Up)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Gerak lanjutan kompleks memiliki beberapa ciri penting. Pertama, gerakan ini menggabungkan banyak gerak sekaligus, tidak hanya dua, tetapi bisa tiga, empat, bahkan lebih, yang terjadi bersamaan atau sangat cepat secara berurutan. Contohnya saat pemain bola basket melakukan lay-up: ia berlari, melompat, mengayun tangan, dan mengarahkan bola, semuanya terjadi dalam satu aksi yang singkat, tetapi padat. Kedua, gerak ini membutuhkan koordinasi tubuh yang tinggi. Ketiga, menuntut pintar beradaptasi. Keempat, penuh strategi. Terakhir, membuat tubuh bergerak lebih efisien dan hemat energi.”',
+        prompt: 'Empat gerakan yang tergabung dalam satu aksi singkat saat pemain bola basket melakukan lay-up adalah ....',
+        options: [
+          'Berlari, melompat, mengayun tangan, dan mengarahkan bola ke ring',
+          'Berdiri diam, memantulkan bola di tempat, menunduk, dan mengoper ke belakang',
+          'Melakukan kuda-kuda, menangkis bola, berputar, dan menangkap bola',
+          'Berjalan mundur, melompat dua kaki, menyundul bola, dan mendarat'
+        ],
+        correctIndex: 0,
+        explanation: 'Bacaan halaman 21 secara eksplisit mencontohkan lay-up bola basket sebagai gabungan gerak berlari, melompat, mengayun tangan, dan mengarahkan bola dalam satu aksi singkat.'
+      },
+      {
+        number: 15,
         chapter: 'Bab 1 • Hal. 13',
         topic: 'Bola Voli (Kombinasi & Rangkaian Gerak Passing/Serangan)',
         stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.12 & 1.13) berikut:\n“3. Bola Voli:\nKombinasi Gerak: Receive → Set → Smash oleh pemain berbeda.\nRangkaian Gerak: Kaki dibuka → Lutut ditekuk → Badan condong → Perkenaan bola dalam bola voli lengan bagian atas (bawah/forearm) → Dorong ke depan.”',
@@ -403,202 +477,125 @@
         explanation: 'Gambar 1.12 halaman 13 mencantumkan kombinasi gerak dalam permainan bola voli oleh pemain berbeda secara berurutan yaitu: Receive → Set → Smash.'
       },
       {
-        number: 11,
-        chapter: 'Bab 1 • Hal. 13',
-        topic: 'Pencak Silat (Kombinasi & Rangkaian Gerak)',
-        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.14 & 1.15) berikut:\n“4. Pencak Silat:\nKombinasi Gerak: Kuda-kuda → Tangkisan → Pukulan.\nRangkaian Gerak: Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali.”',
-        prompt: 'Berdasarkan bacaan tersebut, urutan rangkaian gerak teknik pukulan dalam pencak silat yang benar adalah ....',
-        options: [
-          'Pukul ke depan → Kuda-kuda → Tangan siap → Tarik kembali',
-          'Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali',
-          'Tangan siap → Tarik kembali → Kuda-kuda → Pukul ke depan',
-          'Kuda-kuda → Pukul ke depan → Tarik kembali → Tangan siap'
-        ],
-        correctIndex: 1,
-        explanation: 'Pada Gambar 1.15 halaman 13 tertulis urutan rangkaian gerak pencak silat: Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali.'
-      },
-      {
-        number: 12,
-        chapter: 'Bab 1 • Hal. 17–18',
-        topic: 'Sepak Bola / Futsal (Aktivitas 1.2 Game Futsal Serang Terus)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aturan Mini Game (Aktivitas 1.2 Game Futsal Serang Terus!):\n1. Permainan 4 vs 4 atau 5 vs 5.\n2. Bola dimulai dari tengah lapangan.\n3. Setiap tim harus melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (contoh: dribble → oper → shoot).\nFokus yang Diamati: Apakah kalian dapat menggabungkan gerakan seperti dribble + oper dengan benar? Apakah tim mampu menyusun pola serangan yang mengalir (rangkaian gerak)? Bagaimana kerja sama dan pergerakan tanpa bola?”',
-        prompt: 'Syarat sah mencetak gol dalam aturan Mini Game Futsal pada Aktivitas 1.2 adalah ....',
-        options: [
-          'Pemain langsung menendang bola ke gawang dari garis tengah tanpa mengoper',
-          'Setiap tim melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (misalnya dribble → oper → shoot)',
-          'Gol hanya boleh dicetak menggunakan sundulan kepala di dalam kotak penalti',
-          'Seluruh pemain bertahan di depan gawang sendiri selama 5 menit penuh'
-        ],
-        correctIndex: 1,
-        explanation: 'Aturan nomor 3 pada halaman 17 menyatakan bahwa setiap tim harus melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (contoh: dribble → oper → shoot).'
-      },
-      {
-        number: 13,
-        chapter: 'Bab 1 • Hal. 18–20',
-        topic: 'Bulu Tangkis (Gerak Lanjutan Kompleks)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Gerak lanjutan kompleks merupakan kemampuan menggabungkan berbagai gerak dasar menjadi satu rangkaian yang cerdas, adaptif, dan efektif. Kemampuan ini merupakan bentuk tertinggi dari keterampilan gerak. Misalnya ketika bermain bulu tangkis, saat lawan menyerang kamu bergerak cepat ke belakang, melompat, dan memukul shuttlecock ke sudut lapangan. Itu bukan satu gerakan, melainkan gabungan dari beberapa gerakan dasar seperti langkah kaki (footwork), lompatan, dan ayunan raket. Karena sudah terlatih, semua gerakan itu menyatu menjadi satu rangkaian yang mulus.”',
-        prompt: 'Tiga gerakan dasar yang menyatu menjadi gerak lanjutan kompleks saat mengantisipasi serangan lawan di sudut belakang lapangan bulu tangkis adalah ....',
-        options: [
-          'Duduk, mengayun raket, dan menangkap shuttlecock',
-          'Langkah kaki (footwork), lompatan, dan ayunan raket',
-          'Lari zig-zag, melempar bola, dan mendarat satu kaki',
-          'Sikap kuda-kuda, tangkisan tangan, dan tendangan lurus'
-        ],
-        correctIndex: 1,
-        explanation: 'Bacaan halaman 19–20 menyebutkan bahwa bergerak cepat ke belakang, melompat, dan memukul shuttlecock merupakan gabungan langkah kaki (footwork), lompatan, dan ayunan raket.'
-      },
-      {
-        number: 14,
-        chapter: 'Bab 1 • Hal. 20',
-        topic: 'Tahapan Menguasai Gerak Lanjutan Kompleks',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Sebagai siswa IX, kamu dapat belajar sampai ke tahap gerak lanjutan kompleks dengan cara sebagai berikut:\n1. Menguasai gerakan dasar terlebih dahulu.\n2. Berlatih menggabungkan dua gerakan sekaligus.\n3. Berlatih dalam permainan nyata.\n4. Mengulang latihan secara rutin.\n5. Belajar dari contoh (menonton video permainan atau melihat teman bermain).”',
-        prompt: 'Langkah paling awal yang harus ditempuh siswa kelas IX untuk mencapai tahap gerak lanjutan kompleks adalah ....',
-        options: [
-          'Langsung mengikuti turnamen antarkota tanpa latihan dasar',
-          'Menguasai gerakan dasar terlebih dahulu seperti cara memukul, melangkah, atau melompat dengan benar',
-          'Meniru gerakan tersulit atlet profesional tanpa pengulangan latihan',
-          'Hanya menonton video pertandingan tanpa pernah mempraktikkannya di lapangan'
-        ],
-        correctIndex: 1,
-        explanation: 'Langkah pertama pada halaman 20 adalah menguasai gerakan dasar terlebih dahulu (misalnya memukul, melangkah, atau melompat dengan benar).'
-      },
-      {
-        number: 15,
-        chapter: 'Bab 1 • Hal. 21–22',
-        topic: 'Bola Basket (Ciri Gerak Lanjutan Kompleks pada Lay-Up)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Gerak lanjutan kompleks memiliki beberapa ciri penting. Pertama, gerakan ini menggabungkan banyak gerak sekaligus, tidak hanya dua, tetapi bisa tiga, empat, bahkan lebih, yang terjadi bersamaan atau sangat cepat secara berurutan. Contohnya saat pemain bola basket melakukan lay-up: ia berlari, melompat, mengayun tangan, dan mengarahkan bola, semuanya terjadi dalam satu aksi yang singkat, tetapi padat. Kedua, gerak ini membutuhkan koordinasi tubuh yang tinggi. Ketiga, menuntut pintar beradaptasi. Keempat, penuh strategi. Terakhir, membuat tubuh bergerak lebih efisien dan hemat energi.”',
-        prompt: 'Empat gerakan yang tergabung dalam satu aksi singkat saat pemain bola basket melakukan lay-up adalah ....',
-        options: [
-          'Berdiri diam, memantulkan bola di tempat, menunduk, dan mengoper ke belakang',
-          'Berlari, melompat, mengayun tangan, dan mengarahkan bola ke ring',
-          'Melakukan kuda-kuda, menangkis bola, berputar, dan menangkap bola',
-          'Berjalan mundur, melompat dua kaki, menyundul bola, dan mendarat'
-        ],
-        correctIndex: 1,
-        explanation: 'Bacaan halaman 21 secara eksplisit mencontohkan lay-up bola basket sebagai gabungan gerak berlari, melompat, mengayun tangan, dan mengarahkan bola dalam satu aksi singkat.'
-      },
-      {
         number: 16,
-        chapter: 'Bab 1 • Hal. 22–23',
-        topic: 'Bola Basket & Sepak Bola (Crossover Dribble & Kecerdasan Kinestetik)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Contoh gerak lanjutan kompleks pada Bola Basket: Crossover dribble, lalu melompat dan menembak sambil menghindari blok lawan. Mata, tangan, kaki, dan keseimbangan tubuh harus bekerja serempak.\nManfaat yang tidak kalah penting, latihan ini membuat otak dan tubuhmu makin terhubung. Kamu menjadi lebih sadar terhadap aktivitas yang dilakukan tubuh sendiri. Inilah yang disebut kecerdasan kinestetik, yaitu kemampuan untuk mengontrol dan memahami gerakan tubuh.”',
-        prompt: 'Berdasarkan bacaan tersebut, pengertian dari “kecerdasan kinestetik” adalah ....',
+        chapter: 'Bab 2 • Hal. 52–53',
+        topic: 'Tujuan Utama Liga Kelas (Sport Education Model)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“1. Tahap Orientasi dan Pengantar:\nLiga Kelas bukan hanya ajang bermain atau mencari siapa yang paling hebat. Dalam liga ini tujuan utamanya adalah belajar bekerja sama dengan teman satu tim, menyusun strategi yang cerdas, mencoba berbagai peran, dan mengembangkan sikap sportif. Dalam Liga Kelas, kemenangan bukan diukur dari jumlah poin yang kamu raih, melainkan dari cara kamu berkontribusi, mendukung tim, dan menjaga semangat kebersamaan dari awal hingga akhir musim pertandingan.”',
+        prompt: 'Ukuran kemenangan sejati dalam pembelajaran berbasis Liga Kelas menurut bacaan tersebut adalah ....',
         options: [
-          'Kemampuan menghafal seluruh rumus matematika dan fisika olahraga',
-          'Kemampuan untuk mengontrol dan memahami gerakan tubuh sendiri karena otak dan tubuh terhubung',
-          'Kemampuan berbicara lantang untuk mengkritik kesalahan rekan satu tim',
-          'Kemampuan berlari kencang tanpa memerlukan koordinasi mata dan keseimbangan'
+          'Banyaknya selisih gol atau poin yang dicetak oleh satu pemain unggulan',
+          'Cara siswa berkontribusi, mendukung tim, mencoba berbagai peran, dan menjaga semangat kebersamaan serta sportivitas',
+          'Keberhasilan mengalahkan tim lawan dengan segala cara agar menjadi juara bertahan',
+          'Jumlah penonton yang hadir di pinggir lapangan selama pertandingan berlangsung'
         ],
         correctIndex: 1,
-        explanation: 'Pada halaman 23 didefinisikan bahwa kecerdasan kinestetik adalah kemampuan untuk mengontrol dan memahami gerakan tubuh.'
+        explanation: 'Bacaan halaman 52–53 menegaskan bahwa dalam Liga Kelas, kemenangan diukur dari cara berkontribusi, mendukung tim, dan menjaga semangat kebersamaan dari awal hingga akhir musim.'
       },
       {
         number: 17,
-        chapter: 'Bab 1 • Hal. 23–24',
-        topic: 'Bola Basket (Studi Kasus Aktivitas 1.4)',
-        stimulus: 'Bacalah studi kasus buku PJOK berikut:\n“Andi sedang bermain basket dalam pertandingan sekolah. Saat ia menerima operan dari temannya, Andi langsung berlari ke ring. Namun, saat akan melakukan lay-up, Andi tersandung sehingga bola tidak masuk. Beberapa temannya mengatakan bahwa Andi terlalu terburu-buru dan tidak melihat posisi lawan.”',
-        prompt: 'Berdasarkan prinsip gerak lanjutan kompleks, faktor utama penyebab kegagalan Andi saat melakukan lay-up adalah ....',
-        options: [
-          'Ring basket terlalu tinggi untuk dijangkau oleh pemain tingkat SMP',
-          'Kurangnya koordinasi tubuh, kontrol kecepatan (terlalu terburu-buru), serta tidak membaca situasi posisi lawan',
-          'Bola basket yang digunakan terlalu berat untuk digiring menuju ring',
-          'Rekan satu tim memberikan operan bola yang terlalu lambat'
-        ],
-        correctIndex: 1,
-        explanation: 'Andi terburu-buru (kurang kontrol tubuh/koordinasi) dan tidak melihat posisi lawan (kurang membaca situasi/strategi), sehingga kehilangan keseimbangan dan tersandung.'
-      },
-      {
-        number: 18,
-        chapter: 'Bab 1 • Hal. 26–27',
-        topic: 'Penerapan Gerak dalam Situasi Nyata (Tabel 1.4)',
-        stimulus: 'Bacalah kutipan Tabel 1.4 buku PJOK berikut:\n“1. Permainan Invasi (Futsal): Situasi berada di tengah lapangan dan lawan sedang menekan → Gerak: Menutup ruang tembak, menggiring, membuka ruang, mengoper, menendang.\n2. Permainan Net/Wall (Bola Voli): Bola datang dari lawan dan harus dikembalikan secara terorganisasi → Gerak: Receive, set, smash.\n4. Permainan Net/Wall (Bulu Tangkis): Lawan mengarahkan shuttlecock ke sudut lapangan → Gerak: Footwork, antisipasi arah shuttlecock, pukulan cepat.”',
-        prompt: 'Berdasarkan Tabel 1.4, tindakan gerak yang tepat ketika lawan mengarahkan shuttlecock ke sudut lapangan dalam permainan bulu tangkis adalah ....',
-        options: [
-          'Menutup ruang tembak, menggiring, dan melakukan tendangan keras',
-          'Melakukan footwork, mengantisipasi arah shuttlecock, dan melakukan pukulan cepat',
-          'Melakukan receive bawah, set ke pengumpan, lalu melompat smash',
-          'Berlari zig-zag mengelilingi garis lapangan sambil menjaga tiang'
-        ],
-        correctIndex: 1,
-        explanation: 'Tabel 1.4 baris nomor 4 menyatakan bahwa saat lawan mengarahkan shuttlecock ke sudut lapangan, gerak yang dilakukan adalah footwork, antisipasi arah shuttlecock, dan pukulan cepat.'
-      },
-      {
-        number: 19,
-        chapter: 'Bab 1 • Hal. 28',
-        topic: 'Sepak Bola / Futsal (Aktivitas 1.6 Zona Tembak)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aktivitas 1.6 Permainan 3 vs 3 Zona Tembak: Pergerakan Menyerang dan Bertahan.\nLangkah-langkah: Buatlah lapangan mini dengan zona tembak di depan gawang. Dua tim bermain dalam sesi 3 lawan 3. Gol dinyatakan sah jika ditembak dari zona tembak dengan jarak kurang lebih 5 meter dari gawang. Penilaian berdasarkan efektivitas serangan dan koordinasi tim.”',
-        prompt: 'Ketentuan agar sebuah gol dinyatakan sah pada permainan 3 vs 3 Zona Tembak di Aktivitas 1.6 adalah ....',
-        options: [
-          'Bola ditembakkan dari luar garis tengah lapangan yang berjarak lebih dari 15 meter',
-          'Bola ditembakkan dari dalam zona tembak dengan jarak kurang lebih 5 meter dari gawang',
-          'Bola digiring masuk melewati garis gawang tanpa boleh ditendang',
-          'Gol dicetak melalui tendangan penalti setelah peluit akhir berbunyi'
-        ],
-        correctIndex: 1,
-        explanation: 'Langkah ke-3 Aktivitas 1.6 (halaman 28) menetapkan bahwa gol dinyatakan sah jika ditembak dari zona tembak dengan jarak kurang lebih 5 meter dari gawang.'
-      },
-      {
-        number: 20,
         chapter: 'Bab 1 • Hal. 29',
         topic: 'Bola Voli (Aktivitas 1.7 Trio Sentuhan Bergiliran)',
         stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aktivitas 1.7 Trio Sentuhan Bergiliran: Voli Rotasi Dinamis.\nTujuan Aktivitas: Mengembangkan koordinasi tim dan dasar teknik voli: receive, set, dan smash.\nLangkah-Langkah: (1) Bentuklah kelompok dengan anggota tiga orang. (2) Setiap pemain hanya boleh melakukan satu jenis sentuhan per giliran. (3) Setelah tiga sentuhan, pemain melakukan rotasi posisi. (4) Satu tim lain/pelatih sebagai pengumpan dari seberang net.”',
         prompt: 'Aturan khusus yang harus dilakukan setiap kelompok setelah menyelesaikan tiga sentuhan bola dalam Aktivitas 1.7 adalah ....',
         options: [
           'Keluar dari lapangan dan digantikan oleh kelompok penonton',
-          'Melakukan rotasi posisi antaranggota kelompok',
           'Memukul bola secara bersamaan oleh ketiga pemain sekaligus',
-          'Menghentikan permainan untuk mencatat skor selama lima menit'
+          'Menghentikan permainan untuk mencatat skor selama lima menit',
+          'Melakukan rotasi posisi antaranggota kelompok'
         ],
-        correctIndex: 1,
+        correctIndex: 3,
         explanation: 'Langkah ke-3 Aktivitas 1.7 (halaman 29) menyatakan bahwa setelah tiga sentuhan (receive, set, smash), pemain melakukan rotasi posisi.'
       },
       {
-        number: 21,
-        chapter: 'Bab 1 • Hal. 35–37',
-        topic: 'Pencak Silat (Kontrol Tubuh dan Ketepatan Gerak)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kontrol tubuh artinya kemampuan untuk menjaga keseimbangan, posisi, dan arah tubuh, baik saat diam maupun saat bergerak. Misalnya, saat kamu melakukan tendangan, elakan, atau menjatuhkan lawan dalam pencak silat, tubuh kamu harus tetap stabil agar tidak kehilangan keseimbangan atau mudah terkena serangan balasan. Gambar 1.35: Kontrol tubuh untuk mempertahankan keseimbangan dalam pencak silat ketika lawan melakukan guntingan.”',
-        prompt: 'Mengapa kontrol tubuh yang stabil sangat krusial saat pesilat melakukan tendangan, elakan, atau menghadapi guntingan lawan?',
+        number: 18,
+        chapter: 'Bab 2 • Hal. 60–61',
+        topic: 'Alasan Rotasi Peran dalam Liga Kelas',
+        stimulus: 'Bacalah kutipan infografik Liga Kelas (halaman 60) berikut:\n“Dalam pembelajaran Liga Kelas ini, kamu tidak akan selalu menjadi pemain saja. Selama satu musim pembelajaran, kamu akan berganti peran agar bisa merasakan pengalaman dari berbagai sudut pandang. Mengapa harus berganti peran?\n• Supaya kamu mengerti jalannya pertandingan tidak hanya dari lapangan, tetapi juga dari pinggir lapangan dan meja pencatat skor.\n• Supaya kamu lebih menghargai kerja tim, karena setiap peran sama pentingnya.\n• Supaya kamu mempunyai banyak keterampilan, mulai dari teknik, strategi, kepemimpinan, pencatatan data, sampai membuat laporan pertandingan.”',
+        prompt: 'Berikut ini yang BUKAN merupakan alasan pentingnya rotasi peran dalam pembelajaran Liga Kelas adalah ....',
         options: [
-          'Agar pesilat dapat bergerak lambat tanpa mengeluarkan keringat',
-          'Agar tubuh tetap stabil, tidak kehilangan keseimbangan, dan tidak mudah terkena serangan balasan lawan',
-          'Agar wasit langsung menghentikan pertandingan sebelum ronde pertama usai',
-          'Agar pesilat tidak perlu menggunakan sikap kuda-kuda dasar lagi'
+          'Menghindari tugas bermain di lapangan bagi siswa yang kurang berlatih',
+          'Memahami jalannya pertandingan dari berbagai sudut pandang',
+          'Menghargai kerja tim karena menyadari setiap peran sama pentingnya',
+          'Mengembangkan beragam keterampilan mulai dari teknik hingga pencatatan data'
+        ],
+        correctIndex: 0,
+        explanation: 'Rotasi peran bertujuan memperkaya sudut pandang, menumbuhkan rasa saling menghargai antarperan, dan melatih beragam keterampilan; bukan untuk menghindari bermain.'
+      },
+      {
+        number: 19,
+        chapter: 'Bab 2 • Hal. 88–89',
+        topic: 'Pengayaan Bab 2 (Aplikasi Coach Tactic Board)',
+        stimulus: 'Bacalah kutipan Pengayaan Bab 2 (halaman 88–89) berikut:\n“Mencoba Aplikasi Strategi Futsal Coach Tactic Board.\nLangkah 2: Membuat Strategi.\n1. Buka aplikasi: pilih Lapangan Futsal.\n2. Seret ikon pemain (lingkaran berwarna) ke posisi yang diinginkan. Gunakan panah untuk menunjukkan arah pergerakan pemain atau bola.\n3. Atur strategi: (a) Menyerang (contoh: passing satu-dua, rotasi 3–2, crossing), (b) Bertahan (contoh: man to man marking, zona bertahan).”',
+        prompt: 'Fungsi simbol panah saat merancang strategi permainan pada aplikasi Coach Tactic Board adalah ....',
+        options: [
+          'Menghapus seluruh ikon pemain dari layar lapangan futsal',
+          'Menghitung otomatis jumlah pelanggaran yang dilakukan wasit',
+          'Menunjukkan arah pergerakan pemain atau arah aliran bola',
+          'Mengubah warna seragam tim lawan secara acak'
+        ],
+        correctIndex: 2,
+        explanation: 'Pada Langkah 2 poin 2 (halaman 89) dijelaskan: “Gunakan panah untuk menunjukkan arah pergerakan pemain atau bola.”'
+      },
+      {
+        number: 20,
+        chapter: 'Bab 1 • Hal. 4',
+        topic: 'Bola Voli (Integrasi Gerak dalam Situasi Nyata)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Atau saat bermain voli, kamu melihat bola meluncur rendah ke arahmu. Dalam waktu sepersekian detik, kamu harus memutuskan, apakah bola itu perlu di-passing, atau justru dibiarkan keluar karena terlihat akan melewati garis. Keputusan yang kamu ambil dapat langsung mengubah arah permainan tim. Gerakan yang kamu lakukan bukan sekadar hasil latihan teknik dasar. Gerakan tersebut juga merupakan hasil dari kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh dengan presisi tinggi. Inilah yang disebut integrasi gerak dalam situasi nyata.”',
+        prompt: 'Pengertian “integrasi gerak dalam situasi nyata” berdasarkan bacaan tersebut adalah ....',
+        options: [
+          'Kemampuan menghafal seluruh peraturan pertandingan bola voli sebelum bertanding',
+          'Perpaduan teknik dasar dengan kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh secara presisi',
+          'Latihan fisik berulang-ulang tanpa melibatkan pengambilan keputusan taktis di lapangan',
+          'Gerakan membiarkan setiap bola yang datang dari arah lawan jatuh di lapangan sendiri'
         ],
         correctIndex: 1,
-        explanation: 'Bacaan halaman 36 menjelaskan bahwa kontrol tubuh menjaga keseimbangan dan kestabilan saat melakukan tendangan, elakan, atau menghadapi guntingan agar tidak mudah terkena serangan balasan.'
+        explanation: 'Integrasi gerak dalam situasi nyata didefinisikan pada halaman 4 sebagai gerakan yang lahir dari perpaduan teknik dasar, kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh dengan presisi tinggi.'
+      },
+      {
+        number: 21,
+        chapter: 'Bab 1 • Hal. 20',
+        topic: 'Tahapan Menguasai Gerak Lanjutan Kompleks',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Sebagai siswa IX, kamu dapat belajar sampai ke tahap gerak lanjutan kompleks dengan cara sebagai berikut:\n1. Menguasai gerakan dasar terlebih dahulu.\n2. Berlatih menggabungkan dua gerakan sekaligus.\n3. Berlatih dalam permainan nyata.\n4. Mengulang latihan secara rutin.\n5. Belajar dari contoh (menonton video permainan atau melihat teman bermain).”',
+        prompt: 'Langkah paling awal yang harus ditempuh siswa kelas IX untuk mencapai tahap gerak lanjutan kompleks adalah ....',
+        options: [
+          'Langsung mengikuti turnamen antarkota tanpa latihan dasar',
+          'Meniru gerakan tersulit atlet profesional tanpa pengulangan latihan',
+          'Hanya menonton video pertandingan tanpa pernah mempraktikkannya di lapangan',
+          'Menguasai gerakan dasar terlebih dahulu seperti cara memukul, melangkah, atau melompat dengan benar'
+        ],
+        correctIndex: 3,
+        explanation: 'Langkah pertama pada halaman 20 adalah menguasai gerakan dasar terlebih dahulu (misalnya memukul, melangkah, atau melompat dengan benar).'
       },
       {
         number: 22,
-        chapter: 'Bab 1 • Hal. 37',
-        topic: 'Ketepatan Gerak dalam Olahraga Permainan',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kontrol tubuh yang baik menjadi dasar penting untuk mencapai ketepatan gerak. Ketepatan gerak berarti kemampuanmu untuk melakukan gerakan secara tepat sasaran dan sesuai waktu. Misalnya, menembak bola ke ring dengan sudut yang benar, mengoper bola ke arah yang tepat, atau bergerak ke posisi kosong sebelum lawan menyadari.”',
-        prompt: 'Dua unsur utama yang menjadi tolok ukur “ketepatan gerak” berdasarkan kutipan tersebut adalah ....',
+        chapter: 'Bab 2 • Hal. 69',
+        topic: 'Bulu Tangkis & Futsal (Latihan Strategi Peran Pemain)',
+        stimulus: 'Bacalah kutipan Aktivitas 2.7 (Latihan untuk Peran Pemain) berikut:\n“2. Latihan Strategi Menyerang:\n• Jika olahraga perorangan (contoh: bulu tangkis): Mengarahkan bola/shuttlecock ke area kosong lawan, variasi pukulan cepat-lambat untuk memecah fokus lawan.\n• Jika olahraga beregu (contoh: futsal, basket): Latihan pola serangan (passing cepat, kombinasi gerak tanpa bola, dan penempatan pemain di area kunci).\n3. Latihan Strategi Bertahan:\n• Perorangan: Mengantisipasi serangan lawan dengan footwork cepat dan pengembalian bola yang memaksa lawan ke posisi sulit.\n• Beregu: Menutup ruang serang lawan, menjaga jarak antarpemain, dan memblokir jalur operan.”',
+        prompt: 'Strategi menyerang yang dilatih oleh pemain pada cabang olahraga perorangan seperti bulu tangkis adalah ....',
         options: [
-          'Kekuatan otot maksimal dan suara aba-aba yang keras',
-          'Tepat sasaran dan sesuai waktu (timing)',
-          'Kecepatan berlari lurus dan ketahanan menahan napas',
-          'Kelenturan sendi tubuh dan lamanya waktu pemanasan'
+          'Mengarahkan shuttlecock ke area kosong lawan serta melakukan variasi pukulan cepat-lambat untuk memecah fokus lawan',
+          'Menutup ruang tembak lawan dan memblokir jalur operan antarpemain',
+          'Melakukan operan pendek satu-dua di area sayap lapangan',
+          'Menjaga jarak antarpemain di depan garis gawang sendiri'
         ],
-        correctIndex: 1,
-        explanation: 'Pada halaman 37 dijelaskan secara tegas: “Ketepatan gerak berarti kemampuanmu untuk melakukan gerakan secara tepat sasaran dan sesuai waktu.”'
+        correctIndex: 0,
+        explanation: 'Pada Aktivitas 2.7 halaman 69 dijelaskan strategi menyerang olahraga perorangan (bulu tangkis): mengarahkan bola/shuttlecock ke area kosong lawan dan variasi pukulan cepat-lambat.'
       },
       {
         number: 23,
-        chapter: 'Bab 1 • Hal. 41',
-        topic: 'Sepak Bola / Futsal (Aturan Dasar Uji Kompetensi Bab 1)',
-        stimulus: 'Bacalah kutipan aturan dasar permainan Futsal (Uji Kompetensi Bab 1, halaman 41) berikut:\n“a. Permainan Futsal:\n• Bola dimainkan hanya dengan kaki di lapangan datar.\n• Sliding tackle dilarang demi keselamatan.\n• Jika bola keluar garis samping, permainan dilanjutkan dengan tendangan ke dalam menggunakan kaki.\n• Gol hanya sah jika bola benar-benar melewati garis gawang.”',
-        prompt: 'Berdasarkan aturan dasar futsal pada Uji Kompetensi Bab 1 tersebut, cara melanjutkan permainan apabila bola keluar melewati garis samping lapangan adalah ....',
+        chapter: 'Bab 1 • Hal. 12',
+        topic: 'Sepak Bola / Futsal (Kombinasi & Rangkaian Gerak)',
+        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.8 & 1.9) berikut:\n“1. Futsal:\nKombinasi Gerak: Menerima bola → Menggiring → Mengoper ke teman.\nRangkaian Gerak: Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang.”',
+        prompt: 'Berdasarkan bagan tersebut, urutan rangkaian gerak dasar saat menyentuh/mengoper bola dalam futsal adalah ....',
         options: [
-          'Lemparan ke dalam menggunakan kedua tangan dari atas kepala',
-          'Tendangan ke dalam menggunakan kaki dari garis samping',
-          'Tendangan sudut langsung ke arah gawang lawan',
-          'Perebutan bola dijatuhkan oleh wasit di tengah lapangan'
+          'Sentuh bola dengan kaki bagian dalam → Tarik kaki → Posisi awal → Gerakan seimbang',
+          'Gerakan seimbang → Posisi awal → Sentuh bola dengan ujung kaki → Tarik kaki',
+          'Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang',
+          'Tarik kaki → Gerakan seimbang → Posisi awal → Sentuh bola dengan tumit'
         ],
-        correctIndex: 1,
-        explanation: 'Dalam permainan futsal (berbeda dengan sepak bola lapangan besar), jika bola keluar garis samping, permainan dilanjutkan dengan tendangan ke dalam menggunakan kaki (kick-in).'
+        correctIndex: 2,
+        explanation: 'Sesuai Gambar 1.9 pada halaman 12, urutan rangkaian gerak dalam futsal adalah: Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang.'
       },
-
-      // ==================== BAGIAN II: BAB 2 STRATEGI BERMAIN DALAM TIM ====================
       {
         number: 24,
         chapter: 'Bab 2 • Hal. 47 & 50',
@@ -616,96 +613,111 @@
       },
       {
         number: 25,
-        chapter: 'Bab 2 • Hal. 52–53',
-        topic: 'Tujuan Utama Liga Kelas (Sport Education Model)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“1. Tahap Orientasi dan Pengantar:\nLiga Kelas bukan hanya ajang bermain atau mencari siapa yang paling hebat. Dalam liga ini tujuan utamanya adalah belajar bekerja sama dengan teman satu tim, menyusun strategi yang cerdas, mencoba berbagai peran, dan mengembangkan sikap sportif. Dalam Liga Kelas, kemenangan bukan diukur dari jumlah poin yang kamu raih, melainkan dari cara kamu berkontribusi, mendukung tim, dan menjaga semangat kebersamaan dari awal hingga akhir musim pertandingan.”',
-        prompt: 'Ukuran kemenangan sejati dalam pembelajaran berbasis Liga Kelas menurut bacaan tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 37',
+        topic: 'Ketepatan Gerak dalam Olahraga Permainan',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kontrol tubuh yang baik menjadi dasar penting untuk mencapai ketepatan gerak. Ketepatan gerak berarti kemampuanmu untuk melakukan gerakan secara tepat sasaran dan sesuai waktu. Misalnya, menembak bola ke ring dengan sudut yang benar, mengoper bola ke arah yang tepat, atau bergerak ke posisi kosong sebelum lawan menyadari.”',
+        prompt: 'Dua unsur utama yang menjadi tolok ukur “ketepatan gerak” berdasarkan kutipan tersebut adalah ....',
         options: [
-          'Banyaknya selisih gol atau poin yang dicetak oleh satu pemain unggulan',
-          'Cara siswa berkontribusi, mendukung tim, mencoba berbagai peran, dan menjaga semangat kebersamaan serta sportivitas',
-          'Keberhasilan mengalahkan tim lawan dengan segala cara agar menjadi juara bertahan',
-          'Jumlah penonton yang hadir di pinggir lapangan selama pertandingan berlangsung'
+          'Kekuatan otot maksimal dan suara aba-aba yang keras',
+          'Kecepatan berlari lurus dan ketahanan menahan napas',
+          'Kelenturan sendi tubuh dan lamanya waktu pemanasan',
+          'Tepat sasaran dan sesuai waktu (timing)'
         ],
-        correctIndex: 1,
-        explanation: 'Bacaan halaman 52–53 menegaskan bahwa dalam Liga Kelas, kemenangan diukur dari cara berkontribusi, mendukung tim, dan menjaga semangat kebersamaan dari awal hingga akhir musim.'
+        correctIndex: 3,
+        explanation: 'Pada halaman 37 dijelaskan secara tegas: “Ketepatan gerak berarti kemampuanmu untuk melakukan gerakan secara tepat sasaran dan sesuai waktu.”'
       },
       {
         number: 26,
-        chapter: 'Bab 2 • Hal. 53',
-        topic: 'Klasifikasi Olahraga Perorangan dan Beregu (Tabel 2.1)',
-        stimulus: 'Bacalah Tabel 2.1 Aktivitas Olahraga Perorangan dan Beregu:\n• Olahraga Perorangan: Bulu tangkis (tunggal atau ganda), Tenis meja, Lari cepat/sprint, Senam irama atau kreasi individu, Pencak silat.\n• Olahraga Beregu atau Tim: Futsal, Bola voli, Bola basket, Bola tangan, Kasti.',
-        prompt: 'Kelompok cabang olahraga yang termasuk kategori “Olahraga Beregu atau Tim” dalam Tabel 2.1 adalah ....',
+        chapter: 'Bab 1 • Hal. 8',
+        topic: 'Bulu Tangkis (Kombinasi Step-and-Hit)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Step-and-Hit dilakukan dalam permainan bulu tangkis. Saat bermain bulu tangkis, pemain sering kali melakukan langkah cepat (step) untuk mendekati shuttlecock, lalu langsung melakukan pukulan (hit). Kombinasi gerakan ini disebut step-and-hit. Gerakannya terlihat sederhana, tetapi memerlukan koordinasi antara kaki dan tangan agar pemain bisa tepat waktu memukul shuttlecock. Jika langkahnya terlambat atau ayunannya tidak pas, pukulan bisa meleset atau tidak bertenaga. Step-and-hit membantu pemain tetap agresif dan responsif dalam permainan yang cepat seperti bulu tangkis.”',
+        prompt: 'Dampak yang terjadi apabila langkah kaki pemain terlambat saat melakukan teknik step-and-hit adalah ....',
         options: [
-          'Bulu tangkis, pencak silat, dan tenis meja',
-          'Futsal, bola voli, dan bola basket',
-          'Pencak silat, bola voli, dan lari cepat',
-          'Bola basket, bulu tangkis, dan senam irama'
+          'Pukulan dapat meleset atau menjadi tidak bertenaga',
+          'Shuttlecock akan melambung lebih tinggi dan sulit dijangkau lawan',
+          'Koordinasi antara kaki dan tangan otomatis menjadi lebih seimbang',
+          'Pemain memperoleh tambahan poin karena menghemat tenaga'
         ],
-        correctIndex: 1,
-        explanation: 'Berdasarkan Tabel 2.1 halaman 53, olahraga beregu atau tim mencakup Futsal, Bola voli, Bola basket, Bola tangan, dan Kasti; sedangkan Bulu tangkis dan Pencak silat masuk kategori perorangan.'
+        correctIndex: 0,
+        explanation: 'Dalam teks halaman 8 disebutkan dengan jelas: “Jika langkahnya terlambat atau ayunannya tidak pas, pukulan bisa meleset atau tidak bertenaga.”'
       },
       {
         number: 27,
-        chapter: 'Bab 2 • Hal. 53–57',
-        topic: 'Pertimbangan Memilih Cabang Olahraga Liga Kelas',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Untuk olahraga perorangan seperti bulu tangkis atau tenis meja, kompetisi dapat dilaksanakan lebih efisien karena setiap pertandingan hanya melibatkan dua orang dan durasinya lebih singkat. Dengan sistem eliminasi tunggal dan dua meja atau lapangan kecil, seluruh pertandingan untuk 36 siswa bisa selesai dalam empat hingga lima pertemuan. Sementara itu, olahraga beregu seperti futsal, basket, atau bola tangan membutuhkan ruang lebih luas serta waktu pertandingan yang lebih panjang. Jika menggunakan format liga (round-robin) dengan empat tim, dibutuhkan lima hingga enam pertemuan.”',
-        prompt: 'Tiga pertimbangan utama yang harus didiskusikan bersama guru sebelum menentukan cabang olahraga Liga Kelas adalah ....',
-        options: [
-          'Harga seragam tim, merek sepatu olahraga, dan warna bola pertandingan',
-          'Jumlah siswa (peserta), ketersediaan waktu pelajaran, dan fasilitas/lapangan sekolah',
-          'Cuaca di luar kota, jadwal siaran televisi, dan jumlah hadiah piala',
-          'Tinggi badan siswa, berat badan siswa, dan nilai rapor semester lalu'
-        ],
-        correctIndex: 1,
-        explanation: 'Pada halaman 53, 54, dan 56 dijelaskan bahwa sebelum memilih olahraga Liga Kelas perlu mempertimbangkan jumlah siswa/peserta, waktu pelajaran yang tersedia, dan fasilitas sekolah.'
-      },
-      {
-        number: 28,
-        chapter: 'Bab 2 • Hal. 60–61',
-        topic: 'Alasan Rotasi Peran dalam Liga Kelas',
-        stimulus: 'Bacalah kutipan infografik Liga Kelas (halaman 60) berikut:\n“Dalam pembelajaran Liga Kelas ini, kamu tidak akan selalu menjadi pemain saja. Selama satu musim pembelajaran, kamu akan berganti peran agar bisa merasakan pengalaman dari berbagai sudut pandang. Mengapa harus berganti peran?\n• Supaya kamu mengerti jalannya pertandingan tidak hanya dari lapangan, tetapi juga dari pinggir lapangan dan meja pencatat skor.\n• Supaya kamu lebih menghargai kerja tim, karena setiap peran sama pentingnya.\n• Supaya kamu mempunyai banyak keterampilan, mulai dari teknik, strategi, kepemimpinan, pencatatan data, sampai membuat laporan pertandingan.”',
-        prompt: 'Berikut ini yang BUKAN merupakan alasan pentingnya rotasi peran dalam pembelajaran Liga Kelas adalah ....',
-        options: [
-          'Memahami jalannya pertandingan dari berbagai sudut pandang',
-          'Menghargai kerja tim karena menyadari setiap peran sama pentingnya',
-          'Mengembangkan beragam keterampilan mulai dari teknik hingga pencatatan data',
-          'Menghindari tugas bermain di lapangan bagi siswa yang kurang berlatih'
-        ],
-        correctIndex: 3,
-        explanation: 'Rotasi peran bertujuan memperkaya sudut pandang, menumbuhkan rasa saling menghargai antarperan, dan melatih beragam keterampilan; bukan untuk menghindari bermain.'
-      },
-      {
-        number: 29,
-        chapter: 'Bab 2 • Hal. 63',
-        topic: 'Lima Peran Liga Kelas: Pemain dan Pelatih',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“a. Pemain: Sebagai pemain, kamu menjadi ujung tombak dalam setiap pertandingan. Tugas utamamu adalah mengikuti latihan secara aktif, menjalankan strategi yang telah disusun tim, serta bermain dengan penuh semangat dan sportivitas.\nb. Pelatih: Sebagai pelatih, kamu bertanggung jawab menyusun strategi permainan, memimpin jalannya latihan, serta memberi masukan kepada teman-teman tim. Pelatih yang baik bukan yang paling keras, melainkan yang paling bisa mendengarkan dan membimbing.”',
-        prompt: 'Karakteristik pelatih yang baik dalam pembelajaran Liga Kelas menurut bacaan tersebut adalah ....',
-        options: [
-          'Pelatih yang paling keras berteriak dan memarahi pemain saat melakukan kesalahan',
-          'Pelatih yang menyusun strategi, memimpin latihan, memotivasi, serta paling bisa mendengarkan dan membimbing tim',
-          'Pelatih yang menggantikan tugas wasit meniup peluit pelanggaran di lapangan',
-          'Pelatih yang hanya duduk diam mencatat skor pertandingan di meja panitia'
-        ],
-        correctIndex: 1,
-        explanation: 'Bacaan halaman 63 menyebutkan: “Pelatih yang baik bukan yang paling keras, melainkan yang paling bisa mendengarkan dan membimbing.”'
-      },
-      {
-        number: 30,
         chapter: 'Bab 2 • Hal. 64',
         topic: 'Lima Peran Liga Kelas: Wasit dan Skorer',
         stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“c. Wasit: Wasit adalah penjaga keadilan dalam permainan. Tugas wasit meliputi memimpin jalannya pertandingan, meniup peluit saat pelanggaran terjadi, dan mengambil keputusan dengan tenang serta tegas.\nd. Skorer: Skorer bertanggung jawab mencatat hasil pertandingan, mencatat skor, dan mencatat statistik penting lainnya seperti jumlah pelanggaran atau poin individu. Tanpa skorer, tidak ada catatan resmi pertandingan.”',
         prompt: 'Perbedaan tugas utama antara Wasit dan Skorer dalam Liga Kelas adalah ....',
         options: [
           'Wasit mencatat statistik pelanggaran di buku, sedangkan Skorer meniup peluit di tengah lapangan',
-          'Wasit memimpin jalannya pertandingan dan mengambil keputusan aturan secara adil, sedangkan Skorer mencatat skor, hasil, dan statistik pertandingan secara teliti',
           'Wasit mewawancarai pemain setelah laga, sedangkan Skorer menyusun formasi serangan',
+          'Wasit memimpin jalannya pertandingan dan mengambil keputusan aturan secara adil, sedangkan Skorer mencatat skor, hasil, dan statistik pertandingan secara teliti',
           'Wasit membuat poster identitas tim, sedangkan Skorer memimpin pemanasan tim'
         ],
-        correctIndex: 1,
+        correctIndex: 2,
         explanation: 'Wasit bertugas menjaga keadilan dan memimpin jalannya pertandingan sesuai aturan, sementara Skorer bertugas mencatat skor, hasil, dan statistik pertandingan.'
       },
       {
+        number: 28,
+        chapter: 'Bab 1 • Hal. 22–23',
+        topic: 'Bola Basket & Sepak Bola (Crossover Dribble & Kecerdasan Kinestetik)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Contoh gerak lanjutan kompleks pada Bola Basket: Crossover dribble, lalu melompat dan menembak sambil menghindari blok lawan. Mata, tangan, kaki, dan keseimbangan tubuh harus bekerja serempak.\nManfaat yang tidak kalah penting, latihan ini membuat otak dan tubuhmu makin terhubung. Kamu menjadi lebih sadar terhadap aktivitas yang dilakukan tubuh sendiri. Inilah yang disebut kecerdasan kinestetik, yaitu kemampuan untuk mengontrol dan memahami gerakan tubuh.”',
+        prompt: 'Berdasarkan bacaan tersebut, pengertian dari “kecerdasan kinestetik” adalah ....',
+        options: [
+          'Kemampuan menghafal seluruh rumus matematika dan fisika olahraga',
+          'Kemampuan untuk mengontrol dan memahami gerakan tubuh sendiri karena otak dan tubuh terhubung',
+          'Kemampuan berbicara lantang untuk mengkritik kesalahan rekan satu tim',
+          'Kemampuan berlari kencang tanpa memerlukan koordinasi mata dan keseimbangan'
+        ],
+        correctIndex: 1,
+        explanation: 'Pada halaman 23 didefinisikan bahwa kecerdasan kinestetik adalah kemampuan untuk mengontrol dan memahami gerakan tubuh.'
+      },
+      {
+        number: 29,
+        chapter: 'Bab 1 • Hal. 17–18',
+        topic: 'Sepak Bola / Futsal (Aktivitas 1.2 Game Futsal Serang Terus)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aturan Mini Game (Aktivitas 1.2 Game Futsal Serang Terus!):\n1. Permainan 4 vs 4 atau 5 vs 5.\n2. Bola dimulai dari tengah lapangan.\n3. Setiap tim harus melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (contoh: dribble → oper → shoot).\nFokus yang Diamati: Apakah kalian dapat menggabungkan gerakan seperti dribble + oper dengan benar? Apakah tim mampu menyusun pola serangan yang mengalir (rangkaian gerak)? Bagaimana kerja sama dan pergerakan tanpa bola?”',
+        prompt: 'Syarat sah mencetak gol dalam aturan Mini Game Futsal pada Aktivitas 1.2 adalah ....',
+        options: [
+          'Pemain langsung menendang bola ke gawang dari garis tengah tanpa mengoper',
+          'Gol hanya boleh dicetak menggunakan sundulan kepala di dalam kotak penalti',
+          'Seluruh pemain bertahan di depan gawang sendiri selama 5 menit penuh',
+          'Setiap tim melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (misalnya dribble → oper → shoot)'
+        ],
+        correctIndex: 3,
+        explanation: 'Aturan nomor 3 pada halaman 17 menyatakan bahwa setiap tim harus melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (contoh: dribble → oper → shoot).'
+      },
+      {
+        number: 30,
+        chapter: 'Bab 2 • Hal. 81–82',
+        topic: 'Analisis Klasemen Akhir Liga Futsal Kelas IX Merdeka',
+        stimulus: 'Bacalah data Klasemen Akhir Liga Futsal Kelas IX Merdeka (halaman 81–82):\n1. Macan FC: Main 3, Menang 2, Seri 1, Kalah 0, GM 8, GK 4, SG +4, Poin 7.\n2. Harimau FC: Main 3, Menang 1, Seri 1, Kalah 1, GM 3, GK 4, SG -1, Poin 4.\n3. Singa FC: Main 3, Menang 1, Seri 0, Kalah 2, GM 4, GK 6, SG -2, Poin 3.\n4. Elang FC: Main 3, Menang 1, Seri 0, Kalah 2, GM 3, GK 6, SG -3, Poin 3.',
+        prompt: 'Berdasarkan tabel klasemen tersebut, alasan Singa FC menempati peringkat ke-3 di atas Elang FC meskipun keduanya memiliki jumlah poin yang sama (3 poin) adalah ....',
+        options: [
+          'Singa FC unggul dalam selisih gol (SG -2 berbanding -3) dan produktivitas gol memasukkan (GM 4 berbanding 3)',
+          'Singa FC memiliki jumlah pertandingan lebih sedikit daripada Elang FC',
+          'Singa FC pernah mengalahkan Macan FC pada pekan pertama pertandingan',
+          'Elang FC mendapatkan pengurangan poin karena pelanggaran kartu merah'
+        ],
+        correctIndex: 0,
+        explanation: 'Sesuai aturan klasemen (halaman 80–82), jika poin sama (3 poin), peringkat ditentukan oleh selisih gol (SG Singa FC -2 lebih baik daripada Elang FC -3) serta gol memasukkan (4 berbanding 3).'
+      },
+      {
         number: 31,
+        chapter: 'Bab 1 • Hal. 9',
+        topic: 'Perbedaan Kombinasi Gerak dan Rangkaian Gerak',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kombinasi gerak merupakan penggabungan dua atau lebih gerak dasar dalam satu tindakan atau momen tertentu. Fokusnya adalah gerakan yang saling melengkapi dalam satu aksi. Adapun rangkaian gerak adalah serangkaian kombinasi gerak yang dilakukan secara berurutan dan terencana. Fokusnya ada pada alur atau urutan gerakan yang saling terhubung tanpa jeda.”',
+        prompt: 'Perbedaan mendasar antara kombinasi gerak dan rangkaian gerak menurut bacaan tersebut terletak pada ....',
+        options: [
+          'Kombinasi gerak hanya dilakukan pada olahraga perorangan, sedangkan rangkaian gerak pada olahraga beregu',
+          'Kombinasi gerak memerlukan jeda istirahat lama, sedangkan rangkaian gerak tidak memerlukan latihan',
+          'Kombinasi gerak berfokus pada penggabungan gerak yang saling melengkapi dalam satu aksi, sedangkan rangkaian gerak berfokus pada alur urutan gerakan terencana yang terhubung tanpa jeda',
+          'Kombinasi gerak menggunakan alat bantu bola, sedangkan rangkaian gerak tidak menggunakan alat apa pun'
+        ],
+        correctIndex: 2,
+        explanation: 'Bacaan halaman 9 membedakan keduanya: kombinasi gerak berfokus pada gerak yang saling melengkapi dalam satu aksi/momen, sedangkan rangkaian gerak berfokus pada alur atau urutan gerakan berurutan yang saling terhubung tanpa jeda.'
+      },
+      {
+        number: 32,
         chapter: 'Bab 2 • Hal. 65',
         topic: 'Lima Peran Liga Kelas: Jurnalis Tim',
         stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“e. Jurnalis Tim: Sebagai jurnalis tim, kamu bertugas mencatat jalannya pertandingan, menulis laporan, mewawancarai pemain, dan merekam momen-momen penting. Kamu bisa menulisnya dalam bentuk artikel, poster, bahkan video singkat. Jurnalis harus jeli, kritis, dan mempunyai rasa ingin tahu tinggi.”',
@@ -720,139 +732,124 @@
         explanation: 'Sesuai bacaan halaman 65, jurnalis tim bertugas mencatat jalannya pertandingan, menulis laporan, mewawancarai pemain, dan merekam momen penting.'
       },
       {
-        number: 32,
-        chapter: 'Bab 2 • Hal. 66–67',
-        topic: 'Pembagian Peran Non-Pemain (Aktivitas 2.6)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Contoh berikut untuk kelas berisi 36 siswa. Kelas dibagi menjadi empat tim: A, B, C, dan D. Setiap tim terdiri atas sembilan orang dengan pembagian peran sebagai berikut: Lima Pemain (bertanding di lapangan), Satu Pelatih, Satu Wasit, Satu Skorer, dan Satu Jurnalis. Catatan penting: Peran non-pemain (pelatih, wasit, skorer, jurnalis) akan bertugas saat timnya tidak bermain.”',
-        prompt: 'Kapan siswa yang memegang peran non-pemain (wasit, skorer, jurnalis) melaksanakan tugas perangkat pertandingannya?',
-        options: [
-          'Saat timnya sendiri sedang bertanding melawan tim lawan di lapangan',
-          'Saat timnya sedang tidak bermain (mengawasi dan mencatat laga dua tim lain)',
-          'Hanya pada pertemuan terakhir saat upacara penyerahan sertifikat juara',
-          'Sebelum jam pelajaran PJOK dimulai di dalam ruang kelas'
-        ],
-        correctIndex: 1,
-        explanation: 'Catatan penting pada halaman 67 menyebutkan bahwa peran non-pemain bertugas memimpin, mencatat, dan meliput pertandingan saat timnya sendiri tidak bermain.'
-      },
-      {
         number: 33,
-        chapter: 'Bab 2 • Hal. 69',
-        topic: 'Bulu Tangkis & Futsal (Latihan Strategi Peran Pemain)',
-        stimulus: 'Bacalah kutipan Aktivitas 2.7 (Latihan untuk Peran Pemain) berikut:\n“2. Latihan Strategi Menyerang:\n• Jika olahraga perorangan (contoh: bulu tangkis): Mengarahkan bola/shuttlecock ke area kosong lawan, variasi pukulan cepat-lambat untuk memecah fokus lawan.\n• Jika olahraga beregu (contoh: futsal, basket): Latihan pola serangan (passing cepat, kombinasi gerak tanpa bola, dan penempatan pemain di area kunci).\n3. Latihan Strategi Bertahan:\n• Perorangan: Mengantisipasi serangan lawan dengan footwork cepat dan pengembalian bola yang memaksa lawan ke posisi sulit.\n• Beregu: Menutup ruang serang lawan, menjaga jarak antarpemain, dan memblokir jalur operan.”',
-        prompt: 'Strategi menyerang yang dilatih oleh pemain pada cabang olahraga perorangan seperti bulu tangkis adalah ....',
+        chapter: 'Bab 1 • Hal. 28',
+        topic: 'Sepak Bola / Futsal (Aktivitas 1.6 Zona Tembak)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aktivitas 1.6 Permainan 3 vs 3 Zona Tembak: Pergerakan Menyerang dan Bertahan.\nLangkah-langkah: Buatlah lapangan mini dengan zona tembak di depan gawang. Dua tim bermain dalam sesi 3 lawan 3. Gol dinyatakan sah jika ditembak dari zona tembak dengan jarak kurang lebih 5 meter dari gawang. Penilaian berdasarkan efektivitas serangan dan koordinasi tim.”',
+        prompt: 'Ketentuan agar sebuah gol dinyatakan sah pada permainan 3 vs 3 Zona Tembak di Aktivitas 1.6 adalah ....',
         options: [
-          'Menutup ruang tembak lawan dan memblokir jalur operan antarpemain',
-          'Mengarahkan shuttlecock ke area kosong lawan serta melakukan variasi pukulan cepat-lambat untuk memecah fokus lawan',
-          'Melakukan operan pendek satu-dua di area sayap lapangan',
-          'Menjaga jarak antarpemain di depan garis gawang sendiri'
+          'Bola ditembakkan dari luar garis tengah lapangan yang berjarak lebih dari 15 meter',
+          'Bola digiring masuk melewati garis gawang tanpa boleh ditendang',
+          'Gol dicetak melalui tendangan penalti setelah peluit akhir berbunyi',
+          'Bola ditembakkan dari dalam zona tembak dengan jarak kurang lebih 5 meter dari gawang'
         ],
-        correctIndex: 1,
-        explanation: 'Pada Aktivitas 2.7 halaman 69 dijelaskan strategi menyerang olahraga perorangan (bulu tangkis): mengarahkan bola/shuttlecock ke area kosong lawan dan variasi pukulan cepat-lambat.'
+        correctIndex: 3,
+        explanation: 'Langkah ke-3 Aktivitas 1.6 (halaman 28) menetapkan bahwa gol dinyatakan sah jika ditembak dari zona tembak dengan jarak kurang lebih 5 meter dari gawang.'
       },
       {
         number: 34,
-        chapter: 'Bab 2 • Hal. 76–78',
-        topic: 'Membangun Antusiasme Tim dalam Liga Kelas',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Antusiasme merupakan rasa semangat, gembira, dan kemauan besar untuk terlibat aktif dalam kegiatan. Antusiasme tidak hanya soal berteriak kencang, tetapi soal sikap positif, saling mendukung, dan menjaga sportivitas di setiap momen pertandingan. Langkah menumbuhkan antusiasme: (a) Menciptakan identitas tim, (b) Menyusun yel-yel dan slogan, (c) Mengadakan pemanasan seru, (d) Memberi dukungan di luar lapangan saat tim lain bermain, (e) Merayakan setiap momen.”',
-        prompt: 'Wujud antusiasme yang tepat ketika giliran tim lain sedang bertanding di lapangan adalah ....',
+        chapter: 'Bab 1 • Hal. 3 & 7',
+        topic: 'Konsep Dasar Gerak (Linier, Kurvilinier, Angular)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Ingatlah kembali materi pelajaran di kelas VIII tentang mengefektifkan gerak. Pada bab tersebut, kamu mempelajari berbagai jenis gerak seperti gerak linier (lari sprint), gerak kurvilinier (lintasan bola saat shooting), dan gerak angular (ayunan lengan saat melempar). Misalnya, saat kamu berlari lalu melempar bola, dalam gerak itu terjadi kombinasi antara gerak linier (lari) dan gerak angular (melempar).”',
+        prompt: 'Berdasarkan bacaan tersebut, pasangan jenis gerak dan contohnya yang paling tepat adalah ....',
         options: [
-          'Mengejek kesalahan pemain lawan agar mental bertanding mereka jatuh',
-          'Memberikan sorakan positif, tepuk tangan, atau mengibarkan atribut tim untuk mempererat hubungan antartim',
-          'Meninggalkan area lapangan dan sibuk bermain gawai di dalam kelas',
-          'Memprotes setiap keputusan wasit dari luar garis lapangan'
+          'Gerak linier: lari sprint; Gerak kurvilinier: lintasan bola saat shooting; Gerak angular: ayunan lengan saat melempar',
+          'Gerak linier: ayunan lengan saat melempar; Gerak angular: lari sprint',
+          'Gerak kurvilinier: lari sprint; Gerak linier: lintasan bola saat shooting',
+          'Gerak angular: lintasan parabola bola voli; Gerak kurvilinier: sikap diam berdiri tegak'
         ],
-        correctIndex: 1,
-        explanation: 'Poin (d) pada halaman 78 menjelaskan: “Saat giliran tim lain bermain, tetap berikan sorakan positif, tepuk tangan, atau kibarkan atribut tim.”'
+        correctIndex: 0,
+        explanation: 'Bacaan menyebutkan secara eksplisit: gerak linier (lari sprint), gerak kurvilinier (lintasan bola saat shooting), dan gerak angular (ayunan lengan saat melempar).'
       },
       {
         number: 35,
-        chapter: 'Bab 2 • Hal. 79–80',
-        topic: 'Sistem Pertandingan Round Robin dan Perhitungan Poin',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Sistem round robin adalah format pertandingan yang setiap tim bertemu dengan semua tim lain satu kali (atau lebih, bila putarannya ganda). Jika ada empat tim, setiap tim akan bermain 3 kali (melawan 3 lawan yang berbeda). Poin dihitung berdasarkan hasil: Menang = 3 poin, seri = 1 poin, kalah = 0 poin. Pemenang liga ditentukan oleh jumlah poin terbanyak dan jika sama biasanya dilihat dari selisih gol atau kriteria tambahan lain.”',
-        prompt: 'Jika dalam Liga Kelas sistem round robin terdapat 4 tim dan sebuah tim meraih hasil 2 kali menang serta 1 kali seri, total poin yang diperoleh tim tersebut adalah ....',
+        chapter: 'Bab 2 • Hal. 53–57',
+        topic: 'Pertimbangan Memilih Cabang Olahraga Liga Kelas',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Untuk olahraga perorangan seperti bulu tangkis atau tenis meja, kompetisi dapat dilaksanakan lebih efisien karena setiap pertandingan hanya melibatkan dua orang dan durasinya lebih singkat. Dengan sistem eliminasi tunggal dan dua meja atau lapangan kecil, seluruh pertandingan untuk 36 siswa bisa selesai dalam empat hingga lima pertemuan. Sementara itu, olahraga beregu seperti futsal, basket, atau bola tangan membutuhkan ruang lebih luas serta waktu pertandingan yang lebih panjang. Jika menggunakan format liga (round-robin) dengan empat tim, dibutuhkan lima hingga enam pertemuan.”',
+        prompt: 'Tiga pertimbangan utama yang harus didiskusikan bersama guru sebelum menentukan cabang olahraga Liga Kelas adalah ....',
         options: [
-          '5 poin',
-          '6 poin',
-          '7 poin',
-          '9 poin'
+          'Harga seragam tim, merek sepatu olahraga, dan warna bola pertandingan',
+          'Cuaca di luar kota, jadwal siaran televisi, dan jumlah hadiah piala',
+          'Jumlah siswa (peserta), ketersediaan waktu pelajaran, dan fasilitas/lapangan sekolah',
+          'Tinggi badan siswa, berat badan siswa, dan nilai rapor semester lalu'
         ],
         correctIndex: 2,
-        explanation: 'Berdasarkan aturan poin halaman 80 (menang = 3, seri = 1, kalah = 0): (2 × 3 poin) + (1 × 1 poin) = 6 + 1 = 7 poin.'
+        explanation: 'Pada halaman 53, 54, dan 56 dijelaskan bahwa sebelum memilih olahraga Liga Kelas perlu mempertimbangkan jumlah siswa/peserta, waktu pelajaran yang tersedia, dan fasilitas sekolah.'
       },
       {
         number: 36,
-        chapter: 'Bab 2 • Hal. 81–82',
-        topic: 'Analisis Klasemen Akhir Liga Futsal Kelas IX Merdeka',
-        stimulus: 'Bacalah data Klasemen Akhir Liga Futsal Kelas IX Merdeka (halaman 81–82):\n1. Macan FC: Main 3, Menang 2, Seri 1, Kalah 0, GM 8, GK 4, SG +4, Poin 7.\n2. Harimau FC: Main 3, Menang 1, Seri 1, Kalah 1, GM 3, GK 4, SG -1, Poin 4.\n3. Singa FC: Main 3, Menang 1, Seri 0, Kalah 2, GM 4, GK 6, SG -2, Poin 3.\n4. Elang FC: Main 3, Menang 1, Seri 0, Kalah 2, GM 3, GK 6, SG -3, Poin 3.',
-        prompt: 'Berdasarkan tabel klasemen tersebut, alasan Singa FC menempati peringkat ke-3 di atas Elang FC meskipun keduanya memiliki jumlah poin yang sama (3 poin) adalah ....',
+        chapter: 'Bab 1 • Hal. 13',
+        topic: 'Pencak Silat (Kombinasi & Rangkaian Gerak)',
+        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.14 & 1.15) berikut:\n“4. Pencak Silat:\nKombinasi Gerak: Kuda-kuda → Tangkisan → Pukulan.\nRangkaian Gerak: Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali.”',
+        prompt: 'Berdasarkan bacaan tersebut, urutan rangkaian gerak teknik pukulan dalam pencak silat yang benar adalah ....',
         options: [
-          'Singa FC memiliki jumlah pertandingan lebih sedikit daripada Elang FC',
-          'Singa FC unggul dalam selisih gol (SG -2 berbanding -3) dan produktivitas gol memasukkan (GM 4 berbanding 3)',
-          'Singa FC pernah mengalahkan Macan FC pada pekan pertama pertandingan',
-          'Elang FC mendapatkan pengurangan poin karena pelanggaran kartu merah'
+          'Pukul ke depan → Kuda-kuda → Tangan siap → Tarik kembali',
+          'Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali',
+          'Tangan siap → Tarik kembali → Kuda-kuda → Pukul ke depan',
+          'Kuda-kuda → Pukul ke depan → Tarik kembali → Tangan siap'
         ],
         correctIndex: 1,
-        explanation: 'Sesuai aturan klasemen (halaman 80–82), jika poin sama (3 poin), peringkat ditentukan oleh selisih gol (SG Singa FC -2 lebih baik daripada Elang FC -3) serta gol memasukkan (4 berbanding 3).'
+        explanation: 'Pada Gambar 1.15 halaman 13 tertulis urutan rangkaian gerak pencak silat: Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali.'
       },
       {
         number: 37,
-        chapter: 'Bab 2 • Hal. 82',
-        topic: 'Perhitungan Durasi dan Pertemuan Liga Kelas',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Jika Liga Kelas menggunakan sistem setengah kompetisi dengan empat tim (A, B, C, D) dan total 6 pertandingan, lama waktu yang dibutuhkan tergantung durasi satu pertandingan dan jumlah pertandingan yang dimainkan dalam satu pertemuan. Durasi satu pertandingan: misalnya 20–30 menit. Jumlah pertandingan per pertemuan idealnya dua pertandingan supaya semua peran dapat bergantian dengan nyaman. Total pertandingan adalah enam. Dua pertandingan per pertemuan dapat selesai dalam tiga pertemuan.”',
-        prompt: 'Berapa pertemuan yang dibutuhkan untuk menyelesaikan seluruh 6 pertandingan Liga Kelas apabila dalam satu pertemuan hanya dapat diadakan satu pertandingan karena keterbatasan waktu?',
-        options: [
-          '2 pertemuan',
-          '3 pertemuan',
-          '4 pertemuan',
-          '6 pertemuan'
-        ],
-        correctIndex: 3,
-        explanation: 'Pada halaman 82–83 dijelaskan bahwa jika total ada 6 pertandingan dan hanya bisa mengadakan 1 pertandingan per pertemuan, maka Liga Kelas membutuhkan waktu 6 pertemuan.'
-      },
-      {
-        number: 38,
         chapter: 'Bab 2 • Hal. 85–87',
         topic: 'Puncak Penghargaan Liga Kelas',
         stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Puncak penghargaan menjadi sarana untuk memberikan penghormatan kepada seluruh peran yang ada dalam liga. Tidak hanya pemain yang tampil di lapangan, tetapi juga pelatih yang memberi strategi, wasit yang menjaga jalannya pertandingan, skorer yang teliti mencatat hasil, hingga jurnalis yang mendokumentasikan momen-momen penting. Kategori penghargaan (Tabel 2.7): Juara Liga, Top Skor, Pemain Terbaik (MVP), Pemain Paling Sportif, Pelatih Inspiratif, Wasit Teradil, Skorer Teliti, Jurnalis Kreatif, Tim Paling Kompak, Identitas Tim Terbaik.”',
         prompt: 'Tujuan utama diberikannya penghargaan untuk seluruh peran (termasuk pelatih, wasit, skorer, dan jurnalis) pada acara Puncak Penghargaan Liga Kelas adalah ....',
         options: [
           'Menunjukkan bahwa peran pemain di lapangan jauh lebih mulia daripada peran pendukung',
-          'Menghargai kontribusi setiap siswa di semua peran sehingga menumbuhkan rasa bangga, kebersamaan, dan motivasi',
           'Memilih siswa yang berhak dibebaskan dari ujian praktik semester berikutnya',
-          'Menentukan satu tim yang paling berkuasa di sekolah'
+          'Menentukan satu tim yang paling berkuasa di sekolah',
+          'Menghargai kontribusi setiap siswa di semua peran sehingga menumbuhkan rasa bangga, kebersamaan, dan motivasi'
         ],
-        correctIndex: 1,
+        correctIndex: 3,
         explanation: 'Bacaan halaman 85 menjelaskan bahwa penghargaan menyeluruh membuat setiap siswa merasa dihargai kontribusinya, menumbuhkan rasa bangga, kebersamaan, dan motivasi.'
       },
       {
-        number: 39,
-        chapter: 'Bab 2 • Hal. 87–88',
-        topic: 'Futsal (Strategi Menyerang & Bertahan pada Uji Kompetensi Bab 2)',
-        stimulus: 'Bacalah kutipan Uji Kompetensi Bab 2 (halaman 87–88) berikut:\n“a. Strategi Menyerang (Offense): Peragakan pola serangan sederhana seperti Wall pass (umpan satu-dua di sayap lalu tembakan ke gawang) dan Rotasi 3–2 (3 pemain depan + 2 pendukung belakang).\nb. Strategi Bertahan (Defense): Peragakan pola bertahan seperti Man to man marking (menjaga lawan satu-satu) dan Zone defense (menutup area lapangan tertentu).”',
-        prompt: 'Berdasarkan bacaan tersebut, pengertian pola serangan “wall pass” dan pola bertahan “zone defense” secara berurutan adalah ....',
+        number: 38,
+        chapter: 'Bab 1 • Hal. 23–24',
+        topic: 'Bola Basket (Studi Kasus Aktivitas 1.4)',
+        stimulus: 'Bacalah studi kasus buku PJOK berikut:\n“Andi sedang bermain basket dalam pertandingan sekolah. Saat ia menerima operan dari temannya, Andi langsung berlari ke ring. Namun, saat akan melakukan lay-up, Andi tersandung sehingga bola tidak masuk. Beberapa temannya mengatakan bahwa Andi terlalu terburu-buru dan tidak melihat posisi lawan.”',
+        prompt: 'Berdasarkan prinsip gerak lanjutan kompleks, faktor utama penyebab kegagalan Andi saat melakukan lay-up adalah ....',
         options: [
-          'Menjaga lawan satu-satu; dan menutup area lapangan tertentu',
-          'Umpan satu-dua di sayap lalu tembakan ke gawang; dan menutup area lapangan tertentu',
-          'Formasi 3 pemain depan + 2 belakang; dan menjaga lawan satu-satu',
-          'Menendang bola langsung ke dinding pantul; dan menyerang dengan lima pemain'
+          'Kurangnya koordinasi tubuh, kontrol kecepatan (terlalu terburu-buru), serta tidak membaca situasi posisi lawan',
+          'Ring basket terlalu tinggi untuk dijangkau oleh pemain tingkat SMP',
+          'Bola basket yang digunakan terlalu berat untuk digiring menuju ring',
+          'Rekan satu tim memberikan operan bola yang terlalu lambat'
         ],
-        correctIndex: 1,
-        explanation: 'Uji Kompetensi Bab 2 mendefinisikan wall pass sebagai umpan satu-dua di sayap lalu tembakan ke gawang, dan zone defense sebagai strategi menutup area lapangan tertentu.'
+        correctIndex: 0,
+        explanation: 'Andi terburu-buru (kurang kontrol tubuh/koordinasi) dan tidak melihat posisi lawan (kurang membaca situasi/strategi), sehingga kehilangan keseimbangan dan tersandung.'
+      },
+      {
+        number: 39,
+        chapter: 'Bab 2 • Hal. 76–78',
+        topic: 'Membangun Antusiasme Tim dalam Liga Kelas',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Antusiasme merupakan rasa semangat, gembira, dan kemauan besar untuk terlibat aktif dalam kegiatan. Antusiasme tidak hanya soal berteriak kencang, tetapi soal sikap positif, saling mendukung, dan menjaga sportivitas di setiap momen pertandingan. Langkah menumbuhkan antusiasme: (a) Menciptakan identitas tim, (b) Menyusun yel-yel dan slogan, (c) Mengadakan pemanasan seru, (d) Memberi dukungan di luar lapangan saat tim lain bermain, (e) Merayakan setiap momen.”',
+        prompt: 'Wujud antusiasme yang tepat ketika giliran tim lain sedang bertanding di lapangan adalah ....',
+        options: [
+          'Mengejek kesalahan pemain lawan agar mental bertanding mereka jatuh',
+          'Meninggalkan area lapangan dan sibuk bermain gawai di dalam kelas',
+          'Memberikan sorakan positif, tepuk tangan, atau mengibarkan atribut tim untuk mempererat hubungan antartim',
+          'Memprotes setiap keputusan wasit dari luar garis lapangan'
+        ],
+        correctIndex: 2,
+        explanation: 'Poin (d) pada halaman 78 menjelaskan: “Saat giliran tim lain bermain, tetap berikan sorakan positif, tepuk tangan, atau kibarkan atribut tim.”'
       },
       {
         number: 40,
-        chapter: 'Bab 2 • Hal. 88–89',
-        topic: 'Pengayaan Bab 2 (Aplikasi Coach Tactic Board)',
-        stimulus: 'Bacalah kutipan Pengayaan Bab 2 (halaman 88–89) berikut:\n“Mencoba Aplikasi Strategi Futsal Coach Tactic Board.\nLangkah 2: Membuat Strategi.\n1. Buka aplikasi: pilih Lapangan Futsal.\n2. Seret ikon pemain (lingkaran berwarna) ke posisi yang diinginkan. Gunakan panah untuk menunjukkan arah pergerakan pemain atau bola.\n3. Atur strategi: (a) Menyerang (contoh: passing satu-dua, rotasi 3–2, crossing), (b) Bertahan (contoh: man to man marking, zona bertahan).”',
-        prompt: 'Fungsi simbol panah saat merancang strategi permainan pada aplikasi Coach Tactic Board adalah ....',
+        chapter: 'Bab 1 • Hal. 41',
+        topic: 'Sepak Bola / Futsal (Aturan Dasar Uji Kompetensi Bab 1)',
+        stimulus: 'Bacalah kutipan aturan dasar permainan Futsal (Uji Kompetensi Bab 1, halaman 41) berikut:\n“a. Permainan Futsal:\n• Bola dimainkan hanya dengan kaki di lapangan datar.\n• Sliding tackle dilarang demi keselamatan.\n• Jika bola keluar garis samping, permainan dilanjutkan dengan tendangan ke dalam menggunakan kaki.\n• Gol hanya sah jika bola benar-benar melewati garis gawang.”',
+        prompt: 'Berdasarkan aturan dasar futsal pada Uji Kompetensi Bab 1 tersebut, cara melanjutkan permainan apabila bola keluar melewati garis samping lapangan adalah ....',
         options: [
-          'Menghapus seluruh ikon pemain dari layar lapangan futsal',
-          'Menunjukkan arah pergerakan pemain atau arah aliran bola',
-          'Menghitung otomatis jumlah pelanggaran yang dilakukan wasit',
-          'Mengubah warna seragam tim lawan secara acak'
+          'Lemparan ke dalam menggunakan kedua tangan dari atas kepala',
+          'Tendangan ke dalam menggunakan kaki dari garis samping',
+          'Tendangan sudut langsung ke arah gawang lawan',
+          'Perebutan bola dijatuhkan oleh wasit di tengah lapangan'
         ],
         correctIndex: 1,
-        explanation: 'Pada Langkah 2 poin 2 (halaman 89) dijelaskan: “Gunakan panah untuk menunjukkan arah pergerakan pemain atau bola.”'
+        explanation: 'Dalam permainan futsal (berbeda dengan sepak bola lapangan besar), jika bola keluar garis samping, permainan dilanjutkan dengan tendangan ke dalam menggunakan kaki (kick-in).'
       }
     ];
 
