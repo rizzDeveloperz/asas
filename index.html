@@ -41,6 +41,9 @@
 
       <!-- Panel Statistik Realtime (Muncul saat Kuis Dimulai) -->
       <div id="stats-bar" class="hidden flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm font-bold">
+        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white font-mono">
+          Waktu: <span id="stat-timer">01:15:00</span>
+        </div>
         <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white">
           Soal: <span id="stat-current">1</span>/<span id="stat-total">40</span>
         </div>
@@ -106,6 +109,7 @@
       <div class="border-2 border-black rounded-xl p-4 sm:p-5 mb-8 bg-neutral-50">
         <h3 class="text-sm sm:text-base font-bold uppercase mb-2">Aturan Pengerjaan Soal:</h3>
         <ul class="list-disc list-inside text-xs sm:text-sm space-y-1.5 text-neutral-900">
+          <li><strong>Waktu Ujian:</strong> Durasi pengerjaan adalah <strong>1 jam 15 menit (75 menit)</strong>. Apabila waktu habis, jawaban otomatis dikumpulkan dan diarahkan ke halaman Rekapitulasi Hasil.</li>
           <li><strong>Sistem Evaluasi Langsung:</strong> Klik salah satu pilihan jawaban yang tersedia, maka sistem langsung mengunci jawaban tersebut dan memunculkan <strong>Popup Hijau (Jawaban Benar)</strong> atau <strong>Popup Merah (Jawaban Salah)</strong> lengkap dengan pembahasan sesuai isi buku.</li>
           <li><strong>Penguncian Permanen:</strong> Jika Anda sudah menjawab suatu soal, Anda <strong>tidak diperbolehkan mengubah jawaban</strong> maupun <strong>kembali ke soal tersebut</strong>.</li>
           <li><strong>Navigasi Soal:</strong> Anda hanya dapat berpindah atau melewati ke soal lain apabila soal tersebut <strong>belum dijawab</strong>.</li>
@@ -858,12 +862,18 @@
     let questionStatus = new Array(questionsData.length).fill(null);
     let tempSingleSelection = null;
 
+    // State Timer Ujian: 1 jam 15 menit = (1 * 3600) + (15 * 60) = 4500 detik
+    const EXAM_DURATION_SECONDS = (1 * 3600) + (15 * 60);
+    let remainingSeconds = EXAM_DURATION_SECONDS;
+    let timerInterval = null;
+
     // ================= REFERENSI ELEMEN DOM =================
     const welcomeScreen = document.getElementById('welcome-screen');
     const quizScreen = document.getElementById('quiz-screen');
     const resultScreen = document.getElementById('result-screen');
     const statsBar = document.getElementById('stats-bar');
 
+    const statTimer = document.getElementById('stat-timer');
     const statCurrent = document.getElementById('stat-current');
     const statTotal = document.getElementById('stat-total');
     const statCorrect = document.getElementById('stat-correct');
@@ -916,6 +926,65 @@
       statCorrect.textContent = correct;
       statWrong.textContent = wrong;
       statUnanswered.textContent = unanswered;
+    }
+
+    // Format detik ke JJ:MM:DD (contoh: 01:15:00)
+    function formatTime(totalSec) {
+      const hrs = Math.floor(totalSec / 3600);
+      const mins = Math.floor((totalSec % 3600) / 60);
+      const secs = totalSec % 60;
+      return [
+        String(hrs).padStart(2, '0'),
+        String(mins).padStart(2, '0'),
+        String(secs).padStart(2, '0')
+      ].join(':');
+    }
+
+    function stopExamTimer() {
+      if (timerInterval !== null) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    function startExamTimer() {
+      stopExamTimer();
+      remainingSeconds = EXAM_DURATION_SECONDS;
+      statTimer.textContent = formatTime(remainingSeconds);
+
+      timerInterval = setInterval(() => {
+        remainingSeconds--;
+        if (remainingSeconds <= 0) {
+          remainingSeconds = 0;
+          statTimer.textContent = '00:00:00';
+          handleTimeUp();
+        } else {
+          statTimer.textContent = formatTime(remainingSeconds);
+        }
+      }, 1000);
+    }
+
+    function handleTimeUp() {
+      stopExamTimer();
+      feedbackModal.classList.add('hidden');
+
+      for (let i = 0; i < questionStatus.length; i++) {
+        if (questionStatus[i] === null) {
+          questionStatus[i] = { isCorrect: false, isTimeUp: true };
+        }
+      }
+      updateStatsUI();
+
+      showModal({
+        mode: 'wrong',
+        badgeText: 'WAKTU HABIS',
+        titleText: 'Waktu Ujian Telah Berakhir!',
+        bodyHtml: '<p>Durasi ujian <strong>1 jam 15 menit</strong> telah habis. Seluruh jawaban Anda telah dikumpulkan secara otomatis.</p>',
+        buttonText: 'Lihat Rekapitulasi Hasil →',
+        onClose: () => {
+          showFinalResult();
+        }
+      });
     }
 
     // Mencari indeks soal belum dijawab sebelum currentIndex
@@ -1110,6 +1179,7 @@
 
     // ================= TAMPILKAN HASIL AKHIR =================
     function showFinalResult() {
+      stopExamTimer();
       const { correct, wrong } = getStats();
       const score = Math.round((correct / questionsData.length) * 100);
 
@@ -1126,6 +1196,7 @@
       welcomeScreen.classList.add('hidden');
       quizScreen.classList.remove('hidden');
       statsBar.classList.remove('hidden');
+      startExamTimer();
       loadQuestion(0);
     });
 
@@ -1144,8 +1215,11 @@
     });
 
     btnRestart.addEventListener('click', () => {
+      stopExamTimer();
       questionStatus = new Array(questionsData.length).fill(null);
       currentIndex = 0;
+      remainingSeconds = EXAM_DURATION_SECONDS;
+      statTimer.textContent = formatTime(remainingSeconds);
       resultScreen.classList.add('hidden');
       statsBar.classList.add('hidden');
       welcomeScreen.classList.remove('hidden');
