@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Latihan Soal ASAS Matematika Kelas IX</title>
+  <title>Latihan Soal ASAS PJOK Kelas IX</title>
   <!-- Memuat Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Memuat Font Inter -->
@@ -31,27 +31,24 @@
 </head>
 <body class="bg-white text-black min-h-screen flex flex-col justify-between antialiased selection:bg-black selection:text-white">
 
-  <!-- Bagian Atas / Header Minimalis -->
+  <!-- Header Minimalis Hitam Putih -->
   <header class="border-b-2 border-black bg-white sticky top-0 z-30">
     <div class="max-w-4xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
       <div>
-        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight uppercase">ASAS Matematika Kelas IX</h1>
-        <p class="text-xs sm:text-sm font-medium text-neutral-700">SMP Negeri 86 Jakarta • 30 Butir Soal Sesuai Kisi-Kisi</p>
+        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight uppercase">ASAS PJOK Kelas IX</h1>
+        <p class="text-xs sm:text-sm font-medium text-neutral-700">Semester Gasal • 40 Butir Soal Pemahaman Bacaan (Bab 1 & Bab 2)</p>
       </div>
 
-      <!-- Panel Statistik Realtime (Terlihat saat Kuis Dimulai) -->
+      <!-- Panel Statistik Realtime (Muncul saat Kuis Dimulai) -->
       <div id="stats-bar" class="hidden flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm font-bold">
-        <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white font-mono">
-          Waktu: <span id="stat-timer">02:15:00</span>
-        </div>
         <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white">
-          Soal: <span id="stat-current">1</span>/<span id="stat-total">30</span>
+          Soal: <span id="stat-current">1</span>/<span id="stat-total">40</span>
         </div>
         <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white">
           Benar/Salah: <span id="stat-correct">0</span>/<span id="stat-wrong">0</span>
         </div>
         <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-black text-white">
-          Belum Dijawab: <span id="stat-unanswered">30</span>
+          Belum Dijawab: <span id="stat-unanswered">40</span>
         </div>
       </div>
     </div>
@@ -60,50 +57,46 @@
   <!-- Konten Utama -->
   <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-6 sm:py-10">
 
-    <!-- 1. WELCOME CARD (Halaman Pembuka & Pembahasan Materi) -->
+    <!-- 1. WELCOME CARD (Halaman Pembuka, Perkenalan, dan Pembahasan Materi Lengkap) -->
     <section id="welcome-screen" class="border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
       <div class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
-        Selamat Datang di Ruang Latihan ASAS Matematika
+        Selamat Datang di Ruang Latihan ASAS PJOK
       </div>
       <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-4 leading-tight">
-        Persiapan Asesmen Sumatif Akhir Semester (ASAS) Matematika Kelas IX
+        Persiapan Asesmen Sumatif Akhir Semester (ASAS) PJOK Kelas IX
       </h2>
       <p class="text-sm sm:text-base leading-relaxed mb-6 text-neutral-800">
-        Aplikasi latihan interaktif ini disusun secara presisi berdasarkan kisi-kisi resmi ASAS Matematika Kelas IX SMP Negeri 86 Jakarta sebanyak <strong>30 butir soal</strong>. Pelajari ringkasan konsep dan rumus utama di bawah ini sebelum memulai ujian.
+        Selamat datang di aplikasi latihan interaktif Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) Kelas IX SMP/MTs. Seluruh <strong>40 butir soal pemahaman bacaan</strong> di dalam latihan ini disusun secara akurat berdasarkan Buku Siswa PJOK Kelas IX (Kemendikdasmen, 2025) mulai dari <strong>Bab 1 hingga Bab 2</strong> yang mencakup cabang olahraga <strong>Sepak Bola/Futsal, Bola Voli, Bola Basket, Bulu Tangkis, dan Pencak Silat</strong>.
       </p>
 
-      <!-- Ringkasan Pembahasan Materi -->
+      <!-- Pembahasan Materi Komprehensif (Bab 1 & Bab 2) -->
       <div class="mb-8">
         <h3 class="text-base sm:text-lg font-bold border-b-2 border-black pb-2 mb-4 uppercase tracking-wide">
-          Pembahasan Materi & Rumus Kunci
+          Pembahasan Materi Utama (Bab 1 & Bab 2)
         </h3>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="border-2 border-black rounded-xl p-4 bg-white">
-            <h4 class="font-bold text-sm sm:text-base mb-1.5">1. Sistem Persamaan Linear Dua Variabel (Soal 1–5, 26–27)</h4>
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">1. Konsep Kombinasi, Rangkaian & Gerak Kompleks</h4>
             <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
-              Menyelesaikan SPLDV menggunakan metode eliminasi, substitusi, atau campuran untuk mencari himpunan penyelesaian <em>(x, y)</em>, operasi aljabar akar penyelesaian, masalah geometri persegi panjang (<em>K = 2(p + l)</em> dan <em>L = p × l</em>), perbandingan usia, serta hubungan dua bilangan.
+              <strong>Kombinasi gerak</strong> adalah penggabungan dua atau lebih gerak dasar dalam satu momen tertentu (contoh: berlari [linier] lalu melempar [angular]). <strong>Rangkaian gerak</strong> adalah susunan kombinasi gerak secara berurutan dan terencana tanpa jeda. <strong>Gerak lanjutan kompleks</strong> memadukan banyak gerak secara cerdas, adaptif, otomatis, efisien, serta mengasah <em>kecerdasan kinestetik</em>.
             </p>
           </div>
           <div class="border-2 border-black rounded-xl p-4 bg-white">
-            <h4 class="font-bold text-sm sm:text-base mb-1.5">2. Bangun Ruang Sisi Datar (Soal 6–13, 28)</h4>
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">2. Sepak Bola / Futsal & Bola Basket</h4>
             <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
-              <strong>Kubus:</strong> <em>L = 6s²</em>, <em>V = s³</em>.<br>
-              <strong>Balok:</strong> <em>L = 2(pl + pt + lt)</em>, <em>V = p × l × t</em>, diagonal ruang <em>d = √(p² + l² + t²)</em>.<br>
-              <strong>Limas & Prisma:</strong> <em>V<sub>limas</sub> = ⅓ × L<sub>alas</sub> × t</em>, <em>V<sub>prisma</sub> = L<sub>alas</sub> × t</em>, <em>L<sub>permukaan</sub> = L<sub>alas</sub> + L<sub>sisi tegak</sub></em>, serta identifikasi jaring-jaring.
+              <strong>Sepak Bola/Futsal:</strong> Kombinasi <em>dribble and pass</em> (menggiring lalu mengoper), rangkaian menerima bola → menggiring → mengoper → menembak (<em>shoot</em>), serta aturan larangan <em>sliding tackle</em> demi keselamatan. <strong>Bola Basket:</strong> Teknik <em>catch-and-shoot</em> (menangkap lalu langsung menembak tanpa <em>dribble</em>) pada ruang sempit, <em>crossover dribble</em>, dan <em>lay-up</em> yang membutuhkan keseimbangan.
             </p>
           </div>
           <div class="border-2 border-black rounded-xl p-4 bg-white">
-            <h4 class="font-bold text-sm sm:text-base mb-1.5">3. Lingkaran (Soal 14–17, 29)</h4>
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">3. Bola Voli, Bulu Tangkis & Pencak Silat</h4>
             <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
-              Keliling lingkaran <em>K = 2πr</em> atau <em>πd</em>; Luas lingkaran <em>L = πr²</em> (dengan <em>π = 22/7</em> atau <em>3,14</em>). Luas juring lingkaran: <em>L<sub>juring</sub> = (α / 360°) × πr²</em>, serta hubungan sudut pusat, sudut keliling (<em>sudut pusat = 2 × sudut keliling</em>), dan segitiga pada lingkaran.
+              <strong>Bola Voli:</strong> Rangkaian serangan <em>receive → set → smash</em> (awalan, tolakan, melayang, pukulan, mendarat) dan latihan <em>trio sentuhan bergiliran</em>. <strong>Bulu Tangkis:</strong> Kombinasi <em>step-and-hit</em>, langkah kaki (<em>footwork</em>), dan antisipasi pukulan ke sudut lapangan. <strong>Pencak Silat:</strong> Kombinasi kuda-kuda → tangkisan → pukulan serta <strong>kontrol tubuh</strong> saat menendang, mengelak, atau menghadapi teknik guntingan lawan.
             </p>
           </div>
           <div class="border-2 border-black rounded-xl p-4 bg-white">
-            <h4 class="font-bold text-sm sm:text-base mb-1.5">4. Bangun Ruang Sisi Lengkung (Soal 18–25, 30)</h4>
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">4. Strategi Tim & Lima Peran Liga Kelas (Bab 2)</h4>
             <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
-              <strong>Tabung:</strong> <em>L<sub>selimut</sub> = 2πrt</em>, <em>L<sub>permukaan</sub> = 2πr(r + t)</em>, <em>V = πr²t</em>.<br>
-              <strong>Kerucut:</strong> <em>s² = r² + t²</em>, <em>L<sub>selimut</sub> = πrs</em>, <em>L<sub>permukaan</sub> = πr(r + s)</em>.<br>
-              <strong>Bola:</strong> <em>L<sub>permukaan</sub> = 4πr²</em>, <em>V = (4/3)πr³</em>, serta unsur jaring-jaring bangun ruang sisi lengkung.
+              Pembelajaran berbasis <em>Sport Education Model (SEM)</em> / Liga Kelas menggunakan sistem <em>round robin</em> (menang = 3 poin, seri = 1 poin, kalah = 0 poin). Siswa merotasi <strong>5 peran utama</strong>: <em>Pemain</em> (eksekutor strategi di lapangan), <em>Pelatih</em> (penyusun strategi menyerang <em>wall pass</em>/rotasi 3-2 dan bertahan <em>man to man</em>/<em>zone defense</em>), <em>Wasit</em> (penjaga keadilan), <em>Skorer</em> (pencatat skor & pelanggaran), serta <em>Jurnalis Tim</em> (peliput & penulis laporan).
             </p>
           </div>
         </div>
@@ -113,14 +106,14 @@
       <div class="border-2 border-black rounded-xl p-4 sm:p-5 mb-8 bg-neutral-50">
         <h3 class="text-sm sm:text-base font-bold uppercase mb-2">Aturan Pengerjaan Soal:</h3>
         <ul class="list-disc list-inside text-xs sm:text-sm space-y-1.5 text-neutral-900">
-          <li><strong>Waktu Ujian:</strong> Durasi pengerjaan adalah <strong>2 jam 15 menit (135 menit)</strong>. Apabila waktu habis, jawaban otomatis dikumpulkan dan diarahkan ke halaman Rekapitulasi Hasil.</li>
-          <li><strong>Evaluasi Otomatis:</strong> Begitu Anda mengklik salah satu pilihan jawaban, sistem langsung mengunci jawaban dan menampilkan <strong>Popup Hijau (Benar)</strong> atau <strong>Popup Merah (Salah)</strong> beserta pembahasan langkah penyelesaiannya.</li>
-          <li><strong>Penguncian Permanen:</strong> Soal yang sudah dijawab <strong>tidak dapat diubah</strong> maupun <strong>dibuka kembali</strong>. Anda hanya dapat berpindah ke soal lain apabila soal tersebut <strong>belum dijawab</strong>.</li>
+          <li><strong>Sistem Evaluasi Langsung:</strong> Klik salah satu pilihan jawaban yang tersedia, maka sistem langsung mengunci jawaban tersebut dan memunculkan <strong>Popup Hijau (Jawaban Benar)</strong> atau <strong>Popup Merah (Jawaban Salah)</strong> lengkap dengan pembahasan sesuai isi buku.</li>
+          <li><strong>Penguncian Permanen:</strong> Jika Anda sudah menjawab suatu soal, Anda <strong>tidak diperbolehkan mengubah jawaban</strong> maupun <strong>kembali ke soal tersebut</strong>.</li>
+          <li><strong>Navigasi Soal:</strong> Anda hanya dapat berpindah atau melewati ke soal lain apabila soal tersebut <strong>belum dijawab</strong>.</li>
         </ul>
       </div>
 
       <button id="btn-start" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
-        Mulai Mengerjakan 30 Soal →
+        Mulai Mengerjakan 40 Soal →
       </button>
     </section>
 
@@ -132,8 +125,8 @@
           <span class="text-xs font-bold uppercase tracking-wider">Navigasi Nomor Soal (Hanya Soal Belum Dijawab yang Dapat Dibuka)</span>
           <span class="text-xs text-neutral-600 hidden sm:inline">Kotak Hitam = Sudah Terkunci</span>
         </div>
-        <div id="question-nav-grid" class="grid grid-cols-6 sm:grid-cols-10 md:grid-cols-15 gap-1.5">
-          <!-- Tombol nomor 1 - 30 akan dirender via JS -->
+        <div id="question-nav-grid" class="grid grid-cols-8 sm:grid-cols-10 md:grid-cols-20 gap-1.5">
+          <!-- Tombol nomor 1 - 40 akan dirender via JS -->
         </div>
       </div>
 
@@ -143,19 +136,19 @@
         <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-black">
           <div class="flex flex-wrap items-center gap-2">
             <span id="q-number-badge" class="bg-black text-white text-xs sm:text-sm font-extrabold px-3 py-1 rounded-lg">
-              Soal 1 dari 30
+              Soal 1/40
             </span>
-            <span id="q-level-badge" class="border-2 border-black text-xs font-bold px-3 py-1 rounded-lg">
-              Pilihan Ganda
+            <span id="q-chapter-badge" class="border-2 border-black text-xs font-bold px-3 py-1 rounded-lg">
+              Bab 1 • Pemahaman Bacaan
             </span>
           </div>
           <span id="q-topic-badge" class="text-xs font-semibold text-neutral-700">
-            Materi: SPLDV
+            Cabang: Sepak Bola / Futsal
           </span>
         </div>
 
-        <!-- Stimulus / Data Soal (Jika ada) -->
-        <div id="q-stimulus-box" class="hidden mb-5 p-4 border-l-4 border-black bg-neutral-100 rounded-r-xl text-sm sm:text-base leading-relaxed whitespace-pre-line font-medium">
+        <!-- Teks Bacaan / Kutipan Buku PJOK -->
+        <div id="q-stimulus-box" class="mb-5 p-4 border-l-4 border-black bg-neutral-100 rounded-r-xl text-sm sm:text-base leading-relaxed whitespace-pre-line text-neutral-900">
         </div>
 
         <!-- Pertanyaan -->
@@ -181,21 +174,21 @@
       </div>
     </section>
 
-    <!-- 3. HALAMAN HASIL AKHIR -->
+    <!-- 3. HALAMAN HASIL AKHIR (Setelah 40 Soal Terjawab) -->
     <section id="result-screen" class="hidden border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
       <div class="text-center max-w-xl mx-auto">
         <div class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
-          Ujian Selesai
+          Latihan Selesai
         </div>
-        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">Rekapitulasi Hasil ASAS Matematika</h2>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">Rekapitulasi Hasil ASAS PJOK Kelas IX</h2>
         <p class="text-sm sm:text-base text-neutral-700 mb-8">
-          Anda telah menyelesaikan sesi latihan 30 butir soal sesuai kisi-kisi ASAS Matematika Kelas IX. Berikut adalah rincian hasil Anda:
+          Anda telah menyelesaikan seluruh 40 butir soal pemahaman bacaan materi Sepak Bola/Futsal, Bola Voli, Bola Basket, Bulu Tangkis, dan Pencak Silat (Bab 1 & Bab 2). Berikut adalah rincian hasil Anda:
         </p>
 
         <div class="grid grid-cols-3 gap-3 sm:gap-4 mb-8">
           <div class="border-2 border-black rounded-xl p-4">
             <div class="text-xs font-bold uppercase mb-1">Total Soal</div>
-            <div class="text-2xl sm:text-3xl font-extrabold">30</div>
+            <div class="text-2xl sm:text-3xl font-extrabold">40</div>
           </div>
           <div class="border-2 border-black rounded-xl p-4">
             <div class="text-xs font-bold uppercase mb-1">Benar</div>
@@ -242,480 +235,628 @@
 
   <!-- Footer Minimalis -->
   <footer class="border-t-2 border-black py-4 px-4 text-center text-xs font-medium text-neutral-700 bg-white">
-    Latihan Soal ASAS Matematika Kelas IX • SMP Negeri 86 Jakarta
+    Latihan Soal ASAS PJOK Kelas IX (Semester Gasal) • Sumber: Buku Siswa PJOK Kelas IX Kemendikdasmen (Bab 1 & Bab 2)
   </footer>
 
-  <!-- Skrip Logika Aplikasi & Bank 30 Soal Terverifikasi -->
+  <!-- Skrip Logika Aplikasi & Bank 40 Soal Pemahaman Bacaan PJOK Kelas IX -->
   <script>
     /**
-     * Bank Data 30 Soal ASAS Matematika Kelas IX
-     * Seluruh perhitungan telah diverifikasi akurasinya sesuai indikator kisi-kisi.
+     * Bank Data 40 Soal Pemahaman Bacaan PJOK Kelas IX (Semester Gasal)
+     * Sumber teks bacaan diambil langsung dari Buku Siswa PJOK SMP/MTs Kelas IX (Kemendikdasmen, 2025)
+     * Bab 1 (Mengoptimalkan Gerak dalam Berbagai Situasi) dan Bab 2 (Strategi Bermain dalam Tim melalui Liga Kelas)
+     * Cakupan cabang: Sepak Bola/Futsal, Bola Voli, Bola Basket, Bulu Tangkis, dan Pencak Silat.
      */
     const questionsData = [
+      // ==================== BAGIAN I: BAB 1 MENGOPTIMALKAN GERAK ====================
       {
         number: 1,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'SPLDV (Penyelesaian Aljabar)',
-        stimulus: 'Diketahui sistem persamaan linear dua variabel:\n2x + y = 13\nx - y = 2',
-        prompt: 'Nilai x yang memenuhi sistem persamaan linear dua variabel tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 3',
+        topic: 'Sepak Bola / Futsal (Integrasi Gerak)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Pernahkah kamu saat bermain futsal tiba-tiba harus mengubah arah karena pemain lawan menutup jalurmu? Otak dan kakimu seolah langsung bekerja sama sehingga kamu dapat menahan bola sebentar, mengamati situasi, lalu cepat mengoper ke teman di sisi lain. Semua terjadi hanya dalam hitungan detik, tetapi keputusan itu tepat dan timmu terhindar dari kehilangan bola.”',
+        prompt: 'Berdasarkan bacaan tersebut, hal utama yang membuat tim terhindar dari kehilangan bola saat jalur ditutup lawan adalah ....',
         options: [
-          '3',
-          '4',
-          '5',
-          '7'
+          'Kekuatan tendangan jarak jauh ke arah gawang lawan secara langsung',
+          'Kerja sama otak dan kaki untuk menahan bola, mengamati situasi, lalu mengoper secara cepat dan tepat',
+          'Kecepatan berlari lurus tanpa memperhatikan posisi rekan satu tim',
+          'Menggiring bola terus-menerus seorang diri melewati seluruh pemain lawan'
         ],
-        correctIndex: 2,
-        explanation: 'Jumlahkan kedua persamaan untuk mengeliminasi y: (2x + y) + (x - y) = 13 + 2 → 3x = 15 → x = 5.'
+        correctIndex: 1,
+        explanation: 'Dalam bacaan halaman 3 dijelaskan bahwa kerja sama otak dan kaki untuk menahan bola sebentar, mengamati situasi, dan cepat mengoper ke teman di sisi lain membuat tim terhindar dari kehilangan bola.'
       },
       {
         number: 2,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'SPLDV (Himpunan Penyelesaian)',
-        stimulus: 'Diketahui sistem persamaan:\nx + 2y = 10\n3x - y = 9',
-        prompt: 'Himpunan penyelesaian (x, y) yang tepat dari sistem persamaan tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 4',
+        topic: 'Bola Voli (Integrasi Gerak dalam Situasi Nyata)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Atau saat bermain voli, kamu melihat bola meluncur rendah ke arahmu. Dalam waktu sepersekian detik, kamu harus memutuskan, apakah bola itu perlu di-passing, atau justru dibiarkan keluar karena terlihat akan melewati garis. Keputusan yang kamu ambil dapat langsung mengubah arah permainan tim. Gerakan yang kamu lakukan bukan sekadar hasil latihan teknik dasar. Gerakan tersebut juga merupakan hasil dari kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh dengan presisi tinggi. Inilah yang disebut integrasi gerak dalam situasi nyata.”',
+        prompt: 'Pengertian “integrasi gerak dalam situasi nyata” berdasarkan bacaan tersebut adalah ....',
         options: [
-          '{(2, 4)}',
-          '{(4, 3)}',
-          '{(3, 4)}',
-          '{(4, 2)}'
+          'Kemampuan menghafal seluruh peraturan pertandingan bola voli sebelum bertanding',
+          'Perpaduan teknik dasar dengan kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh secara presisi',
+          'Latihan fisik berulang-ulang tanpa melibatkan pengambilan keputusan taktis di lapangan',
+          'Gerakan membiarkan setiap bola yang datang dari arah lawan jatuh di lapangan sendiri'
         ],
         correctIndex: 1,
-        explanation: 'Kalikan persamaan kedua dengan 2: 6x - 2y = 18. Jumlahkan dengan x + 2y = 10 → 7x = 28 → x = 4. Substitusi x = 4 ke x + 2y = 10 → 4 + 2y = 10 → y = 3. Jadi {(4, 3)}.'
+        explanation: 'Integrasi gerak dalam situasi nyata didefinisikan pada halaman 4 sebagai gerakan yang lahir dari perpaduan teknik dasar, kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh dengan presisi tinggi.'
       },
       {
         number: 3,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'SPLDV (Operasi Akar Penyelesaian)',
-        stimulus: 'Penyelesaian dari sistem persamaan 3x + 2y = 12 dan x - y = -1 adalah (p, q).',
-        prompt: 'Nilai dari 2p + 3q adalah ....',
+        chapter: 'Bab 1 • Hal. 3 & 7',
+        topic: 'Konsep Dasar Gerak (Linier, Kurvilinier, Angular)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Ingatlah kembali materi pelajaran di kelas VIII tentang mengefektifkan gerak. Pada bab tersebut, kamu mempelajari berbagai jenis gerak seperti gerak linier (lari sprint), gerak kurvilinier (lintasan bola saat shooting), dan gerak angular (ayunan lengan saat melempar). Misalnya, saat kamu berlari lalu melempar bola, dalam gerak itu terjadi kombinasi antara gerak linier (lari) dan gerak angular (melempar).”',
+        prompt: 'Berdasarkan bacaan tersebut, pasangan jenis gerak dan contohnya yang paling tepat adalah ....',
         options: [
-          '11',
-          '13',
-          '14',
-          '15'
+          'Gerak linier: ayunan lengan saat melempar; Gerak angular: lari sprint',
+          'Gerak kurvilinier: lari sprint; Gerak linier: lintasan bola saat shooting',
+          'Gerak linier: lari sprint; Gerak kurvilinier: lintasan bola saat shooting; Gerak angular: ayunan lengan saat melempar',
+          'Gerak angular: lintasan parabola bola voli; Gerak kurvilinier: sikap diam berdiri tegak'
         ],
-        correctIndex: 1,
-        explanation: 'Dari x - y = -1 diperoleh x = y - 1. Substitusi ke 3(y - 1) + 2y = 12 → 5y - 3 = 12 → 5y = 15 → y = 3 (q = 3), sehingga x = 2 (p = 2). Maka 2p + 3q = 2(2) + 3(3) = 4 + 9 = 13.'
+        correctIndex: 2,
+        explanation: 'Bacaan menyebutkan secara eksplisit: gerak linier (lari sprint), gerak kurvilinier (lintasan bola saat shooting), dan gerak angular (ayunan lengan saat melempar).'
       },
       {
         number: 4,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Aplikasi SPLDV (Geometri)',
-        stimulus: 'Keliling sebuah taman berbentuk persegi panjang adalah 56 m. Selisih antara panjang dan lebar taman tersebut adalah 6 m.',
-        prompt: 'Luas taman persegi panjang tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 7–8',
+        topic: 'Bola Basket (Catch-and-Shoot)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Catch-and-shoot merupakan gerakan menembak bola ke ring secara langsung segera setelah pemain menerima umpan tanpa melakukan dribble atau langkah tambahan. Gerakan ini membutuhkan koordinasi yang cepat antara mata, tangan, dan tubuh agar tembakan bisa tepat sasaran. Teknik ini sering digunakan saat pemain mendapat ruang tembak yang sempit dan harus segera mengambil kesempatan sebelum dijaga lawan.”',
+        prompt: 'Ciri utama teknik catch-and-shoot dalam permainan bola basket berdasarkan teks tersebut adalah ....',
         options: [
-          '168 m²',
-          '187 m²',
-          '192 m²',
-          '216 m²'
+          'Menangkap bola lalu menggiringnya melewati dua pemain lawan sebelum menembak',
+          'Menembak bola ke ring secara langsung setelah menerima umpan tanpa melakukan dribble atau langkah tambahan',
+          'Melakukan tiga langkah panjang sambil memantulkan bola sebelum melompat ke ring',
+          'Mengoper kembali bola ke rekan satu tim ketika berada di ruang tembak yang sempit'
         ],
         correctIndex: 1,
-        explanation: 'K = 2(p + l) = 56 → p + l = 28. Diketahui p - l = 6. Jumlahkan kedua persamaan: 2p = 34 → p = 17 m, sehingga l = 28 - 17 = 11 m. Luas = p × l = 17 × 11 = 187 m².'
+        explanation: 'Sesuai bacaan halaman 8, catch-and-shoot adalah menembak bola ke ring secara langsung segera setelah menerima umpan tanpa melakukan dribble atau langkah tambahan.'
       },
       {
         number: 5,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Aplikasi SPLDV (Perbandingan Usia)',
-        stimulus: 'Jumlah umur Ayah dan Budi saat ini adalah 50 tahun. Lima tahun yang akan datang, perbandingan umur Ayah dan Budi adalah 3 : 1.',
-        prompt: 'Selisih umur Ayah dan Budi sekarang adalah ....',
+        chapter: 'Bab 1 • Hal. 8',
+        topic: 'Sepak Bola (Kombinasi Dribble and Pass)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Dalam permainan sepak bola, kamu sering melihat pemain menggiring bola (dribble) terlebih dahulu sebelum mengoper (pass) kepada temannya. Gerakan ini disebut sebagai kombinasi dribble dan pass. Artinya, pemain melakukan dua gerak dasar secara berurutan: menguasai bola sambil bergerak maju, lalu langsung memberikan umpan ke arah yang tepat. Keduanya harus dilakukan dengan cepat dan tepat agar bola tidak direbut lawan. Kombinasi ini penting dalam menciptakan peluang gol dan menjaga alur permainan tetap hidup.”',
+        prompt: 'Tujuan utama dilakukannya kombinasi dribble dan pass secara cepat dan tepat dalam permainan sepak bola adalah ....',
         options: [
-          '25 tahun',
-          '30 tahun',
-          '35 tahun',
-          '40 tahun'
+          'Mengulur waktu pertandingan agar pemain lawan kelelahan mengejar bola',
+          'Mencegah bola direbut lawan, menciptakan peluang gol, dan menjaga alur permainan tetap hidup',
+          'Menunjukkan keterampilan individu menggiring bola di area pertahanan sendiri',
+          'Memaksa wasit menghentikan pertandingan karena pelanggaran lawan'
         ],
         correctIndex: 1,
-        explanation: 'Misalkan umur sekarang A dan B: A + B = 50. Lima tahun mendatang: (A + 5) : (B + 5) = 3 : 1 → A + 5 = 3B + 15 → A - 3B = 10. Eliminasi A: (A + B) - (A - 3B) = 50 - 10 → 4B = 40 → B = 10 tahun dan A = 40 tahun. Selisih = 40 - 10 = 30 tahun.'
+        explanation: 'Bacaan menjelaskan bahwa dribble dan pass harus dilakukan cepat dan tepat agar bola tidak direbut lawan, menciptakan peluang gol, dan menjaga alur permainan tetap hidup.'
       },
       {
         number: 6,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Bangun Ruang Sisi Datar (Kubus)',
-        stimulus: 'Diketahui keliling alas sebuah kubus berbentuk persegi adalah 36 cm.',
-        prompt: 'Volume kubus tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 8',
+        topic: 'Bulu Tangkis (Kombinasi Step-and-Hit)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Step-and-Hit dilakukan dalam permainan bulu tangkis. Saat bermain bulu tangkis, pemain sering kali melakukan langkah cepat (step) untuk mendekati shuttlecock, lalu langsung melakukan pukulan (hit). Kombinasi gerakan ini disebut step-and-hit. Gerakannya terlihat sederhana, tetapi memerlukan koordinasi antara kaki dan tangan agar pemain bisa tepat waktu memukul shuttlecock. Jika langkahnya terlambat atau ayunannya tidak pas, pukulan bisa meleset atau tidak bertenaga. Step-and-hit membantu pemain tetap agresif dan responsif dalam permainan yang cepat seperti bulu tangkis.”',
+        prompt: 'Dampak yang terjadi apabila langkah kaki pemain terlambat saat melakukan teknik step-and-hit adalah ....',
         options: [
-          '216 cm³',
-          '512 cm³',
-          '729 cm³',
-          '1.000 cm³'
+          'Shuttlecock akan melambung lebih tinggi dan sulit dijangkau lawan',
+          'Pukulan dapat meleset atau menjadi tidak bertenaga',
+          'Koordinasi antara kaki dan tangan otomatis menjadi lebih seimbang',
+          'Pemain memperoleh tambahan poin karena menghemat tenaga'
         ],
-        correctIndex: 2,
-        explanation: 'Keliling alas persegi = 4s = 36 cm → s = 36 / 4 = 9 cm. Volume kubus = s³ = 9³ = 729 cm³.'
+        correctIndex: 1,
+        explanation: 'Dalam teks halaman 8 disebutkan dengan jelas: “Jika langkahnya terlambat atau ayunannya tidak pas, pukulan bisa meleset atau tidak bertenaga.”'
       },
       {
         number: 7,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Bangun Ruang Sisi Datar (Kubus)',
-        stimulus: 'Luas alas sebuah kubus adalah 64 cm².',
-        prompt: 'Luas permukaan seluruh kubus tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 9',
+        topic: 'Perbedaan Kombinasi Gerak dan Rangkaian Gerak',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kombinasi gerak merupakan penggabungan dua atau lebih gerak dasar dalam satu tindakan atau momen tertentu. Fokusnya adalah gerakan yang saling melengkapi dalam satu aksi. Adapun rangkaian gerak adalah serangkaian kombinasi gerak yang dilakukan secara berurutan dan terencana. Fokusnya ada pada alur atau urutan gerakan yang saling terhubung tanpa jeda.”',
+        prompt: 'Perbedaan mendasar antara kombinasi gerak dan rangkaian gerak menurut bacaan tersebut terletak pada ....',
         options: [
-          '256 cm²',
-          '384 cm²',
-          '486 cm²',
-          '512 cm²'
+          'Kombinasi gerak hanya dilakukan pada olahraga perorangan, sedangkan rangkaian gerak pada olahraga beregu',
+          'Kombinasi gerak berfokus pada penggabungan gerak yang saling melengkapi dalam satu aksi, sedangkan rangkaian gerak berfokus pada alur urutan gerakan terencana yang terhubung tanpa jeda',
+          'Kombinasi gerak memerlukan jeda istirahat lama, sedangkan rangkaian gerak tidak memerlukan latihan',
+          'Kombinasi gerak menggunakan alat bantu bola, sedangkan rangkaian gerak tidak menggunakan alat apa pun'
         ],
         correctIndex: 1,
-        explanation: 'Kubus memiliki 6 sisi persegi yang kongruen dengan luas masing-masing s² = 64 cm². Luas permukaan = 6 × 64 = 384 cm².'
+        explanation: 'Bacaan halaman 9 membedakan keduanya: kombinasi gerak berfokus pada gerak yang saling melengkapi dalam satu aksi/momen, sedangkan rangkaian gerak berfokus pada alur atau urutan gerakan berurutan yang saling terhubung tanpa jeda.'
       },
       {
         number: 8,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Bangun Ruang Sisi Datar (Balok)',
-        stimulus: 'Perbandingan panjang, lebar, dan tinggi sebuah balok adalah 4 : 3 : 2. Jika volume balok tersebut adalah 192 cm³.',
-        prompt: 'Luas permukaan balok tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 10–11',
+        topic: 'Bola Voli (Kombinasi dan Rangkaian Gerak Smash)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Perhatikan gambar gerakan smash dalam permainan bola voli: Lari Awalan → Tolakan → Melayang → Pukulan → Mendarat. Amatilah setiap tahap dalam gerakan smash. Jelaskan alasannya, misalnya: \'melibatkan tolakan kaki dan ayunan tangan secara bersamaan\' atau \'menyatu dalam urutan tanpa jeda\'.”',
+        prompt: 'Urutan tahapan rangkaian gerak smash dalam permainan bola voli yang tepat sesuai bacaan adalah ....',
         options: [
-          '104 cm²',
-          '192 cm²',
-          '208 cm²',
-          '216 cm²'
+          'Tolakan → Lari awalan → Pukulan → Melayang → Mendarat',
+          'Lari awalan → Tolakan → Melayang → Pukulan → Mendarat',
+          'Melayang → Lari awalan → Tolakan → Mendarat → Pukulan',
+          'Lari awalan → Melayang → Pukulan → Tolakan → Mendarat'
         ],
-        correctIndex: 2,
-        explanation: 'Misal p = 4x, l = 3x, t = 2x. V = 4x · 3x · 2x = 24x³ = 192 → x³ = 8 → x = 2. Maka p = 8 cm, l = 6 cm, t = 4 cm. Luas permukaan = 2(pl + pt + lt) = 2(48 + 32 + 24) = 2(104) = 208 cm².'
+        correctIndex: 1,
+        explanation: 'Berdasarkan Gambar 1.7 pada halaman 10, urutan rangkaian gerak smash bola voli yang tepat adalah: Lari Awalan → Tolakan → Melayang → Pukulan → Mendarat.'
       },
       {
         number: 9,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Bangun Ruang Sisi Datar (Balok)',
-        stimulus: 'Sebuah balok memiliki panjang 12 cm, lebar 9 cm, dan panjang diagonal ruang 17 cm.',
-        prompt: 'Volume balok tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 12',
+        topic: 'Sepak Bola / Futsal (Kombinasi & Rangkaian Gerak)',
+        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.8 & 1.9) berikut:\n“1. Futsal:\nKombinasi Gerak: Menerima bola → Menggiring → Mengoper ke teman.\nRangkaian Gerak: Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang.”',
+        prompt: 'Berdasarkan bagan tersebut, urutan rangkaian gerak dasar saat menyentuh/mengoper bola dalam futsal adalah ....',
         options: [
-          '756 cm³',
-          '864 cm³',
-          '972 cm³',
-          '1.080 cm³'
+          'Sentuh bola dengan kaki bagian dalam → Tarik kaki → Posisi awal → Gerakan seimbang',
+          'Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang',
+          'Gerakan seimbang → Posisi awal → Sentuh bola dengan ujung kaki → Tarik kaki',
+          'Tarik kaki → Gerakan seimbang → Posisi awal → Sentuh bola dengan tumit'
         ],
         correctIndex: 1,
-        explanation: 'Gunakan rumus diagonal ruang: d² = p² + l² + t² → 17² = 12² + 9² + t² → 289 = 144 + 81 + t² → t² = 289 - 225 = 64 → t = 8 cm. Volume = 12 × 9 × 8 = 864 cm³.'
+        explanation: 'Sesuai Gambar 1.9 pada halaman 12, urutan rangkaian gerak dalam futsal adalah: Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang.'
       },
       {
         number: 10,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Bangun Ruang Sisi Datar (Limas)',
-        stimulus: 'Sebuah limas segi empat beraturan memiliki alas berbentuk persegi dengan panjang sisi 10 cm dan tinggi segitiga bidang tegak 13 cm.',
-        prompt: 'Luas permukaan limas tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 13',
+        topic: 'Bola Voli (Kombinasi & Rangkaian Gerak Passing/Serangan)',
+        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.12 & 1.13) berikut:\n“3. Bola Voli:\nKombinasi Gerak: Receive → Set → Smash oleh pemain berbeda.\nRangkaian Gerak: Kaki dibuka → Lutut ditekuk → Badan condong → Perkenaan bola dalam bola voli lengan bagian atas (bawah/forearm) → Dorong ke depan.”',
+        prompt: 'Alur kombinasi gerak serangan tim dalam permainan bola voli yang melibatkan pemain berbeda adalah ....',
         options: [
-          '260 cm²',
-          '340 cm²',
-          '360 cm²',
-          '420 cm²'
+          'Smash → Set → Receive',
+          'Set → Receive → Smash',
+          'Receive → Set → Smash',
+          'Receive → Smash → Set'
         ],
         correctIndex: 2,
-        explanation: 'Luas alas = 10 × 10 = 100 cm². Jumlah luas 4 segitiga tegak = 4 × (½ × 10 × 13) = 4 × 65 = 260 cm². Luas permukaan = 100 + 260 = 360 cm².'
+        explanation: 'Gambar 1.12 halaman 13 mencantumkan kombinasi gerak dalam permainan bola voli oleh pemain berbeda secara berurutan yaitu: Receive → Set → Smash.'
       },
       {
         number: 11,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Bangun Ruang Sisi Datar (Limas)',
-        stimulus: 'Alas sebuah limas berbentuk segitiga siku-siku dengan panjang sisi-sisinya 6 cm, 8 cm, dan 10 cm. Jika tinggi limas tersebut adalah 15 cm.',
-        prompt: 'Volume limas tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 13',
+        topic: 'Pencak Silat (Kombinasi & Rangkaian Gerak)',
+        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.14 & 1.15) berikut:\n“4. Pencak Silat:\nKombinasi Gerak: Kuda-kuda → Tangkisan → Pukulan.\nRangkaian Gerak: Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali.”',
+        prompt: 'Berdasarkan bacaan tersebut, urutan rangkaian gerak teknik pukulan dalam pencak silat yang benar adalah ....',
         options: [
-          '120 cm³',
-          '180 cm³',
-          '240 cm³',
-          '360 cm³'
+          'Pukul ke depan → Kuda-kuda → Tangan siap → Tarik kembali',
+          'Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali',
+          'Tangan siap → Tarik kembali → Kuda-kuda → Pukul ke depan',
+          'Kuda-kuda → Pukul ke depan → Tarik kembali → Tangan siap'
         ],
-        correctIndex: 0,
-        explanation: 'Sisi penyiku segitiga adalah 6 cm dan 8 cm (10 cm adalah sisi miring). Luas alas = ½ × 6 × 8 = 24 cm². Volume limas = ⅓ × L_alas × t = ⅓ × 24 × 15 = 120 cm³.'
+        correctIndex: 1,
+        explanation: 'Pada Gambar 1.15 halaman 13 tertulis urutan rangkaian gerak pencak silat: Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali.'
       },
       {
         number: 12,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Bangun Ruang Sisi Datar (Prisma)',
-        stimulus: 'Alas sebuah prisma berbentuk belah ketupat dengan panjang kedua diagonalnya 12 cm dan 16 cm. Jika tinggi prisma tersebut adalah 15 cm.',
-        prompt: 'Luas permukaan prisma tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 17–18',
+        topic: 'Sepak Bola / Futsal (Aktivitas 1.2 Game Futsal Serang Terus)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aturan Mini Game (Aktivitas 1.2 Game Futsal Serang Terus!):\n1. Permainan 4 vs 4 atau 5 vs 5.\n2. Bola dimulai dari tengah lapangan.\n3. Setiap tim harus melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (contoh: dribble → oper → shoot).\nFokus yang Diamati: Apakah kalian dapat menggabungkan gerakan seperti dribble + oper dengan benar? Apakah tim mampu menyusun pola serangan yang mengalir (rangkaian gerak)? Bagaimana kerja sama dan pergerakan tanpa bola?”',
+        prompt: 'Syarat sah mencetak gol dalam aturan Mini Game Futsal pada Aktivitas 1.2 adalah ....',
         options: [
-          '696 cm²',
-          '792 cm²',
-          '840 cm²',
-          '960 cm²'
+          'Pemain langsung menendang bola ke gawang dari garis tengah tanpa mengoper',
+          'Setiap tim melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (misalnya dribble → oper → shoot)',
+          'Gol hanya boleh dicetak menggunakan sundulan kepala di dalam kotak penalti',
+          'Seluruh pemain bertahan di depan gawang sendiri selama 5 menit penuh'
         ],
         correctIndex: 1,
-        explanation: 'Sisi belah ketupat: s = √(6² + 8²) = √100 = 10 cm, sehingga keliling alas = 4 × 10 = 40 cm. Luas alas = ½ × 12 × 16 = 96 cm². Luas permukaan = 2(L_alas) + (K_alas × t) = 2(96) + (40 × 15) = 192 + 600 = 792 cm².'
+        explanation: 'Aturan nomor 3 pada halaman 17 menyatakan bahwa setiap tim harus melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (contoh: dribble → oper → shoot).'
       },
       {
         number: 13,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Bangun Ruang Sisi Datar (Prisma)',
-        stimulus: 'Sebuah prisma tegak memiliki alas berbentuk segitiga siku-siku dengan ukuran sisi 5 cm, 12 cm, dan 13 cm. Tinggi prisma tersebut adalah 20 cm.',
-        prompt: 'Volume prisma tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 18–20',
+        topic: 'Bulu Tangkis (Gerak Lanjutan Kompleks)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Gerak lanjutan kompleks merupakan kemampuan menggabungkan berbagai gerak dasar menjadi satu rangkaian yang cerdas, adaptif, dan efektif. Kemampuan ini merupakan bentuk tertinggi dari keterampilan gerak. Misalnya ketika bermain bulu tangkis, saat lawan menyerang kamu bergerak cepat ke belakang, melompat, dan memukul shuttlecock ke sudut lapangan. Itu bukan satu gerakan, melainkan gabungan dari beberapa gerakan dasar seperti langkah kaki (footwork), lompatan, dan ayunan raket. Karena sudah terlatih, semua gerakan itu menyatu menjadi satu rangkaian yang mulus.”',
+        prompt: 'Tiga gerakan dasar yang menyatu menjadi gerak lanjutan kompleks saat mengantisipasi serangan lawan di sudut belakang lapangan bulu tangkis adalah ....',
         options: [
-          '300 cm³',
-          '600 cm³',
-          '650 cm³',
-          '1.200 cm³'
+          'Duduk, mengayun raket, dan menangkap shuttlecock',
+          'Langkah kaki (footwork), lompatan, dan ayunan raket',
+          'Lari zig-zag, melempar bola, dan mendarat satu kaki',
+          'Sikap kuda-kuda, tangkisan tangan, dan tendangan lurus'
         ],
         correctIndex: 1,
-        explanation: 'Luas alas segitiga siku-siku = ½ × 5 × 12 = 30 cm². Volume prisma = L_alas × t = 30 × 20 = 600 cm³.'
+        explanation: 'Bacaan halaman 19–20 menyebutkan bahwa bergerak cepat ke belakang, melompat, dan memukul shuttlecock merupakan gabungan langkah kaki (footwork), lompatan, dan ayunan raket.'
       },
       {
         number: 14,
-        level: 'Pilihan Ganda • L1 (C2)',
-        topic: 'Lingkaran (Keliling & Jari-jari)',
-        stimulus: 'Diketahui keliling sebuah lingkaran adalah 62,8 cm dengan nilai π = 3,14.',
-        prompt: 'Panjang jari-jari lingkaran tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 20',
+        topic: 'Tahapan Menguasai Gerak Lanjutan Kompleks',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Sebagai siswa IX, kamu dapat belajar sampai ke tahap gerak lanjutan kompleks dengan cara sebagai berikut:\n1. Menguasai gerakan dasar terlebih dahulu.\n2. Berlatih menggabungkan dua gerakan sekaligus.\n3. Berlatih dalam permainan nyata.\n4. Mengulang latihan secara rutin.\n5. Belajar dari contoh (menonton video permainan atau melihat teman bermain).”',
+        prompt: 'Langkah paling awal yang harus ditempuh siswa kelas IX untuk mencapai tahap gerak lanjutan kompleks adalah ....',
         options: [
-          '5 cm',
-          '10 cm',
-          '15 cm',
-          '20 cm'
+          'Langsung mengikuti turnamen antarkota tanpa latihan dasar',
+          'Menguasai gerakan dasar terlebih dahulu seperti cara memukul, melangkah, atau melompat dengan benar',
+          'Meniru gerakan tersulit atlet profesional tanpa pengulangan latihan',
+          'Hanya menonton video pertandingan tanpa pernah mempraktikkannya di lapangan'
         ],
         correctIndex: 1,
-        explanation: 'K = 2πr → 62,8 = 2 × 3,14 × r → 62,8 = 6,28 × r → r = 62,8 / 6,28 = 10 cm.'
+        explanation: 'Langkah pertama pada halaman 20 adalah menguasai gerakan dasar terlebih dahulu (misalnya memukul, melangkah, atau melompat dengan benar).'
       },
       {
         number: 15,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Lingkaran (Keliling & Luas)',
-        stimulus: 'Keliling sebuah lingkaran adalah 88 cm (gunakan π = 22/7).',
-        prompt: 'Luas lingkaran tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 21–22',
+        topic: 'Bola Basket (Ciri Gerak Lanjutan Kompleks pada Lay-Up)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Gerak lanjutan kompleks memiliki beberapa ciri penting. Pertama, gerakan ini menggabungkan banyak gerak sekaligus, tidak hanya dua, tetapi bisa tiga, empat, bahkan lebih, yang terjadi bersamaan atau sangat cepat secara berurutan. Contohnya saat pemain bola basket melakukan lay-up: ia berlari, melompat, mengayun tangan, dan mengarahkan bola, semuanya terjadi dalam satu aksi yang singkat, tetapi padat. Kedua, gerak ini membutuhkan koordinasi tubuh yang tinggi. Ketiga, menuntut pintar beradaptasi. Keempat, penuh strategi. Terakhir, membuat tubuh bergerak lebih efisien dan hemat energi.”',
+        prompt: 'Empat gerakan yang tergabung dalam satu aksi singkat saat pemain bola basket melakukan lay-up adalah ....',
         options: [
-          '154 cm²',
-          '308 cm²',
-          '616 cm²',
-          '1.232 cm²'
+          'Berdiri diam, memantulkan bola di tempat, menunduk, dan mengoper ke belakang',
+          'Berlari, melompat, mengayun tangan, dan mengarahkan bola ke ring',
+          'Melakukan kuda-kuda, menangkis bola, berputar, dan menangkap bola',
+          'Berjalan mundur, melompat dua kaki, menyundul bola, dan mendarat'
         ],
-        correctIndex: 2,
-        explanation: 'K = 2 × (22/7) × r = 88 → (44/7)r = 88 → r = 14 cm. Luas = πr² = (22/7) × 14 × 14 = 22 × 28 = 616 cm².'
+        correctIndex: 1,
+        explanation: 'Bacaan halaman 21 secara eksplisit mencontohkan lay-up bola basket sebagai gabungan gerak berlari, melompat, mengayun tangan, dan mengarahkan bola dalam satu aksi singkat.'
       },
       {
         number: 16,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Lingkaran (Luas Juring)',
-        stimulus: 'Sebuah juring lingkaran memiliki sudut pusat 72° dan panjang jari-jari 14 cm (gunakan π = 22/7).',
-        prompt: 'Luas juring lingkaran tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 22–23',
+        topic: 'Bola Basket & Sepak Bola (Crossover Dribble & Kecerdasan Kinestetik)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Contoh gerak lanjutan kompleks pada Bola Basket: Crossover dribble, lalu melompat dan menembak sambil menghindari blok lawan. Mata, tangan, kaki, dan keseimbangan tubuh harus bekerja serempak.\nManfaat yang tidak kalah penting, latihan ini membuat otak dan tubuhmu makin terhubung. Kamu menjadi lebih sadar terhadap aktivitas yang dilakukan tubuh sendiri. Inilah yang disebut kecerdasan kinestetik, yaitu kemampuan untuk mengontrol dan memahami gerakan tubuh.”',
+        prompt: 'Berdasarkan bacaan tersebut, pengertian dari “kecerdasan kinestetik” adalah ....',
         options: [
-          '123,2 cm²',
-          '154,0 cm²',
-          '308,0 cm²',
-          '616,0 cm²'
+          'Kemampuan menghafal seluruh rumus matematika dan fisika olahraga',
+          'Kemampuan untuk mengontrol dan memahami gerakan tubuh sendiri karena otak dan tubuh terhubung',
+          'Kemampuan berbicara lantang untuk mengkritik kesalahan rekan satu tim',
+          'Kemampuan berlari kencang tanpa memerlukan koordinasi mata dan keseimbangan'
         ],
-        correctIndex: 0,
-        explanation: 'Luas juring = (72° / 360°) × (22/7) × 14 × 14 = (1/5) × 616 = 123,2 cm².'
+        correctIndex: 1,
+        explanation: 'Pada halaman 23 didefinisikan bahwa kecerdasan kinestetik adalah kemampuan untuk mengontrol dan memahami gerakan tubuh.'
       },
       {
         number: 17,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Lingkaran (Sudut pada Lingkaran)',
-        stimulus: 'Pada sebuah lingkaran berpusat di O, titik A, B, dan C terletak pada keliling lingkaran sehingga AB merupakan diameter lingkaran. Diketahui besar sudut keliling ∠CAB = 32°.',
-        prompt: 'Besar sudut pusat ∠BOC yang menghadap busur BC adalah ....',
+        chapter: 'Bab 1 • Hal. 23–24',
+        topic: 'Bola Basket (Studi Kasus Aktivitas 1.4)',
+        stimulus: 'Bacalah studi kasus buku PJOK berikut:\n“Andi sedang bermain basket dalam pertandingan sekolah. Saat ia menerima operan dari temannya, Andi langsung berlari ke ring. Namun, saat akan melakukan lay-up, Andi tersandung sehingga bola tidak masuk. Beberapa temannya mengatakan bahwa Andi terlalu terburu-buru dan tidak melihat posisi lawan.”',
+        prompt: 'Berdasarkan prinsip gerak lanjutan kompleks, faktor utama penyebab kegagalan Andi saat melakukan lay-up adalah ....',
         options: [
-          '32°',
-          '58°',
-          '64°',
-          '116°'
+          'Ring basket terlalu tinggi untuk dijangkau oleh pemain tingkat SMP',
+          'Kurangnya koordinasi tubuh, kontrol kecepatan (terlalu terburu-buru), serta tidak membaca situasi posisi lawan',
+          'Bola basket yang digunakan terlalu berat untuk digiring menuju ring',
+          'Rekan satu tim memberikan operan bola yang terlalu lambat'
         ],
-        correctIndex: 2,
-        explanation: 'Sudut pusat ∠BOC dan sudut keliling ∠BAC (∠CAB) menghadap busur yang sama, yaitu busur BC. Maka ∠BOC = 2 × ∠CAB = 2 × 32° = 64°.'
+        correctIndex: 1,
+        explanation: 'Andi terburu-buru (kurang kontrol tubuh/koordinasi) dan tidak melihat posisi lawan (kurang membaca situasi/strategi), sehingga kehilangan keseimbangan dan tersandung.'
       },
       {
         number: 18,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Bangun Ruang Sisi Lengkung (Tabung)',
-        stimulus: 'Sebuah tabung memiliki panjang jari-jari alas 7 cm dan tinggi 15 cm (gunakan π = 22/7).',
-        prompt: 'Luas permukaan tabung tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 26–27',
+        topic: 'Penerapan Gerak dalam Situasi Nyata (Tabel 1.4)',
+        stimulus: 'Bacalah kutipan Tabel 1.4 buku PJOK berikut:\n“1. Permainan Invasi (Futsal): Situasi berada di tengah lapangan dan lawan sedang menekan → Gerak: Menutup ruang tembak, menggiring, membuka ruang, mengoper, menendang.\n2. Permainan Net/Wall (Bola Voli): Bola datang dari lawan dan harus dikembalikan secara terorganisasi → Gerak: Receive, set, smash.\n4. Permainan Net/Wall (Bulu Tangkis): Lawan mengarahkan shuttlecock ke sudut lapangan → Gerak: Footwork, antisipasi arah shuttlecock, pukulan cepat.”',
+        prompt: 'Berdasarkan Tabel 1.4, tindakan gerak yang tepat ketika lawan mengarahkan shuttlecock ke sudut lapangan dalam permainan bulu tangkis adalah ....',
         options: [
-          '660 cm²',
-          '814 cm²',
-          '968 cm²',
-          '1.122 cm²'
+          'Menutup ruang tembak, menggiring, dan melakukan tendangan keras',
+          'Melakukan footwork, mengantisipasi arah shuttlecock, dan melakukan pukulan cepat',
+          'Melakukan receive bawah, set ke pengumpan, lalu melompat smash',
+          'Berlari zig-zag mengelilingi garis lapangan sambil menjaga tiang'
         ],
-        correctIndex: 2,
-        explanation: 'Luas permukaan tabung = 2πr(r + t) = 2 × (22/7) × 7 × (7 + 15) = 44 × 22 = 968 cm².'
+        correctIndex: 1,
+        explanation: 'Tabel 1.4 baris nomor 4 menyatakan bahwa saat lawan mengarahkan shuttlecock ke sudut lapangan, gerak yang dilakukan adalah footwork, antisipasi arah shuttlecock, dan pukulan cepat.'
       },
       {
         number: 19,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Bangun Ruang Sisi Lengkung (Tabung)',
-        stimulus: 'Diketahui luas alas sebuah tabung adalah 154 cm² dan tingginya 12 cm (gunakan π = 22/7).',
-        prompt: 'Luas selimut tabung tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 28',
+        topic: 'Sepak Bola / Futsal (Aktivitas 1.6 Zona Tembak)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aktivitas 1.6 Permainan 3 vs 3 Zona Tembak: Pergerakan Menyerang dan Bertahan.\nLangkah-langkah: Buatlah lapangan mini dengan zona tembak di depan gawang. Dua tim bermain dalam sesi 3 lawan 3. Gol dinyatakan sah jika ditembak dari zona tembak dengan jarak kurang lebih 5 meter dari gawang. Penilaian berdasarkan efektivitas serangan dan koordinasi tim.”',
+        prompt: 'Ketentuan agar sebuah gol dinyatakan sah pada permainan 3 vs 3 Zona Tembak di Aktivitas 1.6 adalah ....',
         options: [
-          '264 cm²',
-          '528 cm²',
-          '682 cm²',
-          '836 cm²'
+          'Bola ditembakkan dari luar garis tengah lapangan yang berjarak lebih dari 15 meter',
+          'Bola ditembakkan dari dalam zona tembak dengan jarak kurang lebih 5 meter dari gawang',
+          'Bola digiring masuk melewati garis gawang tanpa boleh ditendang',
+          'Gol dicetak melalui tendangan penalti setelah peluit akhir berbunyi'
         ],
         correctIndex: 1,
-        explanation: 'L_alas = πr² = 154 → (22/7)r² = 154 → r² = 49 → r = 7 cm. Luas selimut = 2πrt = 2 × (22/7) × 7 × 12 = 44 × 12 = 528 cm².'
+        explanation: 'Langkah ke-3 Aktivitas 1.6 (halaman 28) menetapkan bahwa gol dinyatakan sah jika ditembak dari zona tembak dengan jarak kurang lebih 5 meter dari gawang.'
       },
       {
         number: 20,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Bangun Ruang Sisi Lengkung (Tabung)',
-        stimulus: 'Sebuah tabung memiliki panjang diameter alas 20 cm dan tinggi 14 cm (gunakan π = 22/7).',
-        prompt: 'Volume tabung tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 29',
+        topic: 'Bola Voli (Aktivitas 1.7 Trio Sentuhan Bergiliran)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aktivitas 1.7 Trio Sentuhan Bergiliran: Voli Rotasi Dinamis.\nTujuan Aktivitas: Mengembangkan koordinasi tim dan dasar teknik voli: receive, set, dan smash.\nLangkah-Langkah: (1) Bentuklah kelompok dengan anggota tiga orang. (2) Setiap pemain hanya boleh melakukan satu jenis sentuhan per giliran. (3) Setelah tiga sentuhan, pemain melakukan rotasi posisi. (4) Satu tim lain/pelatih sebagai pengumpan dari seberang net.”',
+        prompt: 'Aturan khusus yang harus dilakukan setiap kelompok setelah menyelesaikan tiga sentuhan bola dalam Aktivitas 1.7 adalah ....',
         options: [
-          '1.400 cm³',
-          '2.200 cm³',
-          '4.400 cm³',
-          '8.800 cm³'
+          'Keluar dari lapangan dan digantikan oleh kelompok penonton',
+          'Melakukan rotasi posisi antaranggota kelompok',
+          'Memukul bola secara bersamaan oleh ketiga pemain sekaligus',
+          'Menghentikan permainan untuk mencatat skor selama lima menit'
         ],
-        correctIndex: 2,
-        explanation: 'Diameter d = 20 cm → jari-jari r = 10 cm. Volume tabung = πr²t = (22/7) × 10² × 14 = 22 × 100 × 2 = 4.400 cm³.'
+        correctIndex: 1,
+        explanation: 'Langkah ke-3 Aktivitas 1.7 (halaman 29) menyatakan bahwa setelah tiga sentuhan (receive, set, smash), pemain melakukan rotasi posisi.'
       },
       {
         number: 21,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Bangun Ruang Sisi Lengkung (Kerucut)',
-        stimulus: 'Diketahui panjang diameter alas kerucut 14 cm dan tingginya 24 cm (gunakan π = 22/7).',
-        prompt: 'Luas permukaan kerucut tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 35–37',
+        topic: 'Pencak Silat (Kontrol Tubuh dan Ketepatan Gerak)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kontrol tubuh artinya kemampuan untuk menjaga keseimbangan, posisi, dan arah tubuh, baik saat diam maupun saat bergerak. Misalnya, saat kamu melakukan tendangan, elakan, atau menjatuhkan lawan dalam pencak silat, tubuh kamu harus tetap stabil agar tidak kehilangan keseimbangan atau mudah terkena serangan balasan. Gambar 1.35: Kontrol tubuh untuk mempertahankan keseimbangan dalam pencak silat ketika lawan melakukan guntingan.”',
+        prompt: 'Mengapa kontrol tubuh yang stabil sangat krusial saat pesilat melakukan tendangan, elakan, atau menghadapi guntingan lawan?',
         options: [
-          '550 cm²',
-          '616 cm²',
-          '704 cm²',
-          '770 cm²'
+          'Agar pesilat dapat bergerak lambat tanpa mengeluarkan keringat',
+          'Agar tubuh tetap stabil, tidak kehilangan keseimbangan, dan tidak mudah terkena serangan balasan lawan',
+          'Agar wasit langsung menghentikan pertandingan sebelum ronde pertama usai',
+          'Agar pesilat tidak perlu menggunakan sikap kuda-kuda dasar lagi'
         ],
-        correctIndex: 2,
-        explanation: 'r = 14 / 2 = 7 cm, t = 24 cm. Garis pelukis s = √(7² + 24²) = √(49 + 576) = √625 = 25 cm. Luas permukaan = πr(r + s) = (22/7) × 7 × (7 + 25) = 22 × 32 = 704 cm².'
+        correctIndex: 1,
+        explanation: 'Bacaan halaman 36 menjelaskan bahwa kontrol tubuh menjaga keseimbangan dan kestabilan saat melakukan tendangan, elakan, atau menghadapi guntingan agar tidak mudah terkena serangan balasan.'
       },
       {
         number: 22,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Bangun Ruang Sisi Lengkung (Kerucut)',
-        stimulus: 'Jaring-jaring selimut sebuah kerucut berupa juring lingkaran dengan sudut pusat 216° dan panjang jari-jari 15 cm.',
-        prompt: 'Tinggi kerucut yang terbentuk dari jaring-jaring tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 37',
+        topic: 'Ketepatan Gerak dalam Olahraga Permainan',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kontrol tubuh yang baik menjadi dasar penting untuk mencapai ketepatan gerak. Ketepatan gerak berarti kemampuanmu untuk melakukan gerakan secara tepat sasaran dan sesuai waktu. Misalnya, menembak bola ke ring dengan sudut yang benar, mengoper bola ke arah yang tepat, atau bergerak ke posisi kosong sebelum lawan menyadari.”',
+        prompt: 'Dua unsur utama yang menjadi tolok ukur “ketepatan gerak” berdasarkan kutipan tersebut adalah ....',
         options: [
-          '9 cm',
-          '12 cm',
-          '13 cm',
-          '14 cm'
+          'Kekuatan otot maksimal dan suara aba-aba yang keras',
+          'Tepat sasaran dan sesuai waktu (timing)',
+          'Kecepatan berlari lurus dan ketahanan menahan napas',
+          'Kelenturan sendi tubuh dan lamanya waktu pemanasan'
         ],
         correctIndex: 1,
-        explanation: 'Jari-jari juring menjadi garis pelukis kerucut: s = 15 cm. Jari-jari alas kerucut r = (216° / 360°) × 15 = (3/5) × 15 = 9 cm. Maka tinggi kerucut t = √(s² - r²) = √(15² - 9²) = √(225 - 81) = √144 = 12 cm.'
+        explanation: 'Pada halaman 37 dijelaskan secara tegas: “Ketepatan gerak berarti kemampuanmu untuk melakukan gerakan secara tepat sasaran dan sesuai waktu.”'
       },
       {
         number: 23,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Bangun Ruang Sisi Lengkung (Kerucut)',
-        stimulus: 'Diketahui keliling alas sebuah kerucut adalah 62,8 cm dan tinggi kerucut 24 cm (gunakan π = 3,14).',
-        prompt: 'Luas selimut kerucut tersebut adalah ....',
+        chapter: 'Bab 1 • Hal. 41',
+        topic: 'Sepak Bola / Futsal (Aturan Dasar Uji Kompetensi Bab 1)',
+        stimulus: 'Bacalah kutipan aturan dasar permainan Futsal (Uji Kompetensi Bab 1, halaman 41) berikut:\n“a. Permainan Futsal:\n• Bola dimainkan hanya dengan kaki di lapangan datar.\n• Sliding tackle dilarang demi keselamatan.\n• Jika bola keluar garis samping, permainan dilanjutkan dengan tendangan ke dalam menggunakan kaki.\n• Gol hanya sah jika bola benar-benar melewati garis gawang.”',
+        prompt: 'Berdasarkan aturan dasar futsal pada Uji Kompetensi Bab 1 tersebut, cara melanjutkan permainan apabila bola keluar melewati garis samping lapangan adalah ....',
         options: [
-          '753,6 cm²',
-          '785,0 cm²',
-          '816,4 cm²',
-          '1.099,0 cm²'
+          'Lemparan ke dalam menggunakan kedua tangan dari atas kepala',
+          'Tendangan ke dalam menggunakan kaki dari garis samping',
+          'Tendangan sudut langsung ke arah gawang lawan',
+          'Perebutan bola dijatuhkan oleh wasit di tengah lapangan'
         ],
         correctIndex: 1,
-        explanation: 'K = 2πr = 62,8 → r = 10 cm. Garis pelukis s = √(10² + 24²) = √(100 + 576) = √676 = 26 cm. Luas selimut = πrs = 3,14 × 10 × 26 = 816,4 cm².'
+        explanation: 'Dalam permainan futsal (berbeda dengan sepak bola lapangan besar), jika bola keluar garis samping, permainan dilanjutkan dengan tendangan ke dalam menggunakan kaki (kick-in).'
       },
+
+      // ==================== BAGIAN II: BAB 2 STRATEGI BERMAIN DALAM TIM ====================
       {
         number: 24,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Bangun Ruang Sisi Lengkung (Bola)',
-        stimulus: 'Diketahui volume sebuah bola adalah 288π cm³.',
-        prompt: 'Luas permukaan bola tersebut adalah ....',
+        chapter: 'Bab 2 • Hal. 47 & 50',
+        topic: 'Strategi Bermain dalam Tim',
+        stimulus: 'Bacalah kutipan pembuka Bab 2 buku PJOK berikut:\n“Apakah memungkinkan sebuah tim dapat menang dalam permainan bukan karena paling kuat, melainkan tim menerapkan strategi bermain yang baik? Kesuksesan besar lahir dari rencana yang baik dan kekompakan tim.”',
+        prompt: 'Pesan utama yang ditekankan pada pembuka Bab 2 mengenai faktor kemenangan sebuah tim adalah ....',
         options: [
-          '72π cm²',
-          '108π cm²',
-          '144π cm²',
-          '216π cm²'
+          'Hanya tim yang memiliki pemain bertubuh paling besar yang pasti memenangkan pertandingan',
+          'Tim dapat meraih kemenangan berkat penerapan strategi bermain yang cerdas, perencanaan baik, dan kekompakan tim',
+          'Kemampuan individu satu bintang lapangan jauh lebih menentukan daripada kerja sama tim',
+          'Kemenangan sepenuhnya bergantung pada faktor keberuntungan tanpa perlu latihan strategi'
         ],
-        correctIndex: 2,
-        explanation: 'V = (4/3)πr³ = 288π → r³ = (288 × 3) / 4 = 216 → r = 6 cm. Luas permukaan bola = 4πr² = 4 × π × 6² = 144π cm².'
+        correctIndex: 1,
+        explanation: 'Bab 2 menekankan bahwa sebuah tim dapat menang bukan semata karena paling kuat secara fisik, melainkan karena menerapkan strategi bermain yang baik dan kekompakan tim.'
       },
       {
         number: 25,
-        level: 'Pilihan Ganda • L3 (C4)',
-        topic: 'Bangun Ruang Sisi Lengkung (Bola)',
-        stimulus: 'Luas permukaan sebuah bola padat adalah 616 cm² (gunakan π = 22/7).',
-        prompt: 'Volume bola tersebut adalah ....',
+        chapter: 'Bab 2 • Hal. 52–53',
+        topic: 'Tujuan Utama Liga Kelas (Sport Education Model)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“1. Tahap Orientasi dan Pengantar:\nLiga Kelas bukan hanya ajang bermain atau mencari siapa yang paling hebat. Dalam liga ini tujuan utamanya adalah belajar bekerja sama dengan teman satu tim, menyusun strategi yang cerdas, mencoba berbagai peran, dan mengembangkan sikap sportif. Dalam Liga Kelas, kemenangan bukan diukur dari jumlah poin yang kamu raih, melainkan dari cara kamu berkontribusi, mendukung tim, dan menjaga semangat kebersamaan dari awal hingga akhir musim pertandingan.”',
+        prompt: 'Ukuran kemenangan sejati dalam pembelajaran berbasis Liga Kelas menurut bacaan tersebut adalah ....',
         options: [
-          '1.078,00 cm³',
-          '1.437,33 cm³',
-          '1.848,00 cm³',
-          '2.156,00 cm³'
+          'Banyaknya selisih gol atau poin yang dicetak oleh satu pemain unggulan',
+          'Cara siswa berkontribusi, mendukung tim, mencoba berbagai peran, dan menjaga semangat kebersamaan serta sportivitas',
+          'Keberhasilan mengalahkan tim lawan dengan segala cara agar menjadi juara bertahan',
+          'Jumlah penonton yang hadir di pinggir lapangan selama pertandingan berlangsung'
         ],
         correctIndex: 1,
-        explanation: 'L = 4πr² = 616 → 4 × (22/7) × r² = 616 → (88/7)r² = 616 → r² = 49 → r = 7 cm. Volume = (4/3) × (22/7) × 7³ = (4/3) × 1.078 = 4.312 / 3 = 1.437,33 cm³.'
+        explanation: 'Bacaan halaman 52–53 menegaskan bahwa dalam Liga Kelas, kemenangan diukur dari cara berkontribusi, mendukung tim, dan menjaga semangat kebersamaan dari awal hingga akhir musim.'
       },
       {
         number: 26,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Aplikasi SPLDV (Geometri)',
-        stimulus: 'Keliling sebidang tanah berbentuk persegi panjang adalah 64 m, sedangkan selisih panjang dan lebarnya adalah 8 m.',
-        prompt: 'Luas sebidang tanah tersebut adalah ....',
+        chapter: 'Bab 2 • Hal. 53',
+        topic: 'Klasifikasi Olahraga Perorangan dan Beregu (Tabel 2.1)',
+        stimulus: 'Bacalah Tabel 2.1 Aktivitas Olahraga Perorangan dan Beregu:\n• Olahraga Perorangan: Bulu tangkis (tunggal atau ganda), Tenis meja, Lari cepat/sprint, Senam irama atau kreasi individu, Pencak silat.\n• Olahraga Beregu atau Tim: Futsal, Bola voli, Bola basket, Bola tangan, Kasti.',
+        prompt: 'Kelompok cabang olahraga yang termasuk kategori “Olahraga Beregu atau Tim” dalam Tabel 2.1 adalah ....',
         options: [
-          '192 m²',
-          '220 m²',
-          '240 m²',
-          '256 m²'
+          'Bulu tangkis, pencak silat, dan tenis meja',
+          'Futsal, bola voli, dan bola basket',
+          'Pencak silat, bola voli, dan lari cepat',
+          'Bola basket, bulu tangkis, dan senam irama'
         ],
-        correctIndex: 2,
-        explanation: '2(p + l) = 64 → p + l = 32. Diketahui p - l = 8. Jumlahkan: 2p = 40 → p = 20 m, maka l = 32 - 20 = 12 m. Luas = 20 × 12 = 240 m².'
+        correctIndex: 1,
+        explanation: 'Berdasarkan Tabel 2.1 halaman 53, olahraga beregu atau tim mencakup Futsal, Bola voli, Bola basket, Bola tangan, dan Kasti; sedangkan Bulu tangkis dan Pencak silat masuk kategori perorangan.'
       },
       {
         number: 27,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Aplikasi SPLDV (Bilangan)',
-        stimulus: 'Jumlah dua buah bilangan cacah adalah 43, sedangkan selisih kedua bilangan tersebut adalah 11.',
-        prompt: 'Nilai kedua bilangan tersebut berturut-turut adalah ....',
+        chapter: 'Bab 2 • Hal. 53–57',
+        topic: 'Pertimbangan Memilih Cabang Olahraga Liga Kelas',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Untuk olahraga perorangan seperti bulu tangkis atau tenis meja, kompetisi dapat dilaksanakan lebih efisien karena setiap pertandingan hanya melibatkan dua orang dan durasinya lebih singkat. Dengan sistem eliminasi tunggal dan dua meja atau lapangan kecil, seluruh pertandingan untuk 36 siswa bisa selesai dalam empat hingga lima pertemuan. Sementara itu, olahraga beregu seperti futsal, basket, atau bola tangan membutuhkan ruang lebih luas serta waktu pertandingan yang lebih panjang. Jika menggunakan format liga (round-robin) dengan empat tim, dibutuhkan lima hingga enam pertemuan.”',
+        prompt: 'Tiga pertimbangan utama yang harus didiskusikan bersama guru sebelum menentukan cabang olahraga Liga Kelas adalah ....',
         options: [
-          '25 dan 18',
-          '27 dan 16',
-          '28 dan 15',
-          '30 dan 13'
+          'Harga seragam tim, merek sepatu olahraga, dan warna bola pertandingan',
+          'Jumlah siswa (peserta), ketersediaan waktu pelajaran, dan fasilitas/lapangan sekolah',
+          'Cuaca di luar kota, jadwal siaran televisi, dan jumlah hadiah piala',
+          'Tinggi badan siswa, berat badan siswa, dan nilai rapor semester lalu'
         ],
         correctIndex: 1,
-        explanation: 'Misal bilangan itu x dan y: x + y = 43 dan x - y = 11. Jumlahkan: 2x = 54 → x = 27. Substitusi: 27 + y = 43 → y = 16. Jadi kedua bilangan adalah 27 dan 16.'
+        explanation: 'Pada halaman 53, 54, dan 56 dijelaskan bahwa sebelum memilih olahraga Liga Kelas perlu mempertimbangkan jumlah siswa/peserta, waktu pelajaran yang tersedia, dan fasilitas sekolah.'
       },
       {
         number: 28,
-        level: 'Pilihan Ganda • L1 (C1)',
-        topic: 'Jaring-jaring Bangun Ruang',
-        stimulus: 'Suatu jaring-jaring bangun ruang sisi datar tersusun atas sebuah bidang datar berbentuk persegi sebagai alas dan empat buah bidang datar berbentuk segitiga sama kaki yang kongruen.',
-        prompt: 'Nama bangun ruang yang terbentuk dari jaring-jaring tersebut adalah ....',
+        chapter: 'Bab 2 • Hal. 60–61',
+        topic: 'Alasan Rotasi Peran dalam Liga Kelas',
+        stimulus: 'Bacalah kutipan infografik Liga Kelas (halaman 60) berikut:\n“Dalam pembelajaran Liga Kelas ini, kamu tidak akan selalu menjadi pemain saja. Selama satu musim pembelajaran, kamu akan berganti peran agar bisa merasakan pengalaman dari berbagai sudut pandang. Mengapa harus berganti peran?\n• Supaya kamu mengerti jalannya pertandingan tidak hanya dari lapangan, tetapi juga dari pinggir lapangan dan meja pencatat skor.\n• Supaya kamu lebih menghargai kerja tim, karena setiap peran sama pentingnya.\n• Supaya kamu mempunyai banyak keterampilan, mulai dari teknik, strategi, kepemimpinan, pencatatan data, sampai membuat laporan pertandingan.”',
+        prompt: 'Berikut ini yang BUKAN merupakan alasan pentingnya rotasi peran dalam pembelajaran Liga Kelas adalah ....',
         options: [
-          'Prisma segitiga',
-          'Prisma segi empat',
-          'Limas segitiga',
-          'Limas segi empat beraturan'
+          'Memahami jalannya pertandingan dari berbagai sudut pandang',
+          'Menghargai kerja tim karena menyadari setiap peran sama pentingnya',
+          'Mengembangkan beragam keterampilan mulai dari teknik hingga pencatatan data',
+          'Menghindari tugas bermain di lapangan bagi siswa yang kurang berlatih'
         ],
         correctIndex: 3,
-        explanation: 'Bangun ruang dengan satu alas berbentuk persegi dan empat sisi tegak berbentuk segitiga sama kaki yang bertemu di satu titik puncak adalah limas segi empat beraturan.'
+        explanation: 'Rotasi peran bertujuan memperkaya sudut pandang, menumbuhkan rasa saling menghargai antarperan, dan melatih beragam keterampilan; bukan untuk menghindari bermain.'
       },
       {
         number: 29,
-        level: 'Pilihan Ganda • L2 (C3)',
-        topic: 'Lingkaran (Luas Juring)',
-        stimulus: 'Diketahui panjang jari-jari sebuah lingkaran adalah 20 cm dan besar sudut pusat juringnya adalah 90° (gunakan π = 3,14).',
-        prompt: 'Luas juring lingkaran tersebut adalah ....',
+        chapter: 'Bab 2 • Hal. 63',
+        topic: 'Lima Peran Liga Kelas: Pemain dan Pelatih',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“a. Pemain: Sebagai pemain, kamu menjadi ujung tombak dalam setiap pertandingan. Tugas utamamu adalah mengikuti latihan secara aktif, menjalankan strategi yang telah disusun tim, serta bermain dengan penuh semangat dan sportivitas.\nb. Pelatih: Sebagai pelatih, kamu bertanggung jawab menyusun strategi permainan, memimpin jalannya latihan, serta memberi masukan kepada teman-teman tim. Pelatih yang baik bukan yang paling keras, melainkan yang paling bisa mendengarkan dan membimbing.”',
+        prompt: 'Karakteristik pelatih yang baik dalam pembelajaran Liga Kelas menurut bacaan tersebut adalah ....',
         options: [
-          '157 cm²',
-          '314 cm²',
-          '628 cm²',
-          '1.256 cm²'
+          'Pelatih yang paling keras berteriak dan memarahi pemain saat melakukan kesalahan',
+          'Pelatih yang menyusun strategi, memimpin latihan, memotivasi, serta paling bisa mendengarkan dan membimbing tim',
+          'Pelatih yang menggantikan tugas wasit meniup peluit pelanggaran di lapangan',
+          'Pelatih yang hanya duduk diam mencatat skor pertandingan di meja panitia'
         ],
         correctIndex: 1,
-        explanation: 'Luas juring = (90° / 360°) × 3,14 × 20² = (1/4) × 3,14 × 400 = 3,14 × 100 = 314 cm².'
+        explanation: 'Bacaan halaman 63 menyebutkan: “Pelatih yang baik bukan yang paling keras, melainkan yang paling bisa mendengarkan dan membimbing.”'
       },
       {
         number: 30,
-        level: 'Pilihan Ganda • L1 (C1)',
-        topic: 'Jaring-jaring Bangun Ruang Sisi Lengkung',
-        stimulus: 'Jaring-jaring sebuah bangun ruang sisi lengkung terdiri atas tepat satu buah daerah lingkaran dan satu buah juring lingkaran.',
-        prompt: 'Nama bangun ruang yang terbentuk dari jaring-jaring tersebut adalah ....',
+        chapter: 'Bab 2 • Hal. 64',
+        topic: 'Lima Peran Liga Kelas: Wasit dan Skorer',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“c. Wasit: Wasit adalah penjaga keadilan dalam permainan. Tugas wasit meliputi memimpin jalannya pertandingan, meniup peluit saat pelanggaran terjadi, dan mengambil keputusan dengan tenang serta tegas.\nd. Skorer: Skorer bertanggung jawab mencatat hasil pertandingan, mencatat skor, dan mencatat statistik penting lainnya seperti jumlah pelanggaran atau poin individu. Tanpa skorer, tidak ada catatan resmi pertandingan.”',
+        prompt: 'Perbedaan tugas utama antara Wasit dan Skorer dalam Liga Kelas adalah ....',
         options: [
-          'Tabung',
-          'Kerucut',
-          'Bola',
-          'Setengah bola tertutup'
+          'Wasit mencatat statistik pelanggaran di buku, sedangkan Skorer meniup peluit di tengah lapangan',
+          'Wasit memimpin jalannya pertandingan dan mengambil keputusan aturan secara adil, sedangkan Skorer mencatat skor, hasil, dan statistik pertandingan secara teliti',
+          'Wasit mewawancarai pemain setelah laga, sedangkan Skorer menyusun formasi serangan',
+          'Wasit membuat poster identitas tim, sedangkan Skorer memimpin pemanasan tim'
         ],
         correctIndex: 1,
-        explanation: 'Jaring-jaring kerucut tersusun atas satu lingkaran penuh sebagai alas dan satu juring lingkaran sebagai selimut kerucut.'
+        explanation: 'Wasit bertugas menjaga keadilan dan memimpin jalannya pertandingan sesuai aturan, sementara Skorer bertugas mencatat skor, hasil, dan statistik pertandingan.'
+      },
+      {
+        number: 31,
+        chapter: 'Bab 2 • Hal. 65',
+        topic: 'Lima Peran Liga Kelas: Jurnalis Tim',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“e. Jurnalis Tim: Sebagai jurnalis tim, kamu bertugas mencatat jalannya pertandingan, menulis laporan, mewawancarai pemain, dan merekam momen-momen penting. Kamu bisa menulisnya dalam bentuk artikel, poster, bahkan video singkat. Jurnalis harus jeli, kritis, dan mempunyai rasa ingin tahu tinggi.”',
+        prompt: 'Tugas utama yang dijalankan oleh siswa yang berperan sebagai Jurnalis Tim adalah ....',
+        options: [
+          'Menentukan pergantian pemain dan memberi instruksi taktik saat time out',
+          'Mencatat jalannya pertandingan, mewawancarai pemain, merekam momen penting, dan menyusun laporan/publikasi',
+          'Memutuskan sah atau tidaknya gol dan memberikan kartu peringatan',
+          'Mengesahkan rekapitulasi poin klasemen akhir liga di papan tulis'
+        ],
+        correctIndex: 1,
+        explanation: 'Sesuai bacaan halaman 65, jurnalis tim bertugas mencatat jalannya pertandingan, menulis laporan, mewawancarai pemain, dan merekam momen penting.'
+      },
+      {
+        number: 32,
+        chapter: 'Bab 2 • Hal. 66–67',
+        topic: 'Pembagian Peran Non-Pemain (Aktivitas 2.6)',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Contoh berikut untuk kelas berisi 36 siswa. Kelas dibagi menjadi empat tim: A, B, C, dan D. Setiap tim terdiri atas sembilan orang dengan pembagian peran sebagai berikut: Lima Pemain (bertanding di lapangan), Satu Pelatih, Satu Wasit, Satu Skorer, dan Satu Jurnalis. Catatan penting: Peran non-pemain (pelatih, wasit, skorer, jurnalis) akan bertugas saat timnya tidak bermain.”',
+        prompt: 'Kapan siswa yang memegang peran non-pemain (wasit, skorer, jurnalis) melaksanakan tugas perangkat pertandingannya?',
+        options: [
+          'Saat timnya sendiri sedang bertanding melawan tim lawan di lapangan',
+          'Saat timnya sedang tidak bermain (mengawasi dan mencatat laga dua tim lain)',
+          'Hanya pada pertemuan terakhir saat upacara penyerahan sertifikat juara',
+          'Sebelum jam pelajaran PJOK dimulai di dalam ruang kelas'
+        ],
+        correctIndex: 1,
+        explanation: 'Catatan penting pada halaman 67 menyebutkan bahwa peran non-pemain bertugas memimpin, mencatat, dan meliput pertandingan saat timnya sendiri tidak bermain.'
+      },
+      {
+        number: 33,
+        chapter: 'Bab 2 • Hal. 69',
+        topic: 'Bulu Tangkis & Futsal (Latihan Strategi Peran Pemain)',
+        stimulus: 'Bacalah kutipan Aktivitas 2.7 (Latihan untuk Peran Pemain) berikut:\n“2. Latihan Strategi Menyerang:\n• Jika olahraga perorangan (contoh: bulu tangkis): Mengarahkan bola/shuttlecock ke area kosong lawan, variasi pukulan cepat-lambat untuk memecah fokus lawan.\n• Jika olahraga beregu (contoh: futsal, basket): Latihan pola serangan (passing cepat, kombinasi gerak tanpa bola, dan penempatan pemain di area kunci).\n3. Latihan Strategi Bertahan:\n• Perorangan: Mengantisipasi serangan lawan dengan footwork cepat dan pengembalian bola yang memaksa lawan ke posisi sulit.\n• Beregu: Menutup ruang serang lawan, menjaga jarak antarpemain, dan memblokir jalur operan.”',
+        prompt: 'Strategi menyerang yang dilatih oleh pemain pada cabang olahraga perorangan seperti bulu tangkis adalah ....',
+        options: [
+          'Menutup ruang tembak lawan dan memblokir jalur operan antarpemain',
+          'Mengarahkan shuttlecock ke area kosong lawan serta melakukan variasi pukulan cepat-lambat untuk memecah fokus lawan',
+          'Melakukan operan pendek satu-dua di area sayap lapangan',
+          'Menjaga jarak antarpemain di depan garis gawang sendiri'
+        ],
+        correctIndex: 1,
+        explanation: 'Pada Aktivitas 2.7 halaman 69 dijelaskan strategi menyerang olahraga perorangan (bulu tangkis): mengarahkan bola/shuttlecock ke area kosong lawan dan variasi pukulan cepat-lambat.'
+      },
+      {
+        number: 34,
+        chapter: 'Bab 2 • Hal. 76–78',
+        topic: 'Membangun Antusiasme Tim dalam Liga Kelas',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Antusiasme merupakan rasa semangat, gembira, dan kemauan besar untuk terlibat aktif dalam kegiatan. Antusiasme tidak hanya soal berteriak kencang, tetapi soal sikap positif, saling mendukung, dan menjaga sportivitas di setiap momen pertandingan. Langkah menumbuhkan antusiasme: (a) Menciptakan identitas tim, (b) Menyusun yel-yel dan slogan, (c) Mengadakan pemanasan seru, (d) Memberi dukungan di luar lapangan saat tim lain bermain, (e) Merayakan setiap momen.”',
+        prompt: 'Wujud antusiasme yang tepat ketika giliran tim lain sedang bertanding di lapangan adalah ....',
+        options: [
+          'Mengejek kesalahan pemain lawan agar mental bertanding mereka jatuh',
+          'Memberikan sorakan positif, tepuk tangan, atau mengibarkan atribut tim untuk mempererat hubungan antartim',
+          'Meninggalkan area lapangan dan sibuk bermain gawai di dalam kelas',
+          'Memprotes setiap keputusan wasit dari luar garis lapangan'
+        ],
+        correctIndex: 1,
+        explanation: 'Poin (d) pada halaman 78 menjelaskan: “Saat giliran tim lain bermain, tetap berikan sorakan positif, tepuk tangan, atau kibarkan atribut tim.”'
+      },
+      {
+        number: 35,
+        chapter: 'Bab 2 • Hal. 79–80',
+        topic: 'Sistem Pertandingan Round Robin dan Perhitungan Poin',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Sistem round robin adalah format pertandingan yang setiap tim bertemu dengan semua tim lain satu kali (atau lebih, bila putarannya ganda). Jika ada empat tim, setiap tim akan bermain 3 kali (melawan 3 lawan yang berbeda). Poin dihitung berdasarkan hasil: Menang = 3 poin, seri = 1 poin, kalah = 0 poin. Pemenang liga ditentukan oleh jumlah poin terbanyak dan jika sama biasanya dilihat dari selisih gol atau kriteria tambahan lain.”',
+        prompt: 'Jika dalam Liga Kelas sistem round robin terdapat 4 tim dan sebuah tim meraih hasil 2 kali menang serta 1 kali seri, total poin yang diperoleh tim tersebut adalah ....',
+        options: [
+          '5 poin',
+          '6 poin',
+          '7 poin',
+          '9 poin'
+        ],
+        correctIndex: 2,
+        explanation: 'Berdasarkan aturan poin halaman 80 (menang = 3, seri = 1, kalah = 0): (2 × 3 poin) + (1 × 1 poin) = 6 + 1 = 7 poin.'
+      },
+      {
+        number: 36,
+        chapter: 'Bab 2 • Hal. 81–82',
+        topic: 'Analisis Klasemen Akhir Liga Futsal Kelas IX Merdeka',
+        stimulus: 'Bacalah data Klasemen Akhir Liga Futsal Kelas IX Merdeka (halaman 81–82):\n1. Macan FC: Main 3, Menang 2, Seri 1, Kalah 0, GM 8, GK 4, SG +4, Poin 7.\n2. Harimau FC: Main 3, Menang 1, Seri 1, Kalah 1, GM 3, GK 4, SG -1, Poin 4.\n3. Singa FC: Main 3, Menang 1, Seri 0, Kalah 2, GM 4, GK 6, SG -2, Poin 3.\n4. Elang FC: Main 3, Menang 1, Seri 0, Kalah 2, GM 3, GK 6, SG -3, Poin 3.',
+        prompt: 'Berdasarkan tabel klasemen tersebut, alasan Singa FC menempati peringkat ke-3 di atas Elang FC meskipun keduanya memiliki jumlah poin yang sama (3 poin) adalah ....',
+        options: [
+          'Singa FC memiliki jumlah pertandingan lebih sedikit daripada Elang FC',
+          'Singa FC unggul dalam selisih gol (SG -2 berbanding -3) dan produktivitas gol memasukkan (GM 4 berbanding 3)',
+          'Singa FC pernah mengalahkan Macan FC pada pekan pertama pertandingan',
+          'Elang FC mendapatkan pengurangan poin karena pelanggaran kartu merah'
+        ],
+        correctIndex: 1,
+        explanation: 'Sesuai aturan klasemen (halaman 80–82), jika poin sama (3 poin), peringkat ditentukan oleh selisih gol (SG Singa FC -2 lebih baik daripada Elang FC -3) serta gol memasukkan (4 berbanding 3).'
+      },
+      {
+        number: 37,
+        chapter: 'Bab 2 • Hal. 82',
+        topic: 'Perhitungan Durasi dan Pertemuan Liga Kelas',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Jika Liga Kelas menggunakan sistem setengah kompetisi dengan empat tim (A, B, C, D) dan total 6 pertandingan, lama waktu yang dibutuhkan tergantung durasi satu pertandingan dan jumlah pertandingan yang dimainkan dalam satu pertemuan. Durasi satu pertandingan: misalnya 20–30 menit. Jumlah pertandingan per pertemuan idealnya dua pertandingan supaya semua peran dapat bergantian dengan nyaman. Total pertandingan adalah enam. Dua pertandingan per pertemuan dapat selesai dalam tiga pertemuan.”',
+        prompt: 'Berapa pertemuan yang dibutuhkan untuk menyelesaikan seluruh 6 pertandingan Liga Kelas apabila dalam satu pertemuan hanya dapat diadakan satu pertandingan karena keterbatasan waktu?',
+        options: [
+          '2 pertemuan',
+          '3 pertemuan',
+          '4 pertemuan',
+          '6 pertemuan'
+        ],
+        correctIndex: 3,
+        explanation: 'Pada halaman 82–83 dijelaskan bahwa jika total ada 6 pertandingan dan hanya bisa mengadakan 1 pertandingan per pertemuan, maka Liga Kelas membutuhkan waktu 6 pertemuan.'
+      },
+      {
+        number: 38,
+        chapter: 'Bab 2 • Hal. 85–87',
+        topic: 'Puncak Penghargaan Liga Kelas',
+        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Puncak penghargaan menjadi sarana untuk memberikan penghormatan kepada seluruh peran yang ada dalam liga. Tidak hanya pemain yang tampil di lapangan, tetapi juga pelatih yang memberi strategi, wasit yang menjaga jalannya pertandingan, skorer yang teliti mencatat hasil, hingga jurnalis yang mendokumentasikan momen-momen penting. Kategori penghargaan (Tabel 2.7): Juara Liga, Top Skor, Pemain Terbaik (MVP), Pemain Paling Sportif, Pelatih Inspiratif, Wasit Teradil, Skorer Teliti, Jurnalis Kreatif, Tim Paling Kompak, Identitas Tim Terbaik.”',
+        prompt: 'Tujuan utama diberikannya penghargaan untuk seluruh peran (termasuk pelatih, wasit, skorer, dan jurnalis) pada acara Puncak Penghargaan Liga Kelas adalah ....',
+        options: [
+          'Menunjukkan bahwa peran pemain di lapangan jauh lebih mulia daripada peran pendukung',
+          'Menghargai kontribusi setiap siswa di semua peran sehingga menumbuhkan rasa bangga, kebersamaan, dan motivasi',
+          'Memilih siswa yang berhak dibebaskan dari ujian praktik semester berikutnya',
+          'Menentukan satu tim yang paling berkuasa di sekolah'
+        ],
+        correctIndex: 1,
+        explanation: 'Bacaan halaman 85 menjelaskan bahwa penghargaan menyeluruh membuat setiap siswa merasa dihargai kontribusinya, menumbuhkan rasa bangga, kebersamaan, dan motivasi.'
+      },
+      {
+        number: 39,
+        chapter: 'Bab 2 • Hal. 87–88',
+        topic: 'Futsal (Strategi Menyerang & Bertahan pada Uji Kompetensi Bab 2)',
+        stimulus: 'Bacalah kutipan Uji Kompetensi Bab 2 (halaman 87–88) berikut:\n“a. Strategi Menyerang (Offense): Peragakan pola serangan sederhana seperti Wall pass (umpan satu-dua di sayap lalu tembakan ke gawang) dan Rotasi 3–2 (3 pemain depan + 2 pendukung belakang).\nb. Strategi Bertahan (Defense): Peragakan pola bertahan seperti Man to man marking (menjaga lawan satu-satu) dan Zone defense (menutup area lapangan tertentu).”',
+        prompt: 'Berdasarkan bacaan tersebut, pengertian pola serangan “wall pass” dan pola bertahan “zone defense” secara berurutan adalah ....',
+        options: [
+          'Menjaga lawan satu-satu; dan menutup area lapangan tertentu',
+          'Umpan satu-dua di sayap lalu tembakan ke gawang; dan menutup area lapangan tertentu',
+          'Formasi 3 pemain depan + 2 belakang; dan menjaga lawan satu-satu',
+          'Menendang bola langsung ke dinding pantul; dan menyerang dengan lima pemain'
+        ],
+        correctIndex: 1,
+        explanation: 'Uji Kompetensi Bab 2 mendefinisikan wall pass sebagai umpan satu-dua di sayap lalu tembakan ke gawang, dan zone defense sebagai strategi menutup area lapangan tertentu.'
+      },
+      {
+        number: 40,
+        chapter: 'Bab 2 • Hal. 88–89',
+        topic: 'Pengayaan Bab 2 (Aplikasi Coach Tactic Board)',
+        stimulus: 'Bacalah kutipan Pengayaan Bab 2 (halaman 88–89) berikut:\n“Mencoba Aplikasi Strategi Futsal Coach Tactic Board.\nLangkah 2: Membuat Strategi.\n1. Buka aplikasi: pilih Lapangan Futsal.\n2. Seret ikon pemain (lingkaran berwarna) ke posisi yang diinginkan. Gunakan panah untuk menunjukkan arah pergerakan pemain atau bola.\n3. Atur strategi: (a) Menyerang (contoh: passing satu-dua, rotasi 3–2, crossing), (b) Bertahan (contoh: man to man marking, zona bertahan).”',
+        prompt: 'Fungsi simbol panah saat merancang strategi permainan pada aplikasi Coach Tactic Board adalah ....',
+        options: [
+          'Menghapus seluruh ikon pemain dari layar lapangan futsal',
+          'Menunjukkan arah pergerakan pemain atau arah aliran bola',
+          'Menghitung otomatis jumlah pelanggaran yang dilakukan wasit',
+          'Mengubah warna seragam tim lawan secara acak'
+        ],
+        correctIndex: 1,
+        explanation: 'Pada Langkah 2 poin 2 (halaman 89) dijelaskan: “Gunakan panah untuk menunjukkan arah pergerakan pemain atau bola.”'
       }
     ];
 
-    // Koreksi tepat kunci soal nomor 23: 3.14 * 10 * 26 = 816.4 (indeks 2)
-    questionsData[22].correctIndex = 2;
-
     // ================= STATE APLIKASI =================
     let currentIndex = 0;
+    // Menyimpan status setiap soal: null (belum dijawab), atau objek { isCorrect: boolean }
     let questionStatus = new Array(questionsData.length).fill(null);
     let tempSingleSelection = null;
-
-    // State Timer Ujian: 2 jam 15 menit = (2 * 3600) + (15 * 60) = 8100 detik
-    const EXAM_DURATION_SECONDS = (2 * 3600) + (15 * 60);
-    let remainingSeconds = EXAM_DURATION_SECONDS;
-    let timerInterval = null;
 
     // ================= REFERENSI ELEMEN DOM =================
     const welcomeScreen = document.getElementById('welcome-screen');
@@ -723,7 +864,6 @@
     const resultScreen = document.getElementById('result-screen');
     const statsBar = document.getElementById('stats-bar');
 
-    const statTimer = document.getElementById('stat-timer');
     const statCurrent = document.getElementById('stat-current');
     const statTotal = document.getElementById('stat-total');
     const statCorrect = document.getElementById('stat-correct');
@@ -732,7 +872,7 @@
 
     const questionNavGrid = document.getElementById('question-nav-grid');
     const qNumberBadge = document.getElementById('q-number-badge');
-    const qLevelBadge = document.getElementById('q-level-badge');
+    const qChapterBadge = document.getElementById('q-chapter-badge');
     const qTopicBadge = document.getElementById('q-topic-badge');
     const qStimulusBox = document.getElementById('q-stimulus-box');
     const qPrompt = document.getElementById('q-prompt');
@@ -778,64 +918,7 @@
       statUnanswered.textContent = unanswered;
     }
 
-    function formatTime(totalSec) {
-      const hrs = Math.floor(totalSec / 3600);
-      const mins = Math.floor((totalSec % 3600) / 60);
-      const secs = totalSec % 60;
-      return [
-        String(hrs).padStart(2, '0'),
-        String(mins).padStart(2, '0'),
-        String(secs).padStart(2, '0')
-      ].join(':');
-    }
-
-    function stopExamTimer() {
-      if (timerInterval !== null) {
-        clearInterval(timerInterval);
-        timerInterval = null;
-      }
-    }
-
-    function startExamTimer() {
-      stopExamTimer();
-      remainingSeconds = EXAM_DURATION_SECONDS;
-      statTimer.textContent = formatTime(remainingSeconds);
-
-      timerInterval = setInterval(() => {
-        remainingSeconds--;
-        if (remainingSeconds <= 0) {
-          remainingSeconds = 0;
-          statTimer.textContent = '00:00:00';
-          handleTimeUp();
-        } else {
-          statTimer.textContent = formatTime(remainingSeconds);
-        }
-      }, 1000);
-    }
-
-    function handleTimeUp() {
-      stopExamTimer();
-      feedbackModal.classList.add('hidden');
-
-      for (let i = 0; i < questionStatus.length; i++) {
-        if (questionStatus[i] === null) {
-          questionStatus[i] = { isCorrect: false, isTimeUp: true };
-        }
-      }
-      updateStatsUI();
-
-      showModal({
-        mode: 'wrong',
-        badgeText: 'WAKTU HABIS',
-        titleText: 'Waktu Ujian Telah Berakhir!',
-        bodyHtml: '<p>Durasi ujian <strong>2 jam 15 menit</strong> telah habis. Seluruh jawaban Anda telah dikumpulkan secara otomatis.</p>',
-        buttonText: 'Lihat Rekapitulasi Hasil →',
-        onClose: () => {
-          showFinalResult();
-        }
-      });
-    }
-
+    // Mencari indeks soal belum dijawab sebelum currentIndex
     function findPrevUnansweredIndex(fromIdx) {
       for (let i = fromIdx - 1; i >= 0; i--) {
         if (questionStatus[i] === null) return i;
@@ -843,6 +926,7 @@
       return -1;
     }
 
+    // Mencari indeks soal belum dijawab setelah currentIndex (melingkar jika di ujung)
     function findNextUnansweredIndex(fromIdx) {
       for (let i = fromIdx + 1; i < questionsData.length; i++) {
         if (questionStatus[i] === null) return i;
@@ -853,6 +937,7 @@
       return -1;
     }
 
+    // Render grid tombol nomor 1-40 (Soal yang sudah dijawab dikunci permanen / disabled)
     function renderNavGrid() {
       questionNavGrid.innerHTML = '';
       questionsData.forEach((q, idx) => {
@@ -883,6 +968,7 @@
 
     // ================= RENDER SOAL AKTIF =================
     function loadQuestion(index) {
+      // Pastikan hanya soal yang belum dijawab yang dapat dibuka
       if (questionStatus[index] !== null) {
         const nextIdx = findNextUnansweredIndex(index);
         if (nextIdx === -1) {
@@ -899,13 +985,14 @@
       updateStatsUI();
       renderNavGrid();
 
+      // Atur status tombol navigasi soal yang belum dijawab
       const prevIdx = findPrevUnansweredIndex(currentIndex);
       const nextIdx = findNextUnansweredIndex(currentIndex);
       btnPrevUnanswered.disabled = (prevIdx === -1);
       btnNextUnanswered.disabled = (nextIdx === -1 || nextIdx === currentIndex);
 
-      qNumberBadge.textContent = `Soal ${q.number} dari ${questionsData.length}`;
-      qLevelBadge.textContent = q.level;
+      qNumberBadge.textContent = `Soal ${q.number}/${questionsData.length}`;
+      qChapterBadge.textContent = q.chapter;
       qTopicBadge.textContent = q.topic;
 
       if (q.stimulus && q.stimulus.trim() !== '') {
@@ -990,7 +1077,7 @@
       const isCorrect = (tempSingleSelection === q.correctIndex);
       const correctAnswerText = `${letters[q.correctIndex]}. ${q.options[q.correctIndex]}`;
 
-      // Kunci permanen jawaban soal ini
+      // Kunci permanen jawaban soal ini agar tidak bisa diubah atau dibuka kembali
       questionStatus[currentIndex] = { isCorrect };
       updateStatsUI();
       renderNavGrid();
@@ -1008,7 +1095,7 @@
             <div class="text-sm font-semibold">${correctAnswerText}</div>
           </div>
           <p class="pt-1"><strong>Pembahasan:</strong> ${q.explanation}</p>
-          <p class="text-xs italic opacity-80 pt-1">*Jawaban pada soal nomor ${q.number} telah dikunci dan tidak dapat diubah.</p>
+          <p class="text-xs italic opacity-80 pt-1">*Jawaban pada soal nomor ${q.number} telah dikunci secara permanen dan tidak dapat diubah.</p>
         `,
         buttonText: isAllFinished ? 'Lihat Rekapitulasi Hasil Akhir →' : 'Lanjut ke Soal Berikutnya →',
         onClose: () => {
@@ -1023,7 +1110,6 @@
 
     // ================= TAMPILKAN HASIL AKHIR =================
     function showFinalResult() {
-      stopExamTimer();
       const { correct, wrong } = getStats();
       const score = Math.round((correct / questionsData.length) * 100);
 
@@ -1040,7 +1126,6 @@
       welcomeScreen.classList.add('hidden');
       quizScreen.classList.remove('hidden');
       statsBar.classList.remove('hidden');
-      startExamTimer();
       loadQuestion(0);
     });
 
@@ -1059,11 +1144,8 @@
     });
 
     btnRestart.addEventListener('click', () => {
-      stopExamTimer();
       questionStatus = new Array(questionsData.length).fill(null);
       currentIndex = 0;
-      remainingSeconds = EXAM_DURATION_SECONDS;
-      statTimer.textContent = formatTime(remainingSeconds);
       resultScreen.classList.add('hidden');
       statsBar.classList.add('hidden');
       welcomeScreen.classList.remove('hidden');
