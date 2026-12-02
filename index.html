@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Latihan Soal ASAS PJOK Kelas IX</title>
+  <title>Latihan Soal ASAS IPA & Informatika Kelas IX</title>
   <!-- Memuat Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Memuat Font Inter -->
@@ -35,14 +35,14 @@
   <header class="border-b-2 border-black bg-white sticky top-0 z-30">
     <div class="max-w-4xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
       <div>
-        <h1 class="text-lg sm:text-xl font-extrabold tracking-tight uppercase">ASAS PJOK Kelas IX</h1>
-        <p class="text-xs sm:text-sm font-medium text-neutral-700">Semester Gasal • 40 Butir Soal Pemahaman Bacaan (Bab 1 & Bab 2)</p>
+        <h1 id="header-title" class="text-lg sm:text-xl font-extrabold tracking-tight uppercase">ASAS Kelas IX • IPA & Informatika</h1>
+        <p id="header-subtitle" class="text-xs sm:text-sm font-medium text-neutral-700">SMP Negeri 86 Jakarta • Latihan Terpadu Semester Ganjil</p>
       </div>
 
       <!-- Panel Statistik Realtime (Muncul saat Kuis Dimulai) -->
       <div id="stats-bar" class="hidden flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm font-bold">
         <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white font-mono">
-          Waktu: <span id="stat-timer">01:15:00</span>
+          Waktu: <span id="stat-timer">02:15:00</span>
         </div>
         <div class="border-2 border-black px-3 py-1.5 rounded-lg bg-white">
           Soal: <span id="stat-current">1</span>/<span id="stat-total">40</span>
@@ -60,68 +60,221 @@
   <!-- Konten Utama -->
   <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-6 sm:py-10">
 
-    <!-- 1. WELCOME CARD (Halaman Pembuka, Perkenalan, dan Pembahasan Materi Lengkap) -->
-    <section id="welcome-screen" class="border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+    <!-- =====================================================================
+         HALAMAN 1: BERANDA UTAMA (KEGUNAAN, KEUTAMAAN & PILIHAN SESI)
+         ===================================================================== -->
+    <section id="page-home" class="border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
       <div class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
-        Selamat Datang di Ruang Latihan ASAS PJOK
+        Portal Persiapan ASAS Kelas IX
       </div>
       <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-4 leading-tight">
-        Persiapan Asesmen Sumatif Akhir Semester (ASAS) PJOK Kelas IX
+        Platform Latihan Asesmen Sumatif Akhir Semester (ASAS) Terpadu
       </h2>
       <p class="text-sm sm:text-base leading-relaxed mb-6 text-neutral-800">
-        Selamat datang di aplikasi latihan interaktif Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK) Kelas IX SMP/MTs. Seluruh <strong>40 butir soal pemahaman bacaan</strong> di dalam latihan ini disusun secara akurat berdasarkan Buku Siswa PJOK Kelas IX (Kemendikdasmen, 2025) mulai dari <strong>Bab 1 hingga Bab 2</strong> yang mencakup cabang olahraga <strong>Sepak Bola/Futsal, Bola Voli, Bola Basket, Bulu Tangkis, dan Pencak Silat</strong>.
+        Selamat datang di platform simulasi mandiri Asesmen Sumatif Akhir Semester (ASAS) Ganjil Kelas IX. Aplikasi ini dirancang khusus untuk membantu siswa mengukur kesiapan akademik sebelum menghadapi ujian sekolah yang sesungguhnya pada mata pelajaran <strong>Ilmu Pengetahuan Alam (IPA)</strong> dan <strong>Informatika (TIK)</strong>.
       </p>
 
-      <!-- Pembahasan Materi Komprehensif (Bab 1 & Bab 2) -->
+      <!-- Kegunaan dan Keutamaan Website -->
       <div class="mb-8">
         <h3 class="text-base sm:text-lg font-bold border-b-2 border-black pb-2 mb-4 uppercase tracking-wide">
-          Pembahasan Materi Utama (Bab 1 & Bab 2)
+          Kegunaan & Keutamaan Website Latihan Ini
         </h3>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="border-2 border-black rounded-xl p-4 bg-white">
-            <h4 class="font-bold text-sm sm:text-base mb-1.5">1. Konsep Kombinasi, Rangkaian & Gerak Kompleks</h4>
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">1. Selaras Kisi-Kisi & Catatan Sekolah</h4>
             <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
-              <strong>Kombinasi gerak</strong> adalah penggabungan dua atau lebih gerak dasar dalam satu momen tertentu (contoh: berlari [linier] lalu melempar [angular]). <strong>Rangkaian gerak</strong> adalah susunan kombinasi gerak secara berurutan dan terencana tanpa jeda. <strong>Gerak lanjutan kompleks</strong> memadukan banyak gerak secara cerdas, adaptif, otomatis, efisien, serta mengasah <em>kecerdasan kinestetik</em>.
+              Seluruh butir soal disusun berdasarkan kisi-kisi resmi ASAS Ganjil Kelas IX SMPN 86 Jakarta (untuk Sesi 1 IPA) serta pokok-pokok materi catatan kelas (untuk Sesi 2 Informatika/TIK) sehingga latihan tepat sasaran.
             </p>
           </div>
           <div class="border-2 border-black rounded-xl p-4 bg-white">
-            <h4 class="font-bold text-sm sm:text-base mb-1.5">2. Sepak Bola / Futsal & Bola Basket</h4>
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">2. Variasi Tipe Soal Standar Asesmen</h4>
             <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
-              <strong>Sepak Bola/Futsal:</strong> Kombinasi <em>dribble and pass</em> (menggiring lalu mengoper), rangkaian menerima bola → menggiring → mengoper → menembak (<em>shoot</em>), serta aturan larangan <em>sliding tackle</em> demi keselamatan. <strong>Bola Basket:</strong> Teknik <em>catch-and-shoot</em> (menangkap lalu langsung menembak tanpa <em>dribble</em>) pada ruang sempit, <em>crossover dribble</em>, dan <em>lay-up</em> yang membutuhkan keseimbangan.
+              Melatih ketelitian siswa menghadapi beragam format asesmen modern, meliputi <strong>Pilihan Ganda Biasa</strong>, <strong>Pilihan Ganda Kompleks</strong> (lebih dari satu jawaban benar), dan <strong>Benar/Salah per Pernyataan</strong>.
             </p>
           </div>
           <div class="border-2 border-black rounded-xl p-4 bg-white">
-            <h4 class="font-bold text-sm sm:text-base mb-1.5">3. Bola Voli, Bulu Tangkis & Pencak Silat</h4>
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">3. Evaluasi Instan & Pembahasan Lengkap</h4>
             <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
-              <strong>Bola Voli:</strong> Rangkaian serangan <em>receive → set → smash</em> (awalan, tolakan, melayang, pukulan, mendarat) dan latihan <em>trio sentuhan bergiliran</em>. <strong>Bulu Tangkis:</strong> Kombinasi <em>step-and-hit</em>, langkah kaki (<em>footwork</em>), dan antisipasi pukulan ke sudut lapangan. <strong>Pencak Silat:</strong> Kombinasi kuda-kuda → tangkisan → pukulan serta <strong>kontrol tubuh</strong> saat menendang, mengelak, atau menghadapi teknik guntingan lawan.
+              Setiap jawaban yang diklik langsung dikoreksi secara otomatis melalui <strong>Popup Hijau (Benar)</strong> atau <strong>Popup Merah (Salah)</strong> yang dilengkapi kunci jawaban serta penjelasan konsep secara ringkas dan jelas.
             </p>
           </div>
           <div class="border-2 border-black rounded-xl p-4 bg-white">
-            <h4 class="font-bold text-sm sm:text-base mb-1.5">4. Strategi Tim & Lima Peran Liga Kelas (Bab 2)</h4>
+            <h4 class="font-bold text-sm sm:text-base mb-1.5">4. Manajemen Waktu & Disiplin Ujian</h4>
             <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
-              Pembelajaran berbasis <em>Sport Education Model (SEM)</em> / Liga Kelas menggunakan sistem <em>round robin</em> (menang = 3 poin, seri = 1 poin, kalah = 0 poin). Siswa merotasi <strong>5 peran utama</strong>: <em>Pemain</em> (eksekutor strategi di lapangan), <em>Pelatih</em> (penyusun strategi menyerang <em>wall pass</em>/rotasi 3-2 dan bertahan <em>man to man</em>/<em>zone defense</em>), <em>Wasit</em> (penjaga keadilan), <em>Skorer</em> (pencatat skor & pelanggaran), serta <em>Jurnalis Tim</em> (peliput & penulis laporan).
+              Dilengkapi penghitung waktu mundur otomatis sesuai alokasi tiap sesi serta sistem penguncian jawaban permanen untuk melatih ketenangan, ketelitian, dan kemandirian saat ujian.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Aturan Pengerjaan -->
+      <!-- Pilihan Navigasi ke Halaman Kedua (Sesi 1) & Halaman Ketiga (Sesi 2) -->
+      <div class="border-t-2 border-black pt-6">
+        <h3 class="text-sm sm:text-base font-bold uppercase tracking-wide mb-4">
+          Pilih Sesi Latihan yang Ingin Anda Pelajari:
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Tombol menuju Halaman 2 (Sesi 1 IPA) -->
+          <div class="border-2 border-black rounded-xl p-5 flex flex-col justify-between bg-neutral-50">
+            <div>
+              <span class="inline-block bg-black text-white text-xs font-extrabold px-2.5 py-1 rounded mb-2">
+                HALAMAN KEDUA • SESI 1
+              </span>
+              <h4 class="text-lg font-extrabold mb-1">Ilmu Pengetahuan Alam (IPA)</h4>
+              <p class="text-xs sm:text-sm text-neutral-700 mb-4">
+                40 Butir Soal (PG, PG Kompleks, Benar/Salah) • Durasi Waktu: <strong>2 Jam 15 Menit</strong>
+              </p>
+            </div>
+            <button id="btn-go-session1" type="button" class="w-full py-3.5 px-5 bg-black text-white font-bold text-xs sm:text-sm rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+              Buka Materi Sesi 1 (IPA) →
+            </button>
+          </div>
+
+          <!-- Tombol menuju Halaman 3 (Sesi 2 Informatika) -->
+          <div class="border-2 border-black rounded-xl p-5 flex flex-col justify-between bg-neutral-50">
+            <div>
+              <span class="inline-block bg-black text-white text-xs font-extrabold px-2.5 py-1 rounded mb-2">
+                HALAMAN KETIGA • SESI 2
+              </span>
+              <h4 class="text-lg font-extrabold mb-1">Informatika (TIK)</h4>
+              <p class="text-xs sm:text-sm text-neutral-700 mb-4">
+                35 Butir Soal (PG, PG Kompleks, Benar/Salah) • Durasi Waktu: <strong>1 Jam 15 Menit</strong>
+              </p>
+            </div>
+            <button id="btn-go-session2" type="button" class="w-full py-3.5 px-5 bg-black text-white font-bold text-xs sm:text-sm rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+              Buka Materi Sesi 2 (Informatika) →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         HALAMAN 2: SESI 1 MAPEL IPA (RINGKASAN MATERI & TOMBOL MULAI)
+         ===================================================================== -->
+    <section id="page-session1-intro" class="hidden border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+          Sesi 1 • Mata Pelajaran IPA (40 Soal)
+        </span>
+        <button id="btn-back-home-1" type="button" class="text-xs sm:text-sm font-bold underline hover:opacity-70 cursor-pointer">
+          ← Kembali ke Halaman Utama
+        </button>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3 leading-tight">
+        Ringkasan Materi ASAS IPA Kelas IX
+      </h2>
+      <p class="text-sm sm:text-base leading-relaxed mb-6 text-neutral-800">
+        Latihan Sesi 1 terdiri atas <strong>40 butir soal</strong> (20 Pilihan Ganda, 15 Pilihan Ganda Kompleks, dan 5 Benar/Salah) sesuai kisi-kisi ASAS Ganjil SMPN 86 Jakarta. Pelajari empat cakupan materi berikut sebelum memulai:
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+        <div class="border-2 border-black rounded-xl p-4 bg-white">
+          <h4 class="font-bold text-sm sm:text-base mb-1.5">1. Lapisan Bumi, Mitigasi & Perubahan Iklim (Soal 1–8, 36)</h4>
+          <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+            Karakteristik struktur lapisan Bumi (kerak, mantel, inti luar, inti dalam), pergerakan lempeng tektonik & vulkanisme, klasifikasi pencemaran lingkungan, grafik pemanasan global/gas rumah kaca, pembacaan peta risiko bencana, serta strategi mitigasi gempa bumi dan banjir.
+          </p>
+        </div>
+        <div class="border-2 border-black rounded-xl p-4 bg-white">
+          <h4 class="font-bold text-sm sm:text-base mb-1.5">2. Sistem Reproduksi Manusia (Soal 9–18, 37)</h4>
+          <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+            Struktur & fungsi organ reproduksi pria dan wanita, gametogenesis (spermatogenesis & oogenesis), proses fertilisasi di tuba fallopi dan perkembangan embrio, fase siklus menstruasi (menstruasi, proliferasi, ovulasi, sekretori) serta hormon (FSH, LH, estrogen, progesteron), pembelahan mitosis vs meiosis, pubertas, dan kesehatan reproduksi.
+          </p>
+        </div>
+        <div class="border-2 border-black rounded-xl p-4 bg-white">
+          <h4 class="font-bold text-sm sm:text-base mb-1.5">3. Pewarisan Sifat & Bioteknologi (Soal 19–25, 38)</h4>
+          <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+            Hubungan kromosom, DNA, dan gen dalam pewarisan sifat; persilangan monohibrid/dihibrid sederhana; perbedaan prinsip bioteknologi konvensional (fermentasi mikroorganisme pada tempe, tapai, yoghurt) dan modern (rekayasa genetika, kultur jaringan, insulin); penerapan di bidang pangan, kesehatan, pertanian, lingkungan, serta manfaat dan risikonya.
+          </p>
+        </div>
+        <div class="border-2 border-black rounded-xl p-4 bg-white">
+          <h4 class="font-bold text-sm sm:text-base mb-1.5">4. Listrik Statis & Hukum Coulomb (Soal 26–35, 39–40)</h4>
+          <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+            Partikel penyusun atom (proton, elektron, neutron), perpindahan elektron saat penggosokan benda, interaksi tarik-menarik dan tolak-menolak, prinsip kerja elektroskop dan induksi muatan, perhitungan gaya listrik <strong>Hukum Coulomb (F = k · q₁ · q₂ / r²)</strong>, serta penerapan listrik statis (penangkal petir, pengendap elektrostatis, mesin fotokopi).
+          </p>
+        </div>
+      </div>
+
+      <!-- Aturan Pengerjaan Sesi 1 -->
       <div class="border-2 border-black rounded-xl p-4 sm:p-5 mb-8 bg-neutral-50">
-        <h3 class="text-sm sm:text-base font-bold uppercase mb-2">Aturan Pengerjaan Soal:</h3>
+        <h3 class="text-sm sm:text-base font-bold uppercase mb-2">Ketentuan Pengerjaan Sesi 1 (IPA):</h3>
         <ul class="list-disc list-inside text-xs sm:text-sm space-y-1.5 text-neutral-900">
-          <li><strong>Waktu Ujian:</strong> Durasi pengerjaan adalah <strong>1 jam 15 menit (75 menit)</strong>. Apabila waktu habis, jawaban otomatis dikumpulkan dan diarahkan ke halaman Rekapitulasi Hasil.</li>
-          <li><strong>Sistem Evaluasi Langsung:</strong> Klik salah satu pilihan jawaban yang tersedia, maka sistem langsung mengunci jawaban tersebut dan memunculkan <strong>Popup Hijau (Jawaban Benar)</strong> atau <strong>Popup Merah (Jawaban Salah)</strong> lengkap dengan pembahasan sesuai isi buku.</li>
-          <li><strong>Penguncian Permanen:</strong> Jika Anda sudah menjawab suatu soal, Anda <strong>tidak diperbolehkan mengubah jawaban</strong> maupun <strong>kembali ke soal tersebut</strong>.</li>
-          <li><strong>Navigasi Soal:</strong> Anda hanya dapat berpindah atau melewati ke soal lain apabila soal tersebut <strong>belum dijawab</strong>.</li>
+          <li><strong>Alokasi Waktu:</strong> <strong>2 Jam 15 Menit (135 menit)</strong>. Jika waktu habis, jawaban otomatis dikumpulkan.</li>
+          <li><strong>Format Soal:</strong> Nomor 1–20 Pilihan Ganda Biasa; Nomor 21–35 Pilihan Ganda Kompleks (pilih 2 atau 3 jawaban benar); Nomor 36–40 Benar/Salah per pernyataan.</li>
+          <li><strong>Penguncian Jawaban:</strong> Setelah jawaban dipilih dan popup muncul, jawaban terkunci permanen dan Anda tidak dapat kembali ke soal yang telah dijawab.</li>
         </ul>
       </div>
 
-      <button id="btn-start" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
-        Mulai Mengerjakan 40 Soal →
+      <button id="btn-start-session1" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+        Mulai Latihan Sesi 1: IPA (40 Soal) →
       </button>
     </section>
 
-    <!-- 2. AREA SOAL KUIS -->
+    <!-- =====================================================================
+         HALAMAN 3: SESI 2 MAPEL INFORMATIKA (RINGKASAN MATERI & TOMBOL MULAI)
+         ===================================================================== -->
+    <section id="page-session2-intro" class="hidden border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+          Sesi 2 • Mata Pelajaran Informatika / TIK (35 Soal)
+        </span>
+        <button id="btn-back-home-2" type="button" class="text-xs sm:text-sm font-bold underline hover:opacity-70 cursor-pointer">
+          ← Kembali ke Halaman Utama
+        </button>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3 leading-tight">
+        Ringkasan Materi ASAS Informatika (TIK) Kelas IX
+      </h2>
+      <p class="text-sm sm:text-base leading-relaxed mb-6 text-neutral-800">
+        Latihan Sesi 2 terdiri atas <strong>35 butir soal</strong> (20 Pilihan Ganda, 10 Pilihan Ganda Kompleks, dan 5 Benar/Salah) yang disusun berdasarkan rangkuman catatan materi TIK Kelas IX. Pelajari sembilan pokok materi berikut sebelum memulai:
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+        <div class="border-2 border-black rounded-xl p-4 bg-white">
+          <h4 class="font-bold text-sm sm:text-base mb-1.5">1. Dekomposisi & Pengenalan Pola (Berpikir Komputasional)</h4>
+          <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+            <strong>Dekomposisi:</strong> Memecah masalah besar atau sistem kompleks menjadi bagian-bagian kecil yang lebih mudah dikelola dan diselesaikan. <strong>Pengenalan Pola (Pattern Recognition):</strong> Mencari kesamaan, keteraturan, atau tren berulang pada data dan masalah untuk memprediksi solusi secara efisien.
+          </p>
+        </div>
+        <div class="border-2 border-black rounded-xl p-4 bg-white">
+          <h4 class="font-bold text-sm sm:text-base mb-1.5">2. Abstraksi & Flowchart (Diagram Alir)</h4>
+          <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+            <strong>Abstraksi:</strong> Menyaring informasi penting yang relevan dan mengabaikan detail yang tidak diperlukan. <strong>Flowchart:</strong> Visualisasi urutan algoritma menggunakan simbol baku seperti <em>Terminator</em> (Mulai/Selesai), <em>Proses</em> (persegi panjang), <em>Decision/Keputusan</em> (belah ketupat Ya/Tidak), serta <em>Input/Output</em> (jajar genjang).
+          </p>
+        </div>
+        <div class="border-2 border-black rounded-xl p-4 bg-white">
+          <h4 class="font-bold text-sm sm:text-base mb-1.5">3. Kecerdasan Artifisial (AI) & Teknik Prompt</h4>
+          <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+            <strong>AI (Artificial Intelligence):</strong> Teknologi yang memungkinkan sistem komputer meniru kecerdasan manusia (belajar dari data, mengenali pola, menghasilkan teks/gambar). <strong>Prompt:</strong> Perintah atau instruksi teks yang diberikan pengguna kepada AI; prompt yang efektif harus spesifik, memuat konteks, tujuan, dan format keluaran yang jelas.
+          </p>
+        </div>
+        <div class="border-2 border-black rounded-xl p-4 bg-white">
+          <h4 class="font-bold text-sm sm:text-base mb-1.5">4. Hoaks, Etika Internet, Cyberbullying & Doksings</h4>
+          <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+            <strong>Hoaks (Berita Palsu):</strong> Informasi bohong yang direkayasa dan harus dicek kebenarannya (saring sebelum sharing). <strong>Etika Internet (Netiket):</strong> Tata krama berkomunikasi santun di ruang digital. <strong>Cyberbullying:</strong> Perundungan melalui media digital. <strong>Doksing (Doxing):</strong> Tindakan menyebarluaskan data/informasi pribadi seseorang ke publik tanpa izin.
+          </p>
+        </div>
+      </div>
+
+      <!-- Aturan Pengerjaan Sesi 2 -->
+      <div class="border-2 border-black rounded-xl p-4 sm:p-5 mb-8 bg-neutral-50">
+        <h3 class="text-sm sm:text-base font-bold uppercase mb-2">Ketentuan Pengerjaan Sesi 2 (Informatika):</h3>
+        <ul class="list-disc list-inside text-xs sm:text-sm space-y-1.5 text-neutral-900">
+          <li><strong>Alokasi Waktu:</strong> <strong>1 Jam 15 Menit (75 menit)</strong>. Jika waktu habis, jawaban otomatis dikumpulkan.</li>
+          <li><strong>Format Soal:</strong> Nomor 1–20 Pilihan Ganda Biasa; Nomor 21–30 Pilihan Ganda Kompleks (pilih 2 jawaban benar); Nomor 31–35 Benar/Salah per pernyataan.</li>
+          <li><strong>Penguncian Jawaban:</strong> Setelah jawaban dipilih dan popup muncul, jawaban terkunci permanen dan Anda tidak dapat kembali ke soal yang telah dijawab.</li>
+        </ul>
+      </div>
+
+      <button id="btn-start-session2" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+        Mulai Latihan Sesi 2: Informatika (35 Soal) →
+      </button>
+    </section>
+
+    <!-- =====================================================================
+         AREA KUIS AKTIF (DIGUNAKAN OLEH SESI 1 & SESI 2)
+         ===================================================================== -->
     <section id="quiz-screen" class="hidden">
       <!-- Navigasi Nomor Soal (Hanya untuk berpindah ke soal yang BELUM dijawab) -->
       <div class="mb-6 border-2 border-black rounded-xl p-4 bg-white">
@@ -130,7 +283,7 @@
           <span class="text-xs text-neutral-600 hidden sm:inline">Kotak Hitam = Sudah Terkunci</span>
         </div>
         <div id="question-nav-grid" class="grid grid-cols-8 sm:grid-cols-10 md:grid-cols-20 gap-1.5">
-          <!-- Tombol nomor 1 - 40 akan dirender via JS -->
+          <!-- Tombol nomor soal dirender dinamis via JS -->
         </div>
       </div>
 
@@ -140,19 +293,19 @@
         <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-black">
           <div class="flex flex-wrap items-center gap-2">
             <span id="q-number-badge" class="bg-black text-white text-xs sm:text-sm font-extrabold px-3 py-1 rounded-lg">
-              Soal 1/40
+              Soal 1
             </span>
-            <span id="q-chapter-badge" class="border-2 border-black text-xs font-bold px-3 py-1 rounded-lg">
-              Bab 1 • Pemahaman Bacaan
+            <span id="q-type-badge" class="border-2 border-black text-xs font-bold px-3 py-1 rounded-lg">
+              Pilihan Ganda
             </span>
           </div>
           <span id="q-topic-badge" class="text-xs font-semibold text-neutral-700">
-            Cabang: Sepak Bola / Futsal
+            Materi
           </span>
         </div>
 
-        <!-- Teks Bacaan / Kutipan Buku PJOK -->
-        <div id="q-stimulus-box" class="mb-5 p-4 border-l-4 border-black bg-neutral-100 rounded-r-xl text-sm sm:text-base leading-relaxed whitespace-pre-line text-neutral-900">
+        <!-- Kutipan / Stimulus Bacaan / Ilustrasi Data -->
+        <div id="q-stimulus-box" class="hidden mb-5 p-4 border-l-4 border-black bg-neutral-100 rounded-r-xl text-sm sm:text-base leading-relaxed whitespace-pre-line text-neutral-900">
         </div>
 
         <!-- Pertanyaan -->
@@ -162,7 +315,7 @@
 
         <!-- Wadah Opsi Jawaban -->
         <div id="options-container" class="space-y-3 mb-8">
-          <!-- Opsi dirender dinamis -->
+          <!-- Opsi dirender dinamis sesuai tipe soal -->
         </div>
 
         <!-- Tombol Navigasi Soal Belum Dijawab -->
@@ -178,21 +331,23 @@
       </div>
     </section>
 
-    <!-- 3. HALAMAN HASIL AKHIR (Setelah 40 Soal Terjawab) -->
+    <!-- =====================================================================
+         HALAMAN HASIL AKHIR (SETELAH SESI SELESAI)
+         ===================================================================== -->
     <section id="result-screen" class="hidden border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
       <div class="text-center max-w-xl mx-auto">
-        <div class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
-          Latihan Selesai
+        <div id="result-badge" class="inline-block border-2 border-black px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-3">
+          Sesi Selesai
         </div>
-        <h2 class="text-2xl sm:text-3xl font-extrabold mb-3">Rekapitulasi Hasil ASAS PJOK Kelas IX</h2>
-        <p class="text-sm sm:text-base text-neutral-700 mb-8">
-          Anda telah menyelesaikan seluruh 40 butir soal pemahaman bacaan materi Sepak Bola/Futsal, Bola Voli, Bola Basket, Bulu Tangkis, dan Pencak Silat (Bab 1 & Bab 2). Berikut adalah rincian hasil Anda:
+        <h2 id="result-title" class="text-2xl sm:text-3xl font-extrabold mb-3">Rekapitulasi Hasil Latihan</h2>
+        <p id="result-summary" class="text-sm sm:text-base text-neutral-700 mb-8">
+          Anda telah menyelesaikan sesi latihan ini. Berikut adalah rincian pencapaian Anda:
         </p>
 
         <div class="grid grid-cols-3 gap-3 sm:gap-4 mb-8">
           <div class="border-2 border-black rounded-xl p-4">
             <div class="text-xs font-bold uppercase mb-1">Total Soal</div>
-            <div class="text-2xl sm:text-3xl font-extrabold">40</div>
+            <div id="final-total" class="text-2xl sm:text-3xl font-extrabold">40</div>
           </div>
           <div class="border-2 border-black rounded-xl p-4">
             <div class="text-xs font-bold uppercase mb-1">Benar</div>
@@ -209,9 +364,14 @@
           <div id="final-score" class="text-4xl sm:text-5xl font-extrabold">0</div>
         </div>
 
-        <button id="btn-restart" type="button" class="w-full sm:w-auto px-8 py-4 bg-black text-white font-bold text-sm sm:text-base rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
-          Ulangi Latihan dari Awal
-        </button>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button id="btn-retry-session" type="button" class="w-full sm:w-auto px-6 py-4 bg-white text-black font-bold text-xs sm:text-sm rounded-xl border-2 border-black hover:bg-black hover:text-white transition-colors cursor-pointer">
+            Ulangi Sesi Ini
+          </button>
+          <button id="btn-back-home-result" type="button" class="w-full sm:w-auto px-6 py-4 bg-black text-white font-bold text-xs sm:text-sm rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors cursor-pointer">
+            Kembali ke Halaman Utama (Pilih Sesi Lain)
+          </button>
+        </div>
       </div>
     </section>
 
@@ -239,678 +399,1309 @@
 
   <!-- Footer Minimalis -->
   <footer class="border-t-2 border-black py-4 px-4 text-center text-xs font-medium text-neutral-700 bg-white">
-    Latihan Soal ASAS PJOK Kelas IX (Semester Gasal) • Sumber: Buku Siswa PJOK Kelas IX Kemendikdasmen (Bab 1 & Bab 2)
+    Latihan Soal ASAS Kelas IX (Sesi 1 IPA & Sesi 2 Informatika) • SMP Negeri 86 Jakarta
   </footer>
 
-  <!-- Skrip Logika Aplikasi & Bank 40 Soal Pemahaman Bacaan PJOK Kelas IX -->
+  <!-- Skrip Logika Aplikasi & Bank Soal Lengkap Sesi 1 (IPA) dan Sesi 2 (Informatika) -->
   <script>
-    /**
-     * Bank Data 40 Soal Pemahaman Bacaan PJOK Kelas IX (Semester Gasal)
-     * Sumber teks bacaan diambil langsung dari Buku Siswa PJOK SMP/MTs Kelas IX (Kemendikdasmen, 2025)
-     * Posisi kunci jawaban asli telah disebar merata (10 A, 10 B, 10 C, 10 D)
-     * dan tetap diacak secara dinamis setiap kali sesi latihan dimulai.
-     */
-    const baseQuestionsData = [
+    // =========================================================================
+    // BANK SOAL SESI 1: ILMU PENGETAHUAN ALAM (IPA) - 40 BUTIR SESUAI KISI-KISI
+    // Durasi: 2 Jam 15 Menit (8100 detik)
+    // =========================================================================
+    const ipaQuestionsData = [
+      // --- 1 - 20: PILIHAN GANDA BIASA (20 SOAL) ---
       {
         number: 1,
-        chapter: 'Bab 2 • Hal. 63',
-        topic: 'Lima Peran Liga Kelas: Pemain dan Pelatih',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“a. Pemain: Sebagai pemain, kamu menjadi ujung tombak dalam setiap pertandingan. Tugas utamamu adalah mengikuti latihan secara aktif, menjalankan strategi yang telah disusun tim, serta bermain dengan penuh semangat dan sportivitas.\nb. Pelatih: Sebagai pelatih, kamu bertanggung jawab menyusun strategi permainan, memimpin jalannya latihan, serta memberi masukan kepada teman-teman tim. Pelatih yang baik bukan yang paling keras, melainkan yang paling bisa mendengarkan dan membimbing.”',
-        prompt: 'Karakteristik pelatih yang baik dalam pembelajaran Liga Kelas menurut bacaan tersebut adalah ....',
+        type: 'single',
+        topic: 'Struktur Lapisan Bumi (L2)',
+        stimulus: 'Perhatikan karakteristik lapisan Bumi berikut:\n• Merupakan lapisan terluar tempat makhluk hidup tinggal.\n• Terbagi menjadi kerak benua (tersusun atas batuan granit) dan kerak samudra (tersusun atas batuan basal).\n• Ketebalannya paling tipis dibandingkan lapisan penyusun Bumi lainnya (sekitar 5–70 km).',
+        prompt: 'Lapisan penyusun Bumi yang sesuai dengan ciri-ciri pada ilustrasi tersebut adalah ....',
         options: [
-          'Pelatih yang paling keras berteriak dan memarahi pemain saat melakukan kesalahan',
-          'Pelatih yang menggantikan tugas wasit meniup peluit pelanggaran di lapangan',
-          'Pelatih yang hanya duduk diam mencatat skor pertandingan di meja panitia',
-          'Pelatih yang menyusun strategi, memimpin latihan, memotivasi, serta paling bisa mendengarkan dan membimbing tim'
+          'Inti dalam (Inner core)',
+          'Inti luar (Outer core)',
+          'Mantel Bumi (Astenosfer)',
+          'Kerak Bumi (Crust)'
         ],
         correctIndex: 3,
-        explanation: 'Bacaan halaman 63 menyebutkan: “Pelatih yang baik bukan yang paling keras, melainkan yang paling bisa mendengarkan dan membimbing.”'
+        explanation: 'Kerak Bumi (crust) merupakan lapisan terluar dan tertipis (5–70 km) yang terdiri atas kerak benua dan kerak samudra.'
       },
       {
         number: 2,
-        chapter: 'Bab 1 • Hal. 8',
-        topic: 'Sepak Bola (Kombinasi Dribble and Pass)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Dalam permainan sepak bola, kamu sering melihat pemain menggiring bola (dribble) terlebih dahulu sebelum mengoper (pass) kepada temannya. Gerakan ini disebut sebagai kombinasi dribble dan pass. Artinya, pemain melakukan dua gerak dasar secara berurutan: menguasai bola sambil bergerak maju, lalu langsung memberikan umpan ke arah yang tepat. Keduanya harus dilakukan dengan cepat dan tepat agar bola tidak direbut lawan. Kombinasi ini penting dalam menciptakan peluang gol dan menjaga alur permainan tetap hidup.”',
-        prompt: 'Tujuan utama dilakukannya kombinasi dribble dan pass secara cepat dan tepat dalam permainan sepak bola adalah ....',
+        type: 'single',
+        topic: 'Dinamika Bumi & Pergerakan Lempeng (L2)',
+        stimulus: 'Pada penampang lapisan Bumi terlihat aliran arus konveksi magma panas di lapisan mantel bagian atas (astenosfer) yang mendorong dua lempeng samudra dan lempeng benua saling bertumbukan (zona subduksi).',
+        prompt: 'Fenomena geologi yang terbentuk akibat proses tumbukan dan penunjaman lempeng tersebut adalah ....',
         options: [
-          'Mencegah bola direbut lawan, menciptakan peluang gol, dan menjaga alur permainan tetap hidup',
-          'Mengulur waktu pertandingan agar pemain lawan kelelahan mengejar bola',
-          'Menunjukkan keterampilan individu menggiring bola di area pertahanan sendiri',
-          'Memaksa wasit menghentikan pertandingan karena pelanggaran lawan'
+          'Terbentuknya palung laut dalam, deretan gunung api (vulkanisme), dan gempa bumi tektonik',
+          'Berhentinya rotasi Bumi pada porosnya sehingga siang dan malam tidak berganti',
+          'Menurunnya suhu inti Bumi secara drastis hingga membeku',
+          'Hilangnya seluruh gaya gravitasi di wilayah sekitar garis khatulistiwa'
         ],
         correctIndex: 0,
-        explanation: 'Bacaan menjelaskan bahwa dribble dan pass harus dilakukan cepat dan tepat agar bola tidak direbut lawan, menciptakan peluang gol, dan menjaga alur permainan tetap hidup.'
+        explanation: 'Arus konveksi di mantel menggerakkan lempeng. Zona tumbukan/subduksi memicu peleburan batuan menjadi magma (aktivitas vulkanik), palung laut, serta gempa tektonik.'
       },
       {
         number: 3,
-        chapter: 'Bab 1 • Hal. 18–20',
-        topic: 'Bulu Tangkis (Gerak Lanjutan Kompleks)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Gerak lanjutan kompleks merupakan kemampuan menggabungkan berbagai gerak dasar menjadi satu rangkaian yang cerdas, adaptif, dan efektif. Kemampuan ini merupakan bentuk tertinggi dari keterampilan gerak. Misalnya ketika bermain bulu tangkis, saat lawan menyerang kamu bergerak cepat ke belakang, melompat, dan memukul shuttlecock ke sudut lapangan. Itu bukan satu gerakan, melainkan gabungan dari beberapa gerakan dasar seperti langkah kaki (footwork), lompatan, dan ayunan raket. Karena sudah terlatih, semua gerakan itu menyatu menjadi satu rangkaian yang mulus.”',
-        prompt: 'Tiga gerakan dasar yang menyatu menjadi gerak lanjutan kompleks saat mengantisipasi serangan lawan di sudut belakang lapangan bulu tangkis adalah ....',
+        type: 'single',
+        topic: 'Mitigasi Bencana Geologi (L2)',
+        stimulus: 'Deskripsi kejadian alam:\n“Terjadi getaran kuat secara tiba-tiba di wilayah pesisir yang berpusat di dasar laut pada kedalaman 15 km dengan magnitudo 7,4 SR, diikuti surutnya air laut secara mendadak dari garis pantai.”',
+        prompt: 'Jenis bencana geologi lanjutan yang paling berpotensi terjadi setelah fenomena alam tersebut adalah ....',
         options: [
-          'Duduk, mengayun raket, dan menangkap shuttlecock',
-          'Lari zig-zag, melempar bola, dan mendarat satu kaki',
-          'Langkah kaki (footwork), lompatan, dan ayunan raket',
-          'Sikap kuda-kuda, tangkisan tangan, dan tendangan lurus'
+          'Banjir bandang akibat luapan sungai',
+          'Tsunami akibat deformasi dasar laut',
+          'Tanah longsor akibat curah hujan tinggi',
+          'Angin puting beliung di wilayah daratan'
         ],
-        correctIndex: 2,
-        explanation: 'Bacaan halaman 19–20 menyebutkan bahwa bergerak cepat ke belakang, melompat, dan memukul shuttlecock merupakan gabungan langkah kaki (footwork), lompatan, dan ayunan raket.'
+        correctIndex: 1,
+        explanation: 'Gempa bumi tektonik dangkal di dasar laut bermagnitudo besar yang diikuti surutnya air laut secara mendadak merupakan tanda khas ancaman tsunami.'
       },
       {
         number: 4,
-        chapter: 'Bab 2 • Hal. 79–80',
-        topic: 'Sistem Pertandingan Round Robin dan Perhitungan Poin',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Sistem round robin adalah format pertandingan yang setiap tim bertemu dengan semua tim lain satu kali (atau lebih, bila putarannya ganda). Jika ada empat tim, setiap tim akan bermain 3 kali (melawan 3 lawan yang berbeda). Poin dihitung berdasarkan hasil: Menang = 3 poin, seri = 1 poin, kalah = 0 poin. Pemenang liga ditentukan oleh jumlah poin terbanyak dan jika sama biasanya dilihat dari selisih gol atau kriteria tambahan lain.”',
-        prompt: 'Jika dalam Liga Kelas sistem round robin terdapat 4 tim dan sebuah tim meraih hasil 2 kali menang serta 1 kali seri, total poin yang diperoleh tim tersebut adalah ....',
+        type: 'single',
+        topic: 'Pencemaran Lingkungan (L2)',
+        stimulus: 'Perhatikan aktivitas manusia berikut:\n(1) Pembuangan limbah cair pabrik tekstil langsung ke aliran sungai.\n(2) Penggunaan pupuk kimia dan pestisida sintetik secara berlebihan di lahan pertanian.\n(3) Pembakaran sampah plastik dan emisi asap kendaraan bermotor berbahan bakar fosil.',
+        prompt: 'Pengelompokan jenis pencemaran yang ditimbulkan oleh aktivitas (1), (2), dan (3) secara berurutan adalah ....',
         options: [
-          '5 poin',
-          '7 poin',
-          '6 poin',
-          '9 poin'
+          'Pencemaran udara, pencemaran air, dan pencemaran tanah',
+          'Pencemaran air, pencemaran tanah, dan pencemaran udara',
+          'Pencemaran tanah, pencemaran udara, dan pencemaran suara',
+          'Pencemaran air, pencemaran udara, dan pencemaran tanah'
         ],
         correctIndex: 1,
-        explanation: 'Berdasarkan aturan poin halaman 80 (menang = 3, seri = 1, kalah = 0): (2 × 3 poin) + (1 × 1 poin) = 6 + 1 = 7 poin.'
+        explanation: 'Limbah cair ke sungai menyebabkan pencemaran air (1); residu pestisida/pupuk kimia berlebih mencemari tanah (2); pembakaran plastik dan emisi gas buang mencemari udara (3).'
       },
       {
         number: 5,
-        chapter: 'Bab 2 • Hal. 53',
-        topic: 'Klasifikasi Olahraga Perorangan dan Beregu (Tabel 2.1)',
-        stimulus: 'Bacalah Tabel 2.1 Aktivitas Olahraga Perorangan dan Beregu:\n• Olahraga Perorangan: Bulu tangkis (tunggal atau ganda), Tenis meja, Lari cepat/sprint, Senam irama atau kreasi individu, Pencak silat.\n• Olahraga Beregu atau Tim: Futsal, Bola voli, Bola basket, Bola tangan, Kasti.',
-        prompt: 'Kelompok cabang olahraga yang termasuk kategori “Olahraga Beregu atau Tim” dalam Tabel 2.1 adalah ....',
+        type: 'single',
+        topic: 'Perubahan Iklim (L2)',
+        stimulus: 'Data pengamatan atmosfer menunjukkan bahwa sejak era revolusi industri hingga tahun 2026, konsentrasi gas karbon dioksida (CO₂) meningkat dari 280 ppm menjadi lebih dari 420 ppm, diikuti kenaikan grafik suhu rata-rata permukaan Bumi sebesar +1,2°C.',
+        prompt: 'Kecenderungan data yang tepat untuk menjelaskan hubungan kedua variabel tersebut adalah ....',
         options: [
-          'Bulu tangkis, pencak silat, dan tenis meja',
-          'Pencak silat, bola voli, dan lari cepat',
-          'Bola basket, bulu tangkis, dan senam irama',
-          'Futsal, bola voli, dan bola basket'
-        ],
-        correctIndex: 3,
-        explanation: 'Berdasarkan Tabel 2.1 halaman 53, olahraga beregu atau tim mencakup Futsal, Bola voli, Bola basket, Bola tangan, dan Kasti; sedangkan Bulu tangkis dan Pencak silat masuk kategori perorangan.'
-      },
-      {
-        number: 6,
-        chapter: 'Bab 1 • Hal. 35–37',
-        topic: 'Pencak Silat (Kontrol Tubuh dan Ketepatan Gerak)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kontrol tubuh artinya kemampuan untuk menjaga keseimbangan, posisi, dan arah tubuh, baik saat diam maupun saat bergerak. Misalnya, saat kamu melakukan tendangan, elakan, atau menjatuhkan lawan dalam pencak silat, tubuh kamu harus tetap stabil agar tidak kehilangan keseimbangan atau mudah terkena serangan balasan. Gambar 1.35: Kontrol tubuh untuk mempertahankan keseimbangan dalam pencak silat ketika lawan melakukan guntingan.”',
-        prompt: 'Mengapa kontrol tubuh yang stabil sangat krusial saat pesilat melakukan tendangan, elakan, atau menghadapi guntingan lawan?',
-        options: [
-          'Agar pesilat dapat bergerak lambat tanpa mengeluarkan keringat',
-          'Agar wasit langsung menghentikan pertandingan sebelum ronde pertama usai',
-          'Agar tubuh tetap stabil, tidak kehilangan keseimbangan, dan tidak mudah terkena serangan balasan lawan',
-          'Agar pesilat tidak perlu menggunakan sikap kuda-kuda dasar lagi'
-        ],
-        correctIndex: 2,
-        explanation: 'Bacaan halaman 36 menjelaskan bahwa kontrol tubuh menjaga keseimbangan dan kestabilan saat melakukan tendangan, elakan, atau menghadapi guntingan agar tidak mudah terkena serangan balasan.'
-      },
-      {
-        number: 7,
-        chapter: 'Bab 1 • Hal. 7–8',
-        topic: 'Bola Basket (Catch-and-Shoot)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Catch-and-shoot merupakan gerakan menembak bola ke ring secara langsung segera setelah pemain menerima umpan tanpa melakukan dribble atau langkah tambahan. Gerakan ini membutuhkan koordinasi yang cepat antara mata, tangan, dan tubuh agar tembakan bisa tepat sasaran. Teknik ini sering digunakan saat pemain mendapat ruang tembak yang sempit dan harus segera mengambil kesempatan sebelum dijaga lawan.”',
-        prompt: 'Ciri utama teknik catch-and-shoot dalam permainan bola basket berdasarkan teks tersebut adalah ....',
-        options: [
-          'Menembak bola ke ring secara langsung setelah menerima umpan tanpa melakukan dribble atau langkah tambahan',
-          'Menangkap bola lalu menggiringnya melewati dua pemain lawan sebelum menembak',
-          'Melakukan tiga langkah panjang sambil memantulkan bola sebelum melompat ke ring',
-          'Mengoper kembali bola ke rekan satu tim ketika berada di ruang tembak yang sempit'
+          'Peningkatan konsentrasi gas rumah kaca (CO₂) berbanding lurus dengan kenaikan suhu rata-rata global akibat efek rumah kaca',
+          'Kenaikan gas CO₂ menyebabkan lapisan ozon menebal sehingga suhu Bumi semakin dingin',
+          'Suhu permukaan Bumi meningkat meskipun konsentrasi gas rumah kaca menurun drastis',
+          'Perubahan konsentrasi gas di atmosfer tidak berpengaruh terhadap iklim global'
         ],
         correctIndex: 0,
-        explanation: 'Sesuai bacaan halaman 8, catch-and-shoot adalah menembak bola ke ring secara langsung segera setelah menerima umpan tanpa melakukan dribble atau langkah tambahan.'
-      },
-      {
-        number: 8,
-        chapter: 'Bab 2 • Hal. 87–88',
-        topic: 'Futsal (Strategi Menyerang & Bertahan pada Uji Kompetensi Bab 2)',
-        stimulus: 'Bacalah kutipan Uji Kompetensi Bab 2 (halaman 87–88) berikut:\n“a. Strategi Menyerang (Offense): Peragakan pola serangan sederhana seperti Wall pass (umpan satu-dua di sayap lalu tembakan ke gawang) dan Rotasi 3–2 (3 pemain depan + 2 pendukung belakang).\nb. Strategi Bertahan (Defense): Peragakan pola bertahan seperti Man to man marking (menjaga lawan satu-satu) dan Zone defense (menutup area lapangan tertentu).”',
-        prompt: 'Berdasarkan bacaan tersebut, pengertian pola serangan “wall pass” dan pola bertahan “zone defense” secara berurutan adalah ....',
-        options: [
-          'Menjaga lawan satu-satu; dan menutup area lapangan tertentu',
-          'Umpan satu-dua di sayap lalu tembakan ke gawang; dan menutup area lapangan tertentu',
-          'Formasi 3 pemain depan + 2 belakang; dan menjaga lawan satu-satu',
-          'Menendang bola langsung ke dinding pantul; dan menyerang dengan lima pemain'
-        ],
-        correctIndex: 1,
-        explanation: 'Uji Kompetensi Bab 2 mendefinisikan wall pass sebagai umpan satu-dua di sayap lalu tembakan ke gawang, dan zone defense sebagai strategi menutup area lapangan tertentu.'
+        explanation: 'Peningkatan emisi gas rumah kaca (terutama CO₂) memerangkap lebih banyak radiasi panas matahari di atmosfer sehingga suhu rata-rata Bumi terus meningkat (pemanasan global).'
       },
       {
         number: 9,
-        chapter: 'Bab 1 • Hal. 10–11',
-        topic: 'Bola Voli (Kombinasi dan Rangkaian Gerak Smash)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Perhatikan gambar gerakan smash dalam permainan bola voli: Lari Awalan → Tolakan → Melayang → Pukulan → Mendarat. Amatilah setiap tahap dalam gerakan smash. Jelaskan alasannya, misalnya: \'melibatkan tolakan kaki dan ayunan tangan secara bersamaan\' atau \'menyatu dalam urutan tanpa jeda\'.”',
-        prompt: 'Urutan tahapan rangkaian gerak smash dalam permainan bola voli yang tepat sesuai bacaan adalah ....',
+        type: 'single',
+        topic: 'Sistem Reproduksi Manusia (L2)',
+        stimulus: 'Pada gambar organ reproduksi perempuan, terdapat saluran berpasangan yang menghubungkan ovarium dengan rahim (uterus) dan memiliki ujung berjumbai (fimbriae) untuk menangkap sel telur yang dilepaskan saat ovulasi.',
+        prompt: 'Nama organ yang ditunjukkan dan fungsi utamanya adalah ....',
         options: [
-          'Tolakan → Lari awalan → Pukulan → Melayang → Mendarat',
-          'Melayang → Lari awalan → Tolakan → Mendarat → Pukulan',
-          'Lari awalan → Melayang → Pukulan → Tolakan → Mendarat',
-          'Lari awalan → Tolakan → Melayang → Pukulan → Mendarat'
+          'Ovarium; tempat tumbuhnya janin selama masa kehamilan',
+          'Tuba fallopi (oviduk); tempat berlangsungnya proses fertilisasi (pembuahan)',
+          'Uterus (rahim); penghasil hormon testosteron dan sel sperma',
+          'Serviks; tempat penyimpanan cadangan sel telur seumur hidup'
         ],
-        correctIndex: 3,
-        explanation: 'Berdasarkan Gambar 1.7 pada halaman 10, urutan rangkaian gerak smash bola voli yang tepat adalah: Lari Awalan → Tolakan → Melayang → Pukulan → Mendarat.'
+        correctIndex: 1,
+        explanation: 'Tuba fallopi (oviduk) berfungsi menyalurkan ovum dari ovarium menuju uterus serta menjadi tempat terjadinya pembuahan (fertilisasi) antara ovum dan sperma.'
       },
       {
         number: 10,
-        chapter: 'Bab 1 • Hal. 26–27',
-        topic: 'Penerapan Gerak dalam Situasi Nyata (Tabel 1.4)',
-        stimulus: 'Bacalah kutipan Tabel 1.4 buku PJOK berikut:\n“1. Permainan Invasi (Futsal): Situasi berada di tengah lapangan dan lawan sedang menekan → Gerak: Menutup ruang tembak, menggiring, membuka ruang, mengoper, menendang.\n2. Permainan Net/Wall (Bola Voli): Bola datang dari lawan dan harus dikembalikan secara terorganisasi → Gerak: Receive, set, smash.\n4. Permainan Net/Wall (Bulu Tangkis): Lawan mengarahkan shuttlecock ke sudut lapangan → Gerak: Footwork, antisipasi arah shuttlecock, pukulan cepat.”',
-        prompt: 'Berdasarkan Tabel 1.4, tindakan gerak yang tepat ketika lawan mengarahkan shuttlecock ke sudut lapangan dalam permainan bulu tangkis adalah ....',
+        type: 'single',
+        topic: 'Pembentukan Gamet & Fertilisasi (L2)',
+        stimulus: 'Perhatikan urutan tahapan spermatogenesis berikut:\nSpermatogonium (2n) → Spermatosit primer (2n) → [ X ] → Spermatid (n) → Spermatozoa (n).',
+        prompt: 'Tahapan yang tepat untuk mengisi bagian [ X ] beserta jenis pembelahan yang terjadi sebelumnya adalah ....',
         options: [
-          'Melakukan footwork, mengantisipasi arah shuttlecock, dan melakukan pukulan cepat',
-          'Menutup ruang tembak, menggiring, dan melakukan tendangan keras',
-          'Melakukan receive bawah, set ke pengumpan, lalu melompat smash',
-          'Berlari zig-zag mengelilingi garis lapangan sambil menjaga tiang'
+          'Spermatosit sekunder (n) yang terbentuk melalui pembelahan meiosis I',
+          'Oosit sekunder (n) yang terbentuk melalui pembelahan mitosis',
+          'Zigot (2n) yang terbentuk melalui peleburan inti sel kelamin',
+          'Badan polar (n) yang mengalami degenerasi di dalam testis'
         ],
         correctIndex: 0,
-        explanation: 'Tabel 1.4 baris nomor 4 menyatakan bahwa saat lawan mengarahkan shuttlecock ke sudut lapangan, gerak yang dilakukan adalah footwork, antisipasi arah shuttlecock, dan pukulan cepat.'
+        explanation: 'Pada spermatogenesis, spermatosit primer (2n) mengalami pembelahan meiosis I menghasilkan dua spermatosit sekunder yang bersifat haploid (n).'
       },
       {
         number: 11,
-        chapter: 'Bab 1 • Hal. 3',
-        topic: 'Sepak Bola / Futsal (Integrasi Gerak)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Pernahkah kamu saat bermain futsal tiba-tiba harus mengubah arah karena pemain lawan menutup jalurmu? Otak dan kakimu seolah langsung bekerja sama sehingga kamu dapat menahan bola sebentar, mengamati situasi, lalu cepat mengoper ke teman di sisi lain. Semua terjadi hanya dalam hitungan detik, tetapi keputusan itu tepat dan timmu terhindar dari kehilangan bola.”',
-        prompt: 'Berdasarkan bacaan tersebut, hal utama yang membuat tim terhindar dari kehilangan bola saat jalur ditutup lawan adalah ....',
+        type: 'single',
+        topic: 'Siklus Menstruasi (L2)',
+        stimulus: 'Pada diagram siklus menstruasi 28 hari, terlihat lonjakan tajam hormon LH (Luteinizing Hormone) pada hari ke-14 yang memicu pecahnya folikel de Graaf pada ovarium.',
+        prompt: 'Peristiwa yang terjadi pada fase siklus menstruasi tersebut adalah ....',
         options: [
-          'Kekuatan tendangan jarak jauh ke arah gawang lawan secara langsung',
-          'Kecepatan berlari lurus tanpa memperhatikan posisi rekan satu tim',
-          'Kerja sama otak dan kaki untuk menahan bola, mengamati situasi, lalu mengoper secara cepat dan tepat',
-          'Menggiring bola terus-menerus seorang diri melewati seluruh pemain lawan'
+          'Peluruhan dinding endometrium yang disertai keluarnya darah menstruasi',
+          'Ovulasi, yaitu pelepasan sel telur (oosit sekunder) matang dari ovarium menuju tuba fallopi',
+          'Penebalan awal dinding rahim yang dipicu sepenuhnya oleh penurunan hormon estrogen',
+          'Degenerasi korpus luteum menjadi korpus albikans di akhir siklus'
         ],
-        correctIndex: 2,
-        explanation: 'Dalam bacaan halaman 3 dijelaskan bahwa kerja sama otak dan kaki untuk menahan bola sebentar, mengamati situasi, dan cepat mengoper ke teman di sisi lain membuat tim terhindar dari kehilangan bola.'
+        correctIndex: 1,
+        explanation: 'Lonjakan hormon LH pada pertengahan siklus (hari ke-14) memicu proses ovulasi (pelepasan sel telur dari folikel matang di ovarium).'
       },
       {
         number: 12,
-        chapter: 'Bab 2 • Hal. 66–67',
-        topic: 'Pembagian Peran Non-Pemain (Aktivitas 2.6)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Contoh berikut untuk kelas berisi 36 siswa. Kelas dibagi menjadi empat tim: A, B, C, dan D. Setiap tim terdiri atas sembilan orang dengan pembagian peran sebagai berikut: Lima Pemain (bertanding di lapangan), Satu Pelatih, Satu Wasit, Satu Skorer, dan Satu Jurnalis. Catatan penting: Peran non-pemain (pelatih, wasit, skorer, jurnalis) akan bertugas saat timnya tidak bermain.”',
-        prompt: 'Kapan siswa yang memegang peran non-pemain (wasit, skorer, jurnalis) melaksanakan tugas perangkat pertandingannya?',
+        type: 'single',
+        topic: 'Kesehatan Reproduksi (L2)',
+        stimulus: 'Kasus: Dinda sering mengalami gatal-gatal dan keputihan berlebih pada area organ reproduksi karena sering mengenakan celana dalam berbahan sintetis ketat dan jarang menggantinya setelah berolahraga.',
+        prompt: 'Tindakan paling tepat yang harus dilakukan untuk menjaga kesehatan organ reproduksi pada kasus tersebut adalah ....',
         options: [
-          'Saat timnya sendiri sedang bertanding melawan tim lawan di lapangan',
-          'Saat timnya sedang tidak bermain (mengawasi dan mencatat laga dua tim lain)',
-          'Hanya pada pertemuan terakhir saat upacara penyerahan sertifikat juara',
-          'Sebelum jam pelajaran PJOK dimulai di dalam ruang kelas'
+          'Menggunakan celana dalam berbahan katun yang menyerap keringat serta rutin menggantinya minimal 2 kali sehari',
+          'Membilas organ reproduksi menggunakan cairan pembersih berparfum keras setiap jam',
+          'Membiarkan area kewanitaan tetap lembap agar flora normal tidak terganggu',
+          'Menggunakan handuk secara bergantian dengan anggota keluarga lain'
         ],
-        correctIndex: 1,
-        explanation: 'Catatan penting pada halaman 67 menyebutkan bahwa peran non-pemain bertugas memimpin, mencatat, dan meliput pertandingan saat timnya sendiri tidak bermain.'
+        correctIndex: 0,
+        explanation: 'Bahan katun menjaga sirkulasi udara dan menyerap keringat sehingga mencegah kelembapan berlebih yang memicu pertumbuhan jamur (seperti Candida albicans).'
       },
       {
         number: 13,
-        chapter: 'Bab 2 • Hal. 82',
-        topic: 'Perhitungan Durasi dan Pertemuan Liga Kelas',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Jika Liga Kelas menggunakan sistem setengah kompetisi dengan empat tim (A, B, C, D) dan total 6 pertandingan, lama waktu yang dibutuhkan tergantung durasi satu pertandingan dan jumlah pertandingan yang dimainkan dalam satu pertemuan. Durasi satu pertandingan: misalnya 20–30 menit. Jumlah pertandingan per pertemuan idealnya dua pertandingan supaya semua peran dapat bergantian dengan nyaman. Total pertandingan adalah enam. Dua pertandingan per pertemuan dapat selesai dalam tiga pertemuan.”',
-        prompt: 'Berapa pertemuan yang dibutuhkan untuk menyelesaikan seluruh 6 pertandingan Liga Kelas apabila dalam satu pertemuan hanya dapat diadakan satu pertandingan karena keterbatasan waktu?',
+        type: 'single',
+        topic: 'Penyakit pada Sistem Reproduksi (L2)',
+        stimulus: 'Deskripsi gejala penyakit:\n• Disebabkan oleh infeksi bakteri Neisseria gonorrhoeae.\n• Gejala meliputi rasa sakit dan keluarnya nanah kental berwarna kuning kehijauan saat buang air kecil.\n• Dapat ditularkan melalui hubungan seksual berisiko dan dapat menyebabkan kemandulan jika tidak diobati.',
+        prompt: 'Jenis penyakit sistem reproduksi yang sesuai dengan ciri-ciri tersebut adalah ....',
         options: [
-          '2 pertemuan',
-          '3 pertemuan',
-          '4 pertemuan',
-          '6 pertemuan'
-        ],
-        correctIndex: 3,
-        explanation: 'Pada halaman 82–83 dijelaskan bahwa jika total ada 6 pertandingan dan hanya bisa mengadakan 1 pertandingan per pertemuan, maka Liga Kelas membutuhkan waktu 6 pertemuan.'
-      },
-      {
-        number: 14,
-        chapter: 'Bab 1 • Hal. 21–22',
-        topic: 'Bola Basket (Ciri Gerak Lanjutan Kompleks pada Lay-Up)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Gerak lanjutan kompleks memiliki beberapa ciri penting. Pertama, gerakan ini menggabungkan banyak gerak sekaligus, tidak hanya dua, tetapi bisa tiga, empat, bahkan lebih, yang terjadi bersamaan atau sangat cepat secara berurutan. Contohnya saat pemain bola basket melakukan lay-up: ia berlari, melompat, mengayun tangan, dan mengarahkan bola, semuanya terjadi dalam satu aksi yang singkat, tetapi padat. Kedua, gerak ini membutuhkan koordinasi tubuh yang tinggi. Ketiga, menuntut pintar beradaptasi. Keempat, penuh strategi. Terakhir, membuat tubuh bergerak lebih efisien dan hemat energi.”',
-        prompt: 'Empat gerakan yang tergabung dalam satu aksi singkat saat pemain bola basket melakukan lay-up adalah ....',
-        options: [
-          'Berlari, melompat, mengayun tangan, dan mengarahkan bola ke ring',
-          'Berdiri diam, memantulkan bola di tempat, menunduk, dan mengoper ke belakang',
-          'Melakukan kuda-kuda, menangkis bola, berputar, dan menangkap bola',
-          'Berjalan mundur, melompat dua kaki, menyundul bola, dan mendarat'
-        ],
-        correctIndex: 0,
-        explanation: 'Bacaan halaman 21 secara eksplisit mencontohkan lay-up bola basket sebagai gabungan gerak berlari, melompat, mengayun tangan, dan mengarahkan bola dalam satu aksi singkat.'
-      },
-      {
-        number: 15,
-        chapter: 'Bab 1 • Hal. 13',
-        topic: 'Bola Voli (Kombinasi & Rangkaian Gerak Passing/Serangan)',
-        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.12 & 1.13) berikut:\n“3. Bola Voli:\nKombinasi Gerak: Receive → Set → Smash oleh pemain berbeda.\nRangkaian Gerak: Kaki dibuka → Lutut ditekuk → Badan condong → Perkenaan bola dalam bola voli lengan bagian atas (bawah/forearm) → Dorong ke depan.”',
-        prompt: 'Alur kombinasi gerak serangan tim dalam permainan bola voli yang melibatkan pemain berbeda adalah ....',
-        options: [
-          'Smash → Set → Receive',
-          'Set → Receive → Smash',
-          'Receive → Set → Smash',
-          'Receive → Smash → Set'
-        ],
-        correctIndex: 2,
-        explanation: 'Gambar 1.12 halaman 13 mencantumkan kombinasi gerak dalam permainan bola voli oleh pemain berbeda secara berurutan yaitu: Receive → Set → Smash.'
-      },
-      {
-        number: 16,
-        chapter: 'Bab 2 • Hal. 52–53',
-        topic: 'Tujuan Utama Liga Kelas (Sport Education Model)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“1. Tahap Orientasi dan Pengantar:\nLiga Kelas bukan hanya ajang bermain atau mencari siapa yang paling hebat. Dalam liga ini tujuan utamanya adalah belajar bekerja sama dengan teman satu tim, menyusun strategi yang cerdas, mencoba berbagai peran, dan mengembangkan sikap sportif. Dalam Liga Kelas, kemenangan bukan diukur dari jumlah poin yang kamu raih, melainkan dari cara kamu berkontribusi, mendukung tim, dan menjaga semangat kebersamaan dari awal hingga akhir musim pertandingan.”',
-        prompt: 'Ukuran kemenangan sejati dalam pembelajaran berbasis Liga Kelas menurut bacaan tersebut adalah ....',
-        options: [
-          'Banyaknya selisih gol atau poin yang dicetak oleh satu pemain unggulan',
-          'Cara siswa berkontribusi, mendukung tim, mencoba berbagai peran, dan menjaga semangat kebersamaan serta sportivitas',
-          'Keberhasilan mengalahkan tim lawan dengan segala cara agar menjadi juara bertahan',
-          'Jumlah penonton yang hadir di pinggir lapangan selama pertandingan berlangsung'
+          'Sifilis (Raja singa)',
+          'Gonore (Kencing nanah)',
+          'Herpes simplex genitalis',
+          'Kandidiasis vaginalis'
         ],
         correctIndex: 1,
-        explanation: 'Bacaan halaman 52–53 menegaskan bahwa dalam Liga Kelas, kemenangan diukur dari cara berkontribusi, mendukung tim, dan menjaga semangat kebersamaan dari awal hingga akhir musim.'
-      },
-      {
-        number: 17,
-        chapter: 'Bab 1 • Hal. 29',
-        topic: 'Bola Voli (Aktivitas 1.7 Trio Sentuhan Bergiliran)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aktivitas 1.7 Trio Sentuhan Bergiliran: Voli Rotasi Dinamis.\nTujuan Aktivitas: Mengembangkan koordinasi tim dan dasar teknik voli: receive, set, dan smash.\nLangkah-Langkah: (1) Bentuklah kelompok dengan anggota tiga orang. (2) Setiap pemain hanya boleh melakukan satu jenis sentuhan per giliran. (3) Setelah tiga sentuhan, pemain melakukan rotasi posisi. (4) Satu tim lain/pelatih sebagai pengumpan dari seberang net.”',
-        prompt: 'Aturan khusus yang harus dilakukan setiap kelompok setelah menyelesaikan tiga sentuhan bola dalam Aktivitas 1.7 adalah ....',
-        options: [
-          'Keluar dari lapangan dan digantikan oleh kelompok penonton',
-          'Memukul bola secara bersamaan oleh ketiga pemain sekaligus',
-          'Menghentikan permainan untuk mencatat skor selama lima menit',
-          'Melakukan rotasi posisi antaranggota kelompok'
-        ],
-        correctIndex: 3,
-        explanation: 'Langkah ke-3 Aktivitas 1.7 (halaman 29) menyatakan bahwa setelah tiga sentuhan (receive, set, smash), pemain melakukan rotasi posisi.'
-      },
-      {
-        number: 18,
-        chapter: 'Bab 2 • Hal. 60–61',
-        topic: 'Alasan Rotasi Peran dalam Liga Kelas',
-        stimulus: 'Bacalah kutipan infografik Liga Kelas (halaman 60) berikut:\n“Dalam pembelajaran Liga Kelas ini, kamu tidak akan selalu menjadi pemain saja. Selama satu musim pembelajaran, kamu akan berganti peran agar bisa merasakan pengalaman dari berbagai sudut pandang. Mengapa harus berganti peran?\n• Supaya kamu mengerti jalannya pertandingan tidak hanya dari lapangan, tetapi juga dari pinggir lapangan dan meja pencatat skor.\n• Supaya kamu lebih menghargai kerja tim, karena setiap peran sama pentingnya.\n• Supaya kamu mempunyai banyak keterampilan, mulai dari teknik, strategi, kepemimpinan, pencatatan data, sampai membuat laporan pertandingan.”',
-        prompt: 'Berikut ini yang BUKAN merupakan alasan pentingnya rotasi peran dalam pembelajaran Liga Kelas adalah ....',
-        options: [
-          'Menghindari tugas bermain di lapangan bagi siswa yang kurang berlatih',
-          'Memahami jalannya pertandingan dari berbagai sudut pandang',
-          'Menghargai kerja tim karena menyadari setiap peran sama pentingnya',
-          'Mengembangkan beragam keterampilan mulai dari teknik hingga pencatatan data'
-        ],
-        correctIndex: 0,
-        explanation: 'Rotasi peran bertujuan memperkaya sudut pandang, menumbuhkan rasa saling menghargai antarperan, dan melatih beragam keterampilan; bukan untuk menghindari bermain.'
+        explanation: 'Gonore (kencing nanah) disebabkan oleh bakteri Neisseria gonorrhoeae dengan gejala khas keluarnya cairan nanah dari saluran kencing.'
       },
       {
         number: 19,
-        chapter: 'Bab 2 • Hal. 88–89',
-        topic: 'Pengayaan Bab 2 (Aplikasi Coach Tactic Board)',
-        stimulus: 'Bacalah kutipan Pengayaan Bab 2 (halaman 88–89) berikut:\n“Mencoba Aplikasi Strategi Futsal Coach Tactic Board.\nLangkah 2: Membuat Strategi.\n1. Buka aplikasi: pilih Lapangan Futsal.\n2. Seret ikon pemain (lingkaran berwarna) ke posisi yang diinginkan. Gunakan panah untuk menunjukkan arah pergerakan pemain atau bola.\n3. Atur strategi: (a) Menyerang (contoh: passing satu-dua, rotasi 3–2, crossing), (b) Bertahan (contoh: man to man marking, zona bertahan).”',
-        prompt: 'Fungsi simbol panah saat merancang strategi permainan pada aplikasi Coach Tactic Board adalah ....',
+        type: 'single',
+        topic: 'Materi Genetik (L3)',
+        stimulus: 'Dalam inti sel eukariotik terdapat struktur benang-benang kromatin yang memadat saat pembelahan sel menjadi kromosom. Di dalam kromosom terdapat untai ganda heliks DNA yang memiliki segmen-segmen fungsional tertentu.',
+        prompt: 'Hubungan yang tepat antara kromosom, DNA, dan gen dalam pewarisan sifat adalah ....',
         options: [
-          'Menghapus seluruh ikon pemain dari layar lapangan futsal',
-          'Menghitung otomatis jumlah pelanggaran yang dilakukan wasit',
-          'Menunjukkan arah pergerakan pemain atau arah aliran bola',
-          'Mengubah warna seragam tim lawan secara acak'
-        ],
-        correctIndex: 2,
-        explanation: 'Pada Langkah 2 poin 2 (halaman 89) dijelaskan: “Gunakan panah untuk menunjukkan arah pergerakan pemain atau bola.”'
-      },
-      {
-        number: 20,
-        chapter: 'Bab 1 • Hal. 4',
-        topic: 'Bola Voli (Integrasi Gerak dalam Situasi Nyata)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Atau saat bermain voli, kamu melihat bola meluncur rendah ke arahmu. Dalam waktu sepersekian detik, kamu harus memutuskan, apakah bola itu perlu di-passing, atau justru dibiarkan keluar karena terlihat akan melewati garis. Keputusan yang kamu ambil dapat langsung mengubah arah permainan tim. Gerakan yang kamu lakukan bukan sekadar hasil latihan teknik dasar. Gerakan tersebut juga merupakan hasil dari kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh dengan presisi tinggi. Inilah yang disebut integrasi gerak dalam situasi nyata.”',
-        prompt: 'Pengertian “integrasi gerak dalam situasi nyata” berdasarkan bacaan tersebut adalah ....',
-        options: [
-          'Kemampuan menghafal seluruh peraturan pertandingan bola voli sebelum bertanding',
-          'Perpaduan teknik dasar dengan kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh secara presisi',
-          'Latihan fisik berulang-ulang tanpa melibatkan pengambilan keputusan taktis di lapangan',
-          'Gerakan membiarkan setiap bola yang datang dari arah lawan jatuh di lapangan sendiri'
+          'Gen tersusun atas beberapa kromosom yang membungkus untai DNA di luar inti sel',
+          'Kromosom tersusun atas molekul DNA yang terpintal pada protein histon, sedangkan gen adalah segmen DNA pembawa kode sifat tertentu',
+          'DNA merupakan bagian terkecil di dalam gen yang tidak memengaruhi sifat keturunan',
+          'Kromosom hanya ditemukan pada sel kelamin, sedangkan DNA hanya ada pada sel tubuh'
         ],
         correctIndex: 1,
-        explanation: 'Integrasi gerak dalam situasi nyata didefinisikan pada halaman 4 sebagai gerakan yang lahir dari perpaduan teknik dasar, kemampuan membaca situasi permainan, mengambil keputusan cepat, dan mengatur tubuh dengan presisi tinggi.'
-      },
-      {
-        number: 21,
-        chapter: 'Bab 1 • Hal. 20',
-        topic: 'Tahapan Menguasai Gerak Lanjutan Kompleks',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Sebagai siswa IX, kamu dapat belajar sampai ke tahap gerak lanjutan kompleks dengan cara sebagai berikut:\n1. Menguasai gerakan dasar terlebih dahulu.\n2. Berlatih menggabungkan dua gerakan sekaligus.\n3. Berlatih dalam permainan nyata.\n4. Mengulang latihan secara rutin.\n5. Belajar dari contoh (menonton video permainan atau melihat teman bermain).”',
-        prompt: 'Langkah paling awal yang harus ditempuh siswa kelas IX untuk mencapai tahap gerak lanjutan kompleks adalah ....',
-        options: [
-          'Langsung mengikuti turnamen antarkota tanpa latihan dasar',
-          'Meniru gerakan tersulit atlet profesional tanpa pengulangan latihan',
-          'Hanya menonton video pertandingan tanpa pernah mempraktikkannya di lapangan',
-          'Menguasai gerakan dasar terlebih dahulu seperti cara memukul, melangkah, atau melompat dengan benar'
-        ],
-        correctIndex: 3,
-        explanation: 'Langkah pertama pada halaman 20 adalah menguasai gerakan dasar terlebih dahulu (misalnya memukul, melangkah, atau melompat dengan benar).'
-      },
-      {
-        number: 22,
-        chapter: 'Bab 2 • Hal. 69',
-        topic: 'Bulu Tangkis & Futsal (Latihan Strategi Peran Pemain)',
-        stimulus: 'Bacalah kutipan Aktivitas 2.7 (Latihan untuk Peran Pemain) berikut:\n“2. Latihan Strategi Menyerang:\n• Jika olahraga perorangan (contoh: bulu tangkis): Mengarahkan bola/shuttlecock ke area kosong lawan, variasi pukulan cepat-lambat untuk memecah fokus lawan.\n• Jika olahraga beregu (contoh: futsal, basket): Latihan pola serangan (passing cepat, kombinasi gerak tanpa bola, dan penempatan pemain di area kunci).\n3. Latihan Strategi Bertahan:\n• Perorangan: Mengantisipasi serangan lawan dengan footwork cepat dan pengembalian bola yang memaksa lawan ke posisi sulit.\n• Beregu: Menutup ruang serang lawan, menjaga jarak antarpemain, dan memblokir jalur operan.”',
-        prompt: 'Strategi menyerang yang dilatih oleh pemain pada cabang olahraga perorangan seperti bulu tangkis adalah ....',
-        options: [
-          'Mengarahkan shuttlecock ke area kosong lawan serta melakukan variasi pukulan cepat-lambat untuk memecah fokus lawan',
-          'Menutup ruang tembak lawan dan memblokir jalur operan antarpemain',
-          'Melakukan operan pendek satu-dua di area sayap lapangan',
-          'Menjaga jarak antarpemain di depan garis gawang sendiri'
-        ],
-        correctIndex: 0,
-        explanation: 'Pada Aktivitas 2.7 halaman 69 dijelaskan strategi menyerang olahraga perorangan (bulu tangkis): mengarahkan bola/shuttlecock ke area kosong lawan dan variasi pukulan cepat-lambat.'
-      },
-      {
-        number: 23,
-        chapter: 'Bab 1 • Hal. 12',
-        topic: 'Sepak Bola / Futsal (Kombinasi & Rangkaian Gerak)',
-        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.8 & 1.9) berikut:\n“1. Futsal:\nKombinasi Gerak: Menerima bola → Menggiring → Mengoper ke teman.\nRangkaian Gerak: Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang.”',
-        prompt: 'Berdasarkan bagan tersebut, urutan rangkaian gerak dasar saat menyentuh/mengoper bola dalam futsal adalah ....',
-        options: [
-          'Sentuh bola dengan kaki bagian dalam → Tarik kaki → Posisi awal → Gerakan seimbang',
-          'Gerakan seimbang → Posisi awal → Sentuh bola dengan ujung kaki → Tarik kaki',
-          'Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang',
-          'Tarik kaki → Gerakan seimbang → Posisi awal → Sentuh bola dengan tumit'
-        ],
-        correctIndex: 2,
-        explanation: 'Sesuai Gambar 1.9 pada halaman 12, urutan rangkaian gerak dalam futsal adalah: Posisi awal → Tarik kaki → Sentuh bola dengan kaki bagian dalam → Gerakan seimbang.'
-      },
-      {
-        number: 24,
-        chapter: 'Bab 2 • Hal. 47 & 50',
-        topic: 'Strategi Bermain dalam Tim',
-        stimulus: 'Bacalah kutipan pembuka Bab 2 buku PJOK berikut:\n“Apakah memungkinkan sebuah tim dapat menang dalam permainan bukan karena paling kuat, melainkan tim menerapkan strategi bermain yang baik? Kesuksesan besar lahir dari rencana yang baik dan kekompakan tim.”',
-        prompt: 'Pesan utama yang ditekankan pada pembuka Bab 2 mengenai faktor kemenangan sebuah tim adalah ....',
-        options: [
-          'Hanya tim yang memiliki pemain bertubuh paling besar yang pasti memenangkan pertandingan',
-          'Tim dapat meraih kemenangan berkat penerapan strategi bermain yang cerdas, perencanaan baik, dan kekompakan tim',
-          'Kemampuan individu satu bintang lapangan jauh lebih menentukan daripada kerja sama tim',
-          'Kemenangan sepenuhnya bergantung pada faktor keberuntungan tanpa perlu latihan strategi'
-        ],
-        correctIndex: 1,
-        explanation: 'Bab 2 menekankan bahwa sebuah tim dapat menang bukan semata karena paling kuat secara fisik, melainkan karena menerapkan strategi bermain yang baik dan kekompakan tim.'
-      },
-      {
-        number: 25,
-        chapter: 'Bab 1 • Hal. 37',
-        topic: 'Ketepatan Gerak dalam Olahraga Permainan',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kontrol tubuh yang baik menjadi dasar penting untuk mencapai ketepatan gerak. Ketepatan gerak berarti kemampuanmu untuk melakukan gerakan secara tepat sasaran dan sesuai waktu. Misalnya, menembak bola ke ring dengan sudut yang benar, mengoper bola ke arah yang tepat, atau bergerak ke posisi kosong sebelum lawan menyadari.”',
-        prompt: 'Dua unsur utama yang menjadi tolok ukur “ketepatan gerak” berdasarkan kutipan tersebut adalah ....',
-        options: [
-          'Kekuatan otot maksimal dan suara aba-aba yang keras',
-          'Kecepatan berlari lurus dan ketahanan menahan napas',
-          'Kelenturan sendi tubuh dan lamanya waktu pemanasan',
-          'Tepat sasaran dan sesuai waktu (timing)'
-        ],
-        correctIndex: 3,
-        explanation: 'Pada halaman 37 dijelaskan secara tegas: “Ketepatan gerak berarti kemampuanmu untuk melakukan gerakan secara tepat sasaran dan sesuai waktu.”'
+        explanation: 'Secara hierarkis dari besar ke kecil: inti sel memuat kromosom, kromosom tersusun atas pilinan DNA dan protein histon, dan segmen DNA yang mengodekan sifat disebut gen.'
       },
       {
         number: 26,
-        chapter: 'Bab 1 • Hal. 8',
-        topic: 'Bulu Tangkis (Kombinasi Step-and-Hit)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Step-and-Hit dilakukan dalam permainan bulu tangkis. Saat bermain bulu tangkis, pemain sering kali melakukan langkah cepat (step) untuk mendekati shuttlecock, lalu langsung melakukan pukulan (hit). Kombinasi gerakan ini disebut step-and-hit. Gerakannya terlihat sederhana, tetapi memerlukan koordinasi antara kaki dan tangan agar pemain bisa tepat waktu memukul shuttlecock. Jika langkahnya terlambat atau ayunannya tidak pas, pukulan bisa meleset atau tidak bertenaga. Step-and-hit membantu pemain tetap agresif dan responsif dalam permainan yang cepat seperti bulu tangkis.”',
-        prompt: 'Dampak yang terjadi apabila langkah kaki pemain terlambat saat melakukan teknik step-and-hit adalah ....',
+        type: 'single',
+        topic: 'Struktur Atom (L3)',
+        stimulus: 'Sebuah model atom netral unsur Natrium memiliki nomor atom 11 dan nomor massa 23 (²³₁₁Na).',
+        prompt: 'Jumlah proton, elektron, dan neutron pada atom netral tersebut secara berturut-turut adalah ....',
         options: [
-          'Pukulan dapat meleset atau menjadi tidak bertenaga',
-          'Shuttlecock akan melambung lebih tinggi dan sulit dijangkau lawan',
-          'Koordinasi antara kaki dan tangan otomatis menjadi lebih seimbang',
-          'Pemain memperoleh tambahan poin karena menghemat tenaga'
+          '11 proton, 11 elektron, dan 12 neutron',
+          '11 proton, 12 elektron, dan 11 neutron',
+          '12 proton, 11 elektron, dan 23 neutron',
+          '23 proton, 11 elektron, dan 12 neutron'
         ],
         correctIndex: 0,
-        explanation: 'Dalam teks halaman 8 disebutkan dengan jelas: “Jika langkahnya terlambat atau ayunannya tidak pas, pukulan bisa meleset atau tidak bertenaga.”'
+        explanation: 'Nomor atom (Z) = 11 menunjukkan jumlah proton = 11 dan pada atom netral elektron = 11. Jumlah neutron = Nomor massa - Nomor atom = 23 - 11 = 12 neutron.'
       },
       {
         number: 27,
-        chapter: 'Bab 2 • Hal. 64',
-        topic: 'Lima Peran Liga Kelas: Wasit dan Skorer',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“c. Wasit: Wasit adalah penjaga keadilan dalam permainan. Tugas wasit meliputi memimpin jalannya pertandingan, meniup peluit saat pelanggaran terjadi, dan mengambil keputusan dengan tenang serta tegas.\nd. Skorer: Skorer bertanggung jawab mencatat hasil pertandingan, mencatat skor, dan mencatat statistik penting lainnya seperti jumlah pelanggaran atau poin individu. Tanpa skorer, tidak ada catatan resmi pertandingan.”',
-        prompt: 'Perbedaan tugas utama antara Wasit dan Skorer dalam Liga Kelas adalah ....',
+        type: 'single',
+        topic: 'Muatan Listrik & Listrik Statis (L3)',
+        stimulus: 'Sebatang penggaris plastik yang awalnya netral digosokkan secara searah berulang kali menggunakan kain wol kering.',
+        prompt: 'Perpindahan partikel subatomik dan jenis muatan yang terbentuk setelah penggosokan adalah ....',
         options: [
-          'Wasit mencatat statistik pelanggaran di buku, sedangkan Skorer meniup peluit di tengah lapangan',
-          'Wasit mewawancarai pemain setelah laga, sedangkan Skorer menyusun formasi serangan',
-          'Wasit memimpin jalannya pertandingan dan mengambil keputusan aturan secara adil, sedangkan Skorer mencatat skor, hasil, dan statistik pertandingan secara teliti',
-          'Wasit membuat poster identitas tim, sedangkan Skorer memimpin pemanasan tim'
+          'Proton berpindah dari penggaris plastik ke kain wol sehingga penggaris bermuatan negatif',
+          'Elektron berpindah dari kain wol ke penggaris plastik sehingga penggaris bermuatan negatif dan kain wol bermuatan positif',
+          'Elektron berpindah dari penggaris plastik ke kain wol sehingga penggaris bermuatan positif',
+          'Neutron berpindah dari kain wol ke penggaris plastik sehingga keduanya bermuatan netral'
         ],
-        correctIndex: 2,
-        explanation: 'Wasit bertugas menjaga keadilan dan memimpin jalannya pertandingan sesuai aturan, sementara Skorer bertugas mencatat skor, hasil, dan statistik pertandingan.'
+        correctIndex: 1,
+        explanation: 'Saat plastik digosok dengan kain wol, elektron dari kain wol berpindah ke penggaris plastik. Akibatnya penggaris kelebihan elektron (bermuatan negatif) dan kain wol kekurangan elektron (bermuatan positif).'
       },
       {
         number: 28,
-        chapter: 'Bab 1 • Hal. 22–23',
-        topic: 'Bola Basket & Sepak Bola (Crossover Dribble & Kecerdasan Kinestetik)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Contoh gerak lanjutan kompleks pada Bola Basket: Crossover dribble, lalu melompat dan menembak sambil menghindari blok lawan. Mata, tangan, kaki, dan keseimbangan tubuh harus bekerja serempak.\nManfaat yang tidak kalah penting, latihan ini membuat otak dan tubuhmu makin terhubung. Kamu menjadi lebih sadar terhadap aktivitas yang dilakukan tubuh sendiri. Inilah yang disebut kecerdasan kinestetik, yaitu kemampuan untuk mengontrol dan memahami gerakan tubuh.”',
-        prompt: 'Berdasarkan bacaan tersebut, pengertian dari “kecerdasan kinestetik” adalah ....',
+        type: 'single',
+        topic: 'Interaksi Muatan Listrik (L3)',
+        stimulus: 'Terdapat empat buah bola bermuatan listrik P, Q, R, dan S yang digantung berdekatan:\n• Bola P menarik bola Q.\n• Bola Q menolak bola R.\n• Bola R menarik bola S.\nDiketahui bola S bermuatan listrik NEGATIF (–).',
+        prompt: 'Jenis muatan listrik pada bola P, Q, dan R secara berturut-turut adalah ....',
         options: [
-          'Kemampuan menghafal seluruh rumus matematika dan fisika olahraga',
-          'Kemampuan untuk mengontrol dan memahami gerakan tubuh sendiri karena otak dan tubuh terhubung',
-          'Kemampuan berbicara lantang untuk mengkritik kesalahan rekan satu tim',
-          'Kemampuan berlari kencang tanpa memerlukan koordinasi mata dan keseimbangan'
+          'P positif (+), Q negatif (–), dan R negatif (–)',
+          'P negatif (–), Q positif (+), dan R positif (+)',
+          'P positif (+), Q positif (+), dan R negatif (–)',
+          'P negatif (–), Q negatif (–), dan R positif (+)'
         ],
         correctIndex: 1,
-        explanation: 'Pada halaman 23 didefinisikan bahwa kecerdasan kinestetik adalah kemampuan untuk mengontrol dan memahami gerakan tubuh.'
+        explanation: 'S bermuatan (–). Karena R menarik S, maka R bermuatan (+). Karena Q menolak R, maka Q sejenis dengan R yaitu (+). Karena P menarik Q, maka P berlawanan dengan Q yaitu (–). Jadi P(–), Q(+), R(+).'
       },
       {
         number: 29,
-        chapter: 'Bab 1 • Hal. 17–18',
-        topic: 'Sepak Bola / Futsal (Aktivitas 1.2 Game Futsal Serang Terus)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aturan Mini Game (Aktivitas 1.2 Game Futsal Serang Terus!):\n1. Permainan 4 vs 4 atau 5 vs 5.\n2. Bola dimulai dari tengah lapangan.\n3. Setiap tim harus melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (contoh: dribble → oper → shoot).\nFokus yang Diamati: Apakah kalian dapat menggabungkan gerakan seperti dribble + oper dengan benar? Apakah tim mampu menyusun pola serangan yang mengalir (rangkaian gerak)? Bagaimana kerja sama dan pergerakan tanpa bola?”',
-        prompt: 'Syarat sah mencetak gol dalam aturan Mini Game Futsal pada Aktivitas 1.2 adalah ....',
+        type: 'single',
+        topic: 'Prinsip Kerja Elektroskop (L3)',
+        stimulus: 'Sebuah elektroskop berada dalam keadaan netral (kedua daun elektroskop menguncup). Kemudian, sebuah batang kaca yang bermuatan POSITIF (+) didekatkan pada kepala elektroskop tanpa menyentuhnya.',
+        prompt: 'Keadaan muatan pada kepala dan daun elektroskop akibat peristiwa induksi tersebut adalah ....',
         options: [
-          'Pemain langsung menendang bola ke gawang dari garis tengah tanpa mengoper',
-          'Gol hanya boleh dicetak menggunakan sundulan kepala di dalam kotak penalti',
-          'Seluruh pemain bertahan di depan gawang sendiri selama 5 menit penuh',
-          'Setiap tim melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (misalnya dribble → oper → shoot)'
-        ],
-        correctIndex: 3,
-        explanation: 'Aturan nomor 3 pada halaman 17 menyatakan bahwa setiap tim harus melakukan minimal satu kombinasi gerak dan satu rangkaian serangan sebelum mencetak gol (contoh: dribble → oper → shoot).'
-      },
-      {
-        number: 30,
-        chapter: 'Bab 2 • Hal. 81–82',
-        topic: 'Analisis Klasemen Akhir Liga Futsal Kelas IX Merdeka',
-        stimulus: 'Bacalah data Klasemen Akhir Liga Futsal Kelas IX Merdeka (halaman 81–82):\n1. Macan FC: Main 3, Menang 2, Seri 1, Kalah 0, GM 8, GK 4, SG +4, Poin 7.\n2. Harimau FC: Main 3, Menang 1, Seri 1, Kalah 1, GM 3, GK 4, SG -1, Poin 4.\n3. Singa FC: Main 3, Menang 1, Seri 0, Kalah 2, GM 4, GK 6, SG -2, Poin 3.\n4. Elang FC: Main 3, Menang 1, Seri 0, Kalah 2, GM 3, GK 6, SG -3, Poin 3.',
-        prompt: 'Berdasarkan tabel klasemen tersebut, alasan Singa FC menempati peringkat ke-3 di atas Elang FC meskipun keduanya memiliki jumlah poin yang sama (3 poin) adalah ....',
-        options: [
-          'Singa FC unggul dalam selisih gol (SG -2 berbanding -3) dan produktivitas gol memasukkan (GM 4 berbanding 3)',
-          'Singa FC memiliki jumlah pertandingan lebih sedikit daripada Elang FC',
-          'Singa FC pernah mengalahkan Macan FC pada pekan pertama pertandingan',
-          'Elang FC mendapatkan pengurangan poin karena pelanggaran kartu merah'
+          'Kepala elektroskop bermuatan negatif (–), daun elektroskop bermuatan positif (+), dan kedua daun membuka (mekar)',
+          'Kepala elektroskop bermuatan positif (+), daun elektroskop bermuatan negatif (–), dan kedua daun tetap menguncup',
+          'Seluruh bagian elektroskop bermuatan positif (+) karena proton dari batang kaca berpindah ke daun',
+          'Tidak terjadi pemisahan muatan karena batang kaca tidak menyentuh kepala elektroskop'
         ],
         correctIndex: 0,
-        explanation: 'Sesuai aturan klasemen (halaman 80–82), jika poin sama (3 poin), peringkat ditentukan oleh selisih gol (SG Singa FC -2 lebih baik daripada Elang FC -3) serta gol memasukkan (4 berbanding 3).'
+        explanation: 'Batang kaca (+) menarik elektron dari daun menuju kepala elektroskop sehingga kepala menjadi bermuatan (–) dan kedua daun kekurangan elektron menjadi bermuatan (+), lalu saling tolak-menolak (mekar).'
+      },
+      // Tambahan 5 soal PG (untuk melengkapi 20 PG sesuai kisi-kisi)
+      {
+        number: 20,
+        type: 'single',
+        topic: 'Bioteknologi Konvensional (L2)',
+        stimulus: 'Dalam proses pembuatan tempe, kedelai yang telah direbus dan dikupas kulit arinya dicampur dengan ragi yang mengandung jamur Rhizopus oryzae lalu diperam selama 24–48 jam.',
+        prompt: 'Peran utama jamur Rhizopus oryzae dalam proses fermentasi pembuatan tempe adalah ....',
+        options: [
+          'Menghasilkan benang-benang hifa (miselium) yang mengikat biji kedelai serta enzim protease yang menguraikan protein kompleks menjadi asam amino',
+          'Mengubah gula pada kedelai menjadi gas metana dan alkohol kadar tinggi',
+          'Menghasilkan antibodi monoklonal untuk membunuh bakteri pembusuk kedelai',
+          'Menyisipkan gen tahan hama ke dalam kromosom biji kedelai'
+        ],
+        correctIndex: 0,
+        explanation: 'Hifa jamur Rhizopus oryzae mengikat keping-keping kedelai menjadi kompak dan menghasilkan enzim yang mencerna protein menjadi senyawa lebih sederhana.'
       },
       {
-        number: 31,
-        chapter: 'Bab 1 • Hal. 9',
-        topic: 'Perbedaan Kombinasi Gerak dan Rangkaian Gerak',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Kombinasi gerak merupakan penggabungan dua atau lebih gerak dasar dalam satu tindakan atau momen tertentu. Fokusnya adalah gerakan yang saling melengkapi dalam satu aksi. Adapun rangkaian gerak adalah serangkaian kombinasi gerak yang dilakukan secara berurutan dan terencana. Fokusnya ada pada alur atau urutan gerakan yang saling terhubung tanpa jeda.”',
-        prompt: 'Perbedaan mendasar antara kombinasi gerak dan rangkaian gerak menurut bacaan tersebut terletak pada ....',
+        number: 21,
+        type: 'single',
+        topic: 'Jenis Bioteknologi (L2)',
+        stimulus: 'Perhatikan daftar produk bioteknologi berikut:\n1. Yoghurt\n2. Insulin manusia hasil rekayasa bakteri E. coli\n3. Kecap manis\n4. Tanaman kapas Bt tahan serangga',
+        prompt: 'Produk yang termasuk bioteknologi MODERN karena melibatkan manipulasi materi genetik (DNA rekombinan) adalah ....',
         options: [
-          'Kombinasi gerak hanya dilakukan pada olahraga perorangan, sedangkan rangkaian gerak pada olahraga beregu',
-          'Kombinasi gerak memerlukan jeda istirahat lama, sedangkan rangkaian gerak tidak memerlukan latihan',
-          'Kombinasi gerak berfokus pada penggabungan gerak yang saling melengkapi dalam satu aksi, sedangkan rangkaian gerak berfokus pada alur urutan gerakan terencana yang terhubung tanpa jeda',
-          'Kombinasi gerak menggunakan alat bantu bola, sedangkan rangkaian gerak tidak menggunakan alat apa pun'
+          '1 dan 2',
+          '1 dan 3',
+          '2 dan 4',
+          '3 dan 4'
         ],
         correctIndex: 2,
-        explanation: 'Bacaan halaman 9 membedakan keduanya: kombinasi gerak berfokus pada gerak yang saling melengkapi dalam satu aksi/momen, sedangkan rangkaian gerak berfokus pada alur atau urutan gerakan berurutan yang saling terhubung tanpa jeda.'
+        explanation: 'Insulin bakteri (2) dan kapas transgenik Bt (4) menggunakan teknik rekayasa genetika/DNA rekombinan (bioteknologi modern), sedangkan yoghurt dan kecap adalah fermentasi konvensional.'
       },
       {
-        number: 32,
-        chapter: 'Bab 2 • Hal. 65',
-        topic: 'Lima Peran Liga Kelas: Jurnalis Tim',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“e. Jurnalis Tim: Sebagai jurnalis tim, kamu bertugas mencatat jalannya pertandingan, menulis laporan, mewawancarai pemain, dan merekam momen-momen penting. Kamu bisa menulisnya dalam bentuk artikel, poster, bahkan video singkat. Jurnalis harus jeli, kritis, dan mempunyai rasa ingin tahu tinggi.”',
-        prompt: 'Tugas utama yang dijalankan oleh siswa yang berperan sebagai Jurnalis Tim adalah ....',
+        number: 22,
+        type: 'single',
+        topic: 'Penerapan Bioteknologi di Berbagai Bidang (L2)',
+        stimulus: 'Bakteri Thiobacillus ferrooxidans dimanfaatkan dalam industri pertambangan untuk memisahkan logam tembaga dari bijihnya melalui proses bioleaching.',
+        prompt: 'Pemanfaatan mikroorganisme tersebut termasuk penerapan bioteknologi di bidang ....',
         options: [
-          'Menentukan pergantian pemain dan memberi instruksi taktik saat time out',
-          'Mencatat jalannya pertandingan, mewawancarai pemain, merekam momen penting, dan menyusun laporan/publikasi',
-          'Memutuskan sah atau tidaknya gol dan memberikan kartu peringatan',
-          'Mengesahkan rekapitulasi poin klasemen akhir liga di papan tulis'
+          'Kesehatan dan kedokteran',
+          'Pengolahan pangan',
+          'Lingkungan dan pertambangan',
+          'Peternakan hewan unggas'
         ],
-        correctIndex: 1,
-        explanation: 'Sesuai bacaan halaman 65, jurnalis tim bertugas mencatat jalannya pertandingan, menulis laporan, mewawancarai pemain, dan merekam momen penting.'
+        correctIndex: 2,
+        explanation: 'Bioleaching logam menggunakan Thiobacillus ferrooxidans merupakan penerapan bioteknologi di bidang lingkungan dan pertambangan yang ramah lingkungan.'
       },
       {
-        number: 33,
-        chapter: 'Bab 1 • Hal. 28',
-        topic: 'Sepak Bola / Futsal (Aktivitas 1.6 Zona Tembak)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Aktivitas 1.6 Permainan 3 vs 3 Zona Tembak: Pergerakan Menyerang dan Bertahan.\nLangkah-langkah: Buatlah lapangan mini dengan zona tembak di depan gawang. Dua tim bermain dalam sesi 3 lawan 3. Gol dinyatakan sah jika ditembak dari zona tembak dengan jarak kurang lebih 5 meter dari gawang. Penilaian berdasarkan efektivitas serangan dan koordinasi tim.”',
-        prompt: 'Ketentuan agar sebuah gol dinyatakan sah pada permainan 3 vs 3 Zona Tembak di Aktivitas 1.6 adalah ....',
+        number: 24,
+        type: 'single',
+        topic: 'Pewarisan Sifat Monohibrid (L3)',
+        stimulus: 'Persilangan antara tanaman kacang ercis berbiji bulat homozigot (BB) dengan tanaman berbiji kisut homozigot (bb) menghasilkan keturunan pertama (F1) seluruhnya berbiji bulat heterozigot (Bb).',
+        prompt: 'Jika sesama keturunan F1 (Bb × Bb) disilangkan, perbandingan fenotipe bulat : kisut pada keturunan F2 adalah ....',
         options: [
-          'Bola ditembakkan dari luar garis tengah lapangan yang berjarak lebih dari 15 meter',
-          'Bola digiring masuk melewati garis gawang tanpa boleh ditendang',
-          'Gol dicetak melalui tendangan penalti setelah peluit akhir berbunyi',
-          'Bola ditembakkan dari dalam zona tembak dengan jarak kurang lebih 5 meter dari gawang'
+          '1 : 1',
+          '2 : 1',
+          '3 : 1',
+          '1 : 2 : 1'
         ],
-        correctIndex: 3,
-        explanation: 'Langkah ke-3 Aktivitas 1.6 (halaman 28) menetapkan bahwa gol dinyatakan sah jika ditembak dari zona tembak dengan jarak kurang lebih 5 meter dari gawang.'
-      },
-      {
-        number: 34,
-        chapter: 'Bab 1 • Hal. 3 & 7',
-        topic: 'Konsep Dasar Gerak (Linier, Kurvilinier, Angular)',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Ingatlah kembali materi pelajaran di kelas VIII tentang mengefektifkan gerak. Pada bab tersebut, kamu mempelajari berbagai jenis gerak seperti gerak linier (lari sprint), gerak kurvilinier (lintasan bola saat shooting), dan gerak angular (ayunan lengan saat melempar). Misalnya, saat kamu berlari lalu melempar bola, dalam gerak itu terjadi kombinasi antara gerak linier (lari) dan gerak angular (melempar).”',
-        prompt: 'Berdasarkan bacaan tersebut, pasangan jenis gerak dan contohnya yang paling tepat adalah ....',
-        options: [
-          'Gerak linier: lari sprint; Gerak kurvilinier: lintasan bola saat shooting; Gerak angular: ayunan lengan saat melempar',
-          'Gerak linier: ayunan lengan saat melempar; Gerak angular: lari sprint',
-          'Gerak kurvilinier: lari sprint; Gerak linier: lintasan bola saat shooting',
-          'Gerak angular: lintasan parabola bola voli; Gerak kurvilinier: sikap diam berdiri tegak'
-        ],
-        correctIndex: 0,
-        explanation: 'Bacaan menyebutkan secara eksplisit: gerak linier (lari sprint), gerak kurvilinier (lintasan bola saat shooting), dan gerak angular (ayunan lengan saat melempar).'
+        correctIndex: 2,
+        explanation: 'Persilangan Bb × Bb menghasilkan genotipe 1 BB : 2 Bb : 1 bb. Karena B dominan terhadap b, fenotipe bulat (BB, Bb) : kisut (bb) = 3 : 1.'
       },
       {
         number: 35,
-        chapter: 'Bab 2 • Hal. 53–57',
-        topic: 'Pertimbangan Memilih Cabang Olahraga Liga Kelas',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Untuk olahraga perorangan seperti bulu tangkis atau tenis meja, kompetisi dapat dilaksanakan lebih efisien karena setiap pertandingan hanya melibatkan dua orang dan durasinya lebih singkat. Dengan sistem eliminasi tunggal dan dua meja atau lapangan kecil, seluruh pertandingan untuk 36 siswa bisa selesai dalam empat hingga lima pertemuan. Sementara itu, olahraga beregu seperti futsal, basket, atau bola tangan membutuhkan ruang lebih luas serta waktu pertandingan yang lebih panjang. Jika menggunakan format liga (round-robin) dengan empat tim, dibutuhkan lima hingga enam pertemuan.”',
-        prompt: 'Tiga pertimbangan utama yang harus didiskusikan bersama guru sebelum menentukan cabang olahraga Liga Kelas adalah ....',
+        type: 'single',
+        topic: 'Penerapan Listrik Statis dalam Kehidupan (L3)',
+        stimulus: 'Pada cerobong asap pabrik modern dipasang alat pengendap elektrostatis (electrostatic precipitator) yang terdiri atas kawat bermuatan negatif dan pelat logam bermuatan positif.',
+        prompt: 'Prinsip kerja listrik statis pada alat tersebut sehingga asap yang keluar menjadi bersih adalah ....',
         options: [
-          'Harga seragam tim, merek sepatu olahraga, dan warna bola pertandingan',
-          'Cuaca di luar kota, jadwal siaran televisi, dan jumlah hadiah piala',
-          'Jumlah siswa (peserta), ketersediaan waktu pelajaran, dan fasilitas/lapangan sekolah',
-          'Tinggi badan siswa, berat badan siswa, dan nilai rapor semester lalu'
+          'Partikel abu/jelaga diberi muatan negatif oleh kawat sehingga ditarik dan menempel pada pelat logam bermuatan positif',
+          'Partikel abu dipanaskan dengan arus listrik kuat hingga menguap menjadi gas oksigen',
+          'Pelat logam menolak semua partikel asap agar kembali turun ke tungku pembakaran',
+          'Kawat dan pelat logam memiliki muatan sejenis sehingga partikel debu saling bertumbukan dan hancur'
         ],
-        correctIndex: 2,
-        explanation: 'Pada halaman 53, 54, dan 56 dijelaskan bahwa sebelum memilih olahraga Liga Kelas perlu mempertimbangkan jumlah siswa/peserta, waktu pelajaran yang tersedia, dan fasilitas sekolah.'
+        correctIndex: 0,
+        explanation: 'Partikel polutan dalam asap diberi muatan negatif saat melewati kawat, lalu ditarik oleh pelat pengumpul yang bermuatan positif (hukum tarik-menarik muatan berlawanan).'
+      },
+
+      // --- 15 SOAL PILIHAN GANDA KOMPLEKS (LEBIH DARI SATU JAWABAN BENAR) ---
+      {
+        number: 6,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Peta Risiko Bencana (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Pada peta risiko bencana suatu kabupaten:\n• Zona Merah: Wilayah lereng curam dengan tanah gembur dan curah hujan tinggi.\n• Zona Kuning: Wilayah dataran rendah di bantaran sungai besar.\n• Zona Hijau: Wilayah dataran tinggi landai dengan vegetasi hutan lebat.',
+        prompt: 'Pilihlah DUA kesimpulan interpretasi risiko wilayah yang tepat berdasarkan peta tersebut!',
+        options: [
+          'Zona Merah memiliki tingkat kerawanan paling tinggi terhadap bencana tanah longsor.',
+          'Zona Kuning sangat aman dari ancaman banjir luapan air sungai saat musim hujan.',
+          'Zona Kuning memiliki risiko tinggi mengalami banjir genangan/luapan apabila debit sungai meningkat.',
+          'Zona Hijau merupakan wilayah paling rawan mengalami tsunami pesisir.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Lereng curam + hujan tinggi (Zona Merah) berisiko tinggi longsor; dataran rendah bantaran sungai (Zona Kuning) berisiko banjir.'
       },
       {
-        number: 36,
-        chapter: 'Bab 1 • Hal. 13',
-        topic: 'Pencak Silat (Kombinasi & Rangkaian Gerak)',
-        stimulus: 'Bacalah bagan teks buku PJOK (Gambar 1.14 & 1.15) berikut:\n“4. Pencak Silat:\nKombinasi Gerak: Kuda-kuda → Tangkisan → Pukulan.\nRangkaian Gerak: Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali.”',
-        prompt: 'Berdasarkan bacaan tersebut, urutan rangkaian gerak teknik pukulan dalam pencak silat yang benar adalah ....',
+        number: 7,
+        type: 'complex',
+        requiredCount: 3,
+        topic: 'Strategi Mitigasi Gempa Bumi (PGK • Pilih 3 Jawaban Benar)',
+        stimulus: 'Kasus: Sekolah berada di zona rawan gempa bumi tektonik dan siswa sedang berada di dalam ruang kelas lantai dua saat guncangan kuat tiba-tiba terjadi.',
+        prompt: 'Pilihlah TIGA tindakan mitigasi yang paling tepat dilakukan sebelum dan saat terjadi gempa bumi!',
         options: [
-          'Pukul ke depan → Kuda-kuda → Tangan siap → Tarik kembali',
-          'Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali',
-          'Tangan siap → Tarik kembali → Kuda-kuda → Pukul ke depan',
-          'Kuda-kuda → Pukul ke depan → Tarik kembali → Tangan siap'
+          'Berlindung di bawah meja yang kokoh sambil melindungi kepala dan leher saat guncangan berlangsung (Drop, Cover, Hold On).',
+          'Berlari berdesakan menuruni tangga darurat dan menggunakan lift saat gedung masih berguncang hebat.',
+          'Menjauhi jendela kaca, lemari tinggi, dan benda gantung yang berpotensi jatuh menimpa tubuh.',
+          'Mengikuti simulasi evakuasi berkala dan mengenali jalur evakuasi serta titik kumpul aman sebelum bencana terjadi.',
+          'Segera berdiri tepat di bawah tiang listrik atau dinding bangunan tinggi di luar kelas.'
         ],
-        correctIndex: 1,
-        explanation: 'Pada Gambar 1.15 halaman 13 tertulis urutan rangkaian gerak pencak silat: Kuda-kuda → Tangan siap → Pukul ke depan → Tarik kembali.'
+        correctIndices: [0, 2, 3],
+        explanation: 'Mitigasi sebelum gempa meliputi simulasi dan pengenalan jalur evakuasi; saat gempa berlangsung lakukan perlindungan diri di bawah meja kokoh dan jauhi kaca/benda mudah jatuh.'
+      },
+      {
+        number: 8,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Solusi Perubahan Iklim (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Data inventarisasi emisi menunjukkan sektor transportasi berbahan bakar fosil dan alih fungsi hutan menjadi penyumbang terbesar gas rumah kaca di wilayah perkotaan.',
+        prompt: 'Pilihlah DUA alternatif tindakan ilmiah yang paling efektif untuk menekan laju perubahan iklim!',
+        options: [
+          'Beralih menggunakan transportasi umum massal, sepeda, atau kendaraan listrik berbasis energi terbarukan.',
+          'Memperluas pembukaan lahan hutan untuk memperbanyak kawasan industri berbahan bakar batu bara.',
+          'Melakukan penghijauan kota (urban forest) dan reboisasi untuk meningkatkan penyerapan gas CO₂ melalui fotosintesis.',
+          'Meningkatkan penggunaan pendingin ruangan berbahan CFC di setiap gedung.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Pengurangan emisi kendaraan fosil dan peningkatan tutupan vegetasi penyerap karbon secara ilmiah menurunkan konsentrasi gas rumah kaca.'
+      },
+      {
+        number: 14,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Perbandingan Mitosis dan Meiosis (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Tabel perbandingan pembelahan sel menunjukkan perbedaan jumlah pembelahan, sifat kromosom sel anakan, dan lokasi terjadinya.',
+        prompt: 'Pilihlah DUA pernyataan perbandingan yang benar antara pembelahan mitosis dan meiosis!',
+        options: [
+          'Mitosis menghasilkan dua sel anakan yang identik secara genetik dan bersifat diploid (2n), sedangkan meiosis menghasilkan empat sel anakan haploid (n).',
+          'Mitosis terjadi pada sel kelamin (gamet), sedangkan meiosis terjadi pada sel tubuh untuk pertumbuhan.',
+          'Meiosis melibatkan dua kali tahapan pembelahan (Meiosis I dan Meiosis II) dan terjadi pindah silang pada profase I.',
+          'Baik mitosis maupun meiosis menghasilkan sel anakan dengan jumlah kromosom dua kali lipat dari induknya.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Mitosis terjadi di sel somatik menghasilkan 2 sel anakan diploid (2n) identik; meiosis terjadi di sel gonad melalui 2 tahap pembelahan menghasilkan 4 sel haploid (n).'
+      },
+      {
+        number: 15,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Struktur & Fungsi Organ Reproduksi (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Perhatikan keterkaitan antara bagian organ reproduksi laki-laki dan perannya dalam proses reproduksi.',
+        prompt: 'Pilihlah DUA pasangan nama organ reproduksi laki-laki beserta fungsinya yang tepat!',
+        options: [
+          'Testis; berfungsi memproduksi sel sperma dan hormon testosteron.',
+          'Epididimis; tempat penyimpanan sementara dan pematangan sel sperma hingga mampu bergerak.',
+          'Vas deferens; kelenjar yang menghasilkan cairan basa penetral asam urine di uretra.',
+          'Skrotum; saluran tempat keluarnya sel telur dari ovarium.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Testis memproduksi sperma dan testosteron, sedangkan epididimis merupakan tempat pematangan dan penyimpanan sementara sperma.'
+      },
+      {
+        number: 16,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Fertilisasi & Perkembangan Embrio (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Data tahapan reproduksi manusia:\n1. Peleburan inti sel sperma dan inti sel ovum membentuk zigot.\n2. Zigot membelah menjadi morula dan blastokista lalu tertanam (implantasi) dan berkembang menjadi janin.',
+        prompt: 'Pilihlah DUA pasangan peristiwa dan lokasi terjadinya yang benar!',
+        options: [
+          'Peristiwa 1 (fertilisasi) berlangsung di dalam saluran tuba fallopi (oviduk).',
+          'Peristiwa 1 (fertilisasi) berlangsung di dalam rongga vagina.',
+          'Peristiwa 2 (implantasi dan perkembangan embrio/janin) berlangsung pada dinding endometrium rahim (uterus).',
+          'Peristiwa 2 (perkembangan janin) berlangsung di dalam kelenjar ovarium.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Fertilisasi normal terjadi di tuba fallopi, sedangkan zigot yang berkembang menjadi embrio akan berimplantasi dan tumbuh di endometrium uterus (rahim).'
+      },
+      {
+        number: 17,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Dampak Perilaku Berisiko Kesehatan Reproduksi (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Kasus: Pergaulan bebas dan perilaku seksual berisiko di kalangan remaja dapat memicu penularan infeksi menular seksual (IMS) serta kehamilan tidak diinginkan.',
+        prompt: 'Pilihlah DUA pernyataan yang tepat mengenai dampak dan upaya pencegahan perilaku berisiko tersebut!',
+        options: [
+          'Perilaku seksual berisiko dapat menularkan virus HIV penyebab AIDS yang melemahkan sistem kekebalan tubuh.',
+          'Penyakit menular seksual dapat sembuh dengan sendirinya tanpa pemeriksaan medis asalkan mengonsumsi vitamin.',
+          'Upaya pencegahan yang efektif meliputi penguatan nilai moral/agama, menjauhi pergaulan bebas, dan mengisi waktu dengan kegiatan positif.',
+          'Penggunaan jarum suntik secara bergantian tidak berkaitan dengan penularan penyakit sistem reproduksi dan darah.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'HIV/AIDS menular melalui hubungan seksual berisiko dan jarum suntik tidak steril; pencegahan terbaik adalah menjauhi perilaku berisiko dan memperkuat edukasi/moral.'
+      },
+      {
+        number: 18,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Tanda Pubertas & Peran Hormon (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Tabel perubahan fisik remaja pada masa pubertas menunjukkan munculnya ciri kelamin sekunder pada laki-laki maupun perempuan.',
+        prompt: 'Pilihlah DUA pernyataan yang benar mengenai hubungan tanda pubertas dengan hormon reproduksi!',
+        options: [
+          'Pada laki-laki, hormon testosteron memicu tumbuhnya jakun, suara membesar, dan bidang dada melebar.',
+          'Pada perempuan, hormon estrogen dan progesteron memicu perkembangan payudara serta melebarnya pinggul.',
+          'Hormon estrogen pada laki-laki berfungsi memicu terjadinya mimpi basah pertama kali.',
+          'Hormon testosteron pada perempuan berfungsi mengatur peluruhan dinding rahim setiap bulan.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Testosteron mengatur ciri kelamin sekunder pria (jakun, suara berat, dada bidang), sedangkan estrogen dan progesteron mengatur ciri kelamin sekunder wanita dan siklus menstruasi.'
+      },
+      {
+        number: 23,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Manfaat dan Risiko Bioteknologi Modern (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Penerapan tanaman transgenik (GMO) tahan hama dan herbisida telah meningkatkan produktivitas panen secara signifikan, namun juga memunculkan kajian bioetika dan ekologi.',
+        prompt: 'Pilihlah DUA pernyataan yang tepat mengenai manfaat dan potensi risiko bioteknologi modern!',
+        options: [
+          'Manfaat: Mengurangi penggunaan pestisida kimia sintetis dan meningkatkan hasil panen pangan.',
+          'Risiko: Berpotensi mengganggu keseimbangan ekosistem jika serbuk sari tanaman transgenik mengawini tumbuhan liar (polusi gen) serta memicu alergi pada individu sensitif.',
+          'Manfaat: Menjamin seluruh spesies serangga penyerbuk di alam berkembang biak lebih cepat.',
+          'Risiko: Menyebabkan tanaman transgenik tidak dapat melakukan proses fotosintesis.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Tanaman transgenik unggul dalam produktivitas dan ketahanan hama, tetapi memiliki risiko ekologis seperti berkurangnya keanekaragaman hayati/polusi gen dan potensi alergi.'
+      },
+      {
+        number: 25,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Hubungan Pewarisan Sifat & Bioteknologi (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Kasus: Para peneliti mengidentifikasi gen tahan kekeringan dari bakteri tanah, kemudian menyisipkannya ke dalam genom tanaman padi unggul melalui teknik rekayasa genetika.',
+        prompt: 'Pilihlah DUA penjelasan ilmiah yang menghubungkan konsep pewarisan sifat dengan kasus bioteknologi tersebut!',
+        options: [
+          'Gen merupakan unit pembawa sifat yang dapat diekspresikan meskipun dipindahkan antarspesies berbeda (transgenik).',
+          'Sifat tahan kekeringan yang telah terintegrasi ke dalam DNA tanaman padi akan diwariskan ke keturunannya melalui pembelahan sel.',
+          'Penyisipan gen hanya mengubah bentuk daun sementara tanpa memengaruhi susunan DNA dalam inti sel.',
+          'Teknik rekayasa genetika hanya dapat dilakukan pada organisme yang memiliki jumlah kromosom sama persis.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Kode genetik bersifat universal sehingga gen unggul dari spesies lain dapat disisipkan ke DNA tanaman target dan diwariskan ke generasi berikutnya.'
+      },
+      {
+        number: 30,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Faktor yang Memengaruhi Gaya Coulomb (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Berdasarkan persamaan Hukum Coulomb: F = k · (q₁ · q₂) / r², besar gaya elektrostatis antar dua muatan dipengaruhi oleh besar masing-masing muatan dan jarak pisahnya.',
+        prompt: 'Pilihlah DUA hubungan yang benar mengenai faktor-faktor yang memengaruhi besar gaya Coulomb!',
+        options: [
+          'Besar gaya Coulomb berbanding lurus dengan hasil kali besar kedua muatan listrik (q₁ dan q₂).',
+          'Besar gaya Coulomb berbanding terbalik dengan kuadrat jarak antara kedua muatan (r²).',
+          'Semakin jauh jarak kedua muatan, gaya tarik atau tolak listriknya menjadi semakin besar.',
+          'Konstanta Coulomb (k) nilainya selalu berubah-ubah bergantung pada warna benda bermuatan.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Sesuai rumus F = k·q₁·q₂/r², F sebanding dengan besar muatan (q₁·q₂) dan berbanding terbalik dengan kuadrat jarak (r²).'
+      },
+      {
+        number: 31,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Perubahan Jarak pada Hukum Coulomb (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Dua buah muatan titik terpisah pada jarak r menghasilkan gaya tolak-menolak sebesar F = 36 N.',
+        prompt: 'Pilihlah DUA pernyataan yang benar apabila jarak kedua muatan diubah!',
+        options: [
+          'Jika jarak diperbesar menjadi 2 kali semula (2r), gaya Coulomb menjadi ¼ F yaitu 9 N.',
+          'Jika jarak diperbesar menjadi 3 kali semula (3r), gaya Coulomb menjadi 1/9 F yaitu 4 N.',
+          'Jika jarak diperkecil menjadi ½ kali semula (½r), gaya Coulomb menjadi 18 N.',
+          'Jika jarak diperbesar menjadi 2 kali semula, gaya Coulomb meningkat menjadi 72 N.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Karena F ∝ 1/r²: saat jarak = 2r, F₂ = 36 / 2² = 36 / 4 = 9 N. Saat jarak = 3r, F₂ = 36 / 3² = 36 / 9 = 4 N.'
+      },
+      {
+        number: 32,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Analisis Perhitungan Gaya Coulomb (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Diketahui dua muatan q₁ = +4 × 10⁻⁶ C dan q₂ = –6 × 10⁻⁶ C terpisah pada jarak r = 20 cm (0,2 m) di udara dengan konstanta k = 9 × 10⁹ N·m²/C².',
+        prompt: 'Pilihlah DUA pernyataan analisis hasil perhitungan yang benar!',
+        options: [
+          'Besar gaya listrik yang bekerja pada kedua muatan adalah 5,4 N.',
+          'Jenis interaksi yang terjadi antara kedua muatan adalah tarik-menarik karena berlawanan tanda.',
+          'Besar gaya listrik yang bekerja adalah 1,08 N dengan arah tolak-menolak.',
+          'Satuan internasional untuk gaya Coulomb adalah Coulomb (C).'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'F = (9×10⁹ × 4×10⁻⁶ × 6×10⁻⁶) / (0,2)² = (216 × 10⁻³) / 0,04 = 0,216 / 0,04 = 5,4 N. Karena q₁ (+) dan q₂ (–), interaksinya tarik-menarik.'
+      },
+      {
+        number: 33,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Pemberian Muatan Secara Induksi (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Sebuah bola logam konduktor netral berdiri di atas penyangga isolator. Bola tersebut hendak diberi muatan POSITIF (+) secara permanen melalui metode induksi menggunakan batang ebonit bermuatan NEGATIF (–).',
+        prompt: 'Pilihlah DUA tahapan dan akibat distribusi muatan yang benar dalam proses induksi tersebut!',
+        options: [
+          'Mendekatkan batang ebonit (–) ke bola logam menyebabkan elektron bebas di dalam bola tertolak menjauh ke sisi berlawanan.',
+          'Menghubungkan sisi jauh bola logam ke tanah (grounding) saat batang ebonit masih didekatkan membuat elektron mengalir ke bumi sehingga bola bermuatan positif (+).',
+          'Menyentuhkan langsung batang ebonit (–) ke bola logam akan membuat bola bermuatan positif (+).',
+          'Melepaskan batang ebonit terlebih dahulu sebelum memutus kabel grounding akan mempertahankan muatan positif pada bola.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Induksi muatan positif menggunakan benda negatif dilakukan dengan mendekatkan batang (–), melakukan grounding agar elektron mengalir ke bumi, memutus grounding, lalu menjauhkan batang induktor.'
+      },
+      {
+        number: 34,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Diagram Arah Gaya Interaksi Muatan (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Pada diagram garis medan listrik dua muatan titik A dan B, tampak garis-garis gaya listrik keluar dari muatan A dan masuk menuju muatan B, dengan arah vektor gaya F_AB dan F_BA saling mendekat.',
+        prompt: 'Pilihlah DUA kesimpulan yang tepat berdasarkan representasi diagram tersebut!',
+        options: [
+          'Muatan A bermuatan listrik positif (+) dan muatan B bermuatan listrik negatif (–).',
+          'Kedua muatan mengalami interaksi tarik-menarik dengan besar gaya F_AB sama besar tetapi berlawanan arah dengan F_BA.',
+          'Kedua muatan sama-sama bermuatan negatif sehingga garis medan masuk ke keduanya.',
+          'Besar gaya yang dialami muatan yang lebih kecil selalu nol.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Garis gaya listrik selalu keluar dari muatan (+) dan masuk ke muatan (–). Karena berlawanan jenis, keduanya tarik-menarik dengan besar gaya aksi-reaksi yang sama.'
+      },
+
+      // --- 36 - 40: BENAR / SALAH PER PERNYATAAN (5 SOAL) ---
+      {
+        number: 36,
+        type: 'tf',
+        topic: 'Evaluasi Strategi Mitigasi Bencana (PGK Benar/Salah • L4)',
+        stimulus: 'Kasus: Kelurahan Sukamaju merupakan wilayah pesisir padat penduduk yang berada di zona megathrust (rawan gempa dan tsunami) dengan waktu tiba gelombang tsunami diperkirakan 20 menit setelah gempa.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan prioritas mitigasi bencana berikut!',
+        statements: [
+          {
+            text: 'Pembangunan jalur evakuasi vertikal (gedung tinggi tahan gempa) dan rambu arah evakuasi menuju dataran tinggi merupakan prioritas utama.',
+            answer: true
+          },
+          {
+            text: 'Masyarakat disarankan menunggu informasi resmi hingga 30 menit di bibir pantai setelah gempa kuat sebelum melakukan evakuasi mandiri.',
+            answer: false
+          },
+          {
+            text: 'Penanaman sabuk hijau hutan mangrove di pesisir dapat membantu meredam energi gelombang sebelum mencapai permukiman.',
+            answer: true
+          }
+        ],
+        explanation: '1) Benar, waktu tiba 20 menit menuntut jalur evakuasi cepat dan tempat evakuasi vertikal. 2) Salah, gempa kuat di pesisir adalah peringatan dini alami untuk segera evakuasi mandiri tanpa menunggu 30 menit. 3) Benar, sabuk hijau mangrove meredam energi gelombang.'
       },
       {
         number: 37,
-        chapter: 'Bab 2 • Hal. 85–87',
-        topic: 'Puncak Penghargaan Liga Kelas',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Puncak penghargaan menjadi sarana untuk memberikan penghormatan kepada seluruh peran yang ada dalam liga. Tidak hanya pemain yang tampil di lapangan, tetapi juga pelatih yang memberi strategi, wasit yang menjaga jalannya pertandingan, skorer yang teliti mencatat hasil, hingga jurnalis yang mendokumentasikan momen-momen penting. Kategori penghargaan (Tabel 2.7): Juara Liga, Top Skor, Pemain Terbaik (MVP), Pemain Paling Sportif, Pelatih Inspiratif, Wasit Teradil, Skorer Teliti, Jurnalis Kreatif, Tim Paling Kompak, Identitas Tim Terbaik.”',
-        prompt: 'Tujuan utama diberikannya penghargaan untuk seluruh peran (termasuk pelatih, wasit, skorer, dan jurnalis) pada acara Puncak Penghargaan Liga Kelas adalah ....',
-        options: [
-          'Menunjukkan bahwa peran pemain di lapangan jauh lebih mulia daripada peran pendukung',
-          'Memilih siswa yang berhak dibebaskan dari ujian praktik semester berikutnya',
-          'Menentukan satu tim yang paling berkuasa di sekolah',
-          'Menghargai kontribusi setiap siswa di semua peran sehingga menumbuhkan rasa bangga, kebersamaan, dan motivasi'
+        type: 'tf',
+        topic: 'Keterkaitan Siklus Menstruasi & Hormon (PGK Benar/Salah • L4)',
+        stimulus: 'Diagram siklus menstruasi 28 hari menampilkan empat fase utama: Fase Menstruasi (hari 1–5), Fase Folikuler/Proliferasi (hari 6–13), Fase Ovulasi (hari 14), dan Fase Luteal/Sekretori (hari 15–28).',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan hubungan fase, hormon, dan peristiwa reproduksi berikut!',
+        statements: [
+          {
+            text: 'Pada fase menstruasi (hari 1–5), kadar hormon estrogen dan progesteron menurun drastis sehingga dinding endometrium meluruh.',
+            answer: true
+          },
+          {
+            text: 'Pada fase luteal (hari 15–28), korpus luteum menghasilkan hormon progesteron untuk mempertahankan ketebalan endometrium persiapan implantasi.',
+            answer: true
+          },
+          {
+            text: 'Hormon FSH (Follicle Stimulating Hormone) berfungsi menghambat pematangan folikel di dalam ovarium.',
+            answer: false
+          }
         ],
-        correctIndex: 3,
-        explanation: 'Bacaan halaman 85 menjelaskan bahwa penghargaan menyeluruh membuat setiap siswa merasa dihargai kontribusinya, menumbuhkan rasa bangga, kebersamaan, dan motivasi.'
+        explanation: '1) Benar, turunnya progesteron dan estrogen memicu peluruhan endometrium. 2) Benar, progesteron menjaga ketebalan dinding rahim. 3) Salah, FSH justru merangsang pertumbuhan dan pematangan folikel.'
       },
       {
         number: 38,
-        chapter: 'Bab 1 • Hal. 23–24',
-        topic: 'Bola Basket (Studi Kasus Aktivitas 1.4)',
-        stimulus: 'Bacalah studi kasus buku PJOK berikut:\n“Andi sedang bermain basket dalam pertandingan sekolah. Saat ia menerima operan dari temannya, Andi langsung berlari ke ring. Namun, saat akan melakukan lay-up, Andi tersandung sehingga bola tidak masuk. Beberapa temannya mengatakan bahwa Andi terlalu terburu-buru dan tidak melihat posisi lawan.”',
-        prompt: 'Berdasarkan prinsip gerak lanjutan kompleks, faktor utama penyebab kegagalan Andi saat melakukan lay-up adalah ....',
-        options: [
-          'Kurangnya koordinasi tubuh, kontrol kecepatan (terlalu terburu-buru), serta tidak membaca situasi posisi lawan',
-          'Ring basket terlalu tinggi untuk dijangkau oleh pemain tingkat SMP',
-          'Bola basket yang digunakan terlalu berat untuk digiring menuju ring',
-          'Rekan satu tim memberikan operan bola yang terlalu lambat'
+        type: 'tf',
+        topic: 'Evaluasi Bioteknologi Modern (PGK Benar/Salah • L4)',
+        stimulus: 'Kasus: Pembuatan hormon insulin manusia menggunakan bakteri Escherichia coli yang telah disisipi gen pengode insulin manusia melalui teknik plasmid rekombinan.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan evaluatif mengenai prinsip ilmiah, manfaat, dan risiko kasus tersebut!',
+        statements: [
+          {
+            text: 'Prinsip ilmiah yang digunakan adalah pemotongan gen insulin menggunakan enzim restriksi dan penyambungannya ke plasmid bakteri menggunakan enzim ligase.',
+            answer: true
+          },
+          {
+            text: 'Manfaat utamanya adalah produksi insulin dalam jumlah besar, cepat, murni, dan meminimalkan risiko reaksi alergi dibandingkan insulin hewan.',
+            answer: true
+          },
+          {
+            text: 'Bakteri hasil rekayasa genetika boleh langsung dibuang ke saluran air umum tanpa sterilisasi karena pasti mati di luar laboratorium.',
+            answer: false
+          }
         ],
-        correctIndex: 0,
-        explanation: 'Andi terburu-buru (kurang kontrol tubuh/koordinasi) dan tidak melihat posisi lawan (kurang membaca situasi/strategi), sehingga kehilangan keseimbangan dan tersandung.'
+        explanation: '1) Benar (enzim restriksi untuk memotong, ligase untuk menyambung). 2) Benar (insulin rekombinan identik dengan insulin manusia). 3) Salah, limbah mikroorganisme transgenik wajib disterilisasi sesuai standar keamanan hayati (biosafety).'
       },
       {
         number: 39,
-        chapter: 'Bab 2 • Hal. 76–78',
-        topic: 'Membangun Antusiasme Tim dalam Liga Kelas',
-        stimulus: 'Bacalah kutipan teks buku PJOK berikut:\n“Antusiasme merupakan rasa semangat, gembira, dan kemauan besar untuk terlibat aktif dalam kegiatan. Antusiasme tidak hanya soal berteriak kencang, tetapi soal sikap positif, saling mendukung, dan menjaga sportivitas di setiap momen pertandingan. Langkah menumbuhkan antusiasme: (a) Menciptakan identitas tim, (b) Menyusun yel-yel dan slogan, (c) Mengadakan pemanasan seru, (d) Memberi dukungan di luar lapangan saat tim lain bermain, (e) Merayakan setiap momen.”',
-        prompt: 'Wujud antusiasme yang tepat ketika giliran tim lain sedang bertanding di lapangan adalah ....',
-        options: [
-          'Mengejek kesalahan pemain lawan agar mental bertanding mereka jatuh',
-          'Meninggalkan area lapangan dan sibuk bermain gawai di dalam kelas',
-          'Memberikan sorakan positif, tepuk tangan, atau mengibarkan atribut tim untuk mempererat hubungan antartim',
-          'Memprotes setiap keputusan wasit dari luar garis lapangan'
+        type: 'tf',
+        topic: 'Evaluasi Penyelesaian Masalah Gaya Coulomb (PGK Benar/Salah • L4)',
+        stimulus: 'Dua buah muatan q₁ dan q₂ terpisah pada jarak r mengalami gaya Coulomb sebesar F.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap kesimpulan perubahan besar gaya Coulomb berikut!',
+        statements: [
+          {
+            text: 'Jika besar muatan q₁ dijadikan 2 kali semula dan q₂ dijadikan 3 kali semula pada jarak tetap, gaya Coulomb menjadi 6F.',
+            answer: true
+          },
+          {
+            text: 'Jika besar kedua muatan masing-masing dijadikan 2 kali semula dan jaraknya juga diperbesar menjadi 2 kali semula, besar gaya Coulomb tetap F.',
+            answer: true
+          },
+          {
+            text: 'Jika salah satu muatan diperbesar 4 kali semula dan jarak diperkecil menjadi ½ kali semula, gaya Coulomb menjadi 8F.',
+            answer: false
+          }
         ],
-        correctIndex: 2,
-        explanation: 'Poin (d) pada halaman 78 menjelaskan: “Saat giliran tim lain bermain, tetap berikan sorakan positif, tepuk tangan, atau kibarkan atribut tim.”'
+        explanation: '1) Benar: (2 × 3) / 1² = 6F. 2) Benar: (2 × 2) / 2² = 4 / 4 = 1F (tetap). 3) Salah: 4 / (½)² = 4 / ¼ = 16F (bukan 8F).'
       },
       {
         number: 40,
-        chapter: 'Bab 1 • Hal. 41',
-        topic: 'Sepak Bola / Futsal (Aturan Dasar Uji Kompetensi Bab 1)',
-        stimulus: 'Bacalah kutipan aturan dasar permainan Futsal (Uji Kompetensi Bab 1, halaman 41) berikut:\n“a. Permainan Futsal:\n• Bola dimainkan hanya dengan kaki di lapangan datar.\n• Sliding tackle dilarang demi keselamatan.\n• Jika bola keluar garis samping, permainan dilanjutkan dengan tendangan ke dalam menggunakan kaki.\n• Gol hanya sah jika bola benar-benar melewati garis gawang.”',
-        prompt: 'Berdasarkan aturan dasar futsal pada Uji Kompetensi Bab 1 tersebut, cara melanjutkan permainan apabila bola keluar melewati garis samping lapangan adalah ....',
-        options: [
-          'Lemparan ke dalam menggunakan kedua tangan dari atas kepala',
-          'Tendangan ke dalam menggunakan kaki dari garis samping',
-          'Tendangan sudut langsung ke arah gawang lawan',
-          'Perebutan bola dijatuhkan oleh wasit di tengah lapangan'
+        type: 'tf',
+        topic: 'Evaluasi Pemanfaatan Listrik Statis (PGK Benar/Salah • L4)',
+        stimulus: 'Berbagai teknologi modern memanfaatkan prinsip kerja muatan listrik statis dan medan elektrostatis.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan evaluatif tentang prinsip kerja dan penerapan listrik statis berikut!',
+        statements: [
+          {
+            text: 'Pada pengecatan mobil elektrostatis, butiran cat diberi muatan listrik berlawanan dengan bodi logam mobil agar cat menempel merata hingga ke sudut tersembunyi.',
+            answer: true
+          },
+          {
+            text: 'Penangkal petir bekerja dengan menarik seluruh muatan awan petir ke atap rumah agar menyambar perangkat elektronik.',
+            answer: false
+          },
+          {
+            text: 'Pada mesin fotokopi, toner bermuatan listrik menempel pada bagian drum fotokonduktor yang bermuatan berlawanan sesuai pola bayangan dokumen.',
+            answer: true
+          }
         ],
-        correctIndex: 1,
-        explanation: 'Dalam permainan futsal (berbeda dengan sepak bola lapangan besar), jika bola keluar garis samping, permainan dilanjutkan dengan tendangan ke dalam menggunakan kaki (kick-in).'
+        explanation: '1) Benar (gaya tarik-menarik muatan berlawanan membuat lapisan cat sangat merata). 2) Salah, penangkal petir menyediakan jalur hambatan rendah untuk menyalurkan muatan listrik petir secara aman ke dalam tanah (grounding). 3) Benar.'
       }
     ];
 
-    /**
-     * Mengacak urutan opsi A, B, C, D pada setiap soal dengan distribusi seimbang
-     * agar posisi jawaban benar tidak menumpuk pada satu huruf tertentu.
-     */
-    function buildRandomizedQuestions() {
-      const targetSlots = [];
-      for (let i = 0; i < baseQuestionsData.length; i++) {
-        targetSlots.push(i % 4); // 10 A, 10 B, 10 C, 10 D
-      }
-      // Fisher-Yates shuffle untuk target posisi huruf kunci
-      for (let i = targetSlots.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [targetSlots[i], targetSlots[j]] = [targetSlots[j], targetSlots[i]];
-      }
+    // =========================================================================
+    // BANK SOAL SESI 2: INFORMATIKA / TIK - 35 BUTIR SESUAI CATATAN MATERI
+    // Topik: 1. Dekomposisi, 2. Abstraksi/Flowchart, 3. Pengenalan Pola,
+    //        4. AI, 5. Prompt, 6. Hoaks/Berita Palsu, 7. Etika dalam Internet,
+    //        8. Perundungan/Cyberbullying, 9. Doksing (Doxing)
+    // Durasi: 1 Jam 15 Menit (4500 detik)
+    // =========================================================================
+    const informatikaQuestionsData = [
+      // --- 1 - 20: PILIHAN GANDA BIASA (20 SOAL) ---
+      {
+        number: 1,
+        type: 'single',
+        topic: '1. Dekomposisi (Berpikir Komputasional)',
+        stimulus: 'Panitia OSIS SMPN 86 Jakarta mendapat tugas menyelenggarakan acara “Pentas Seni & Literasi Sekolah”. Agar mudah dikerjakan, ketua panitia membagi tugas besar tersebut menjadi sub-bagian kecil: divisi acara, divisi perlengkapan, divisi konsumsi, dan divisi publikasi.',
+        prompt: 'Penerapan pilar berpikir komputasional yang dilakukan oleh ketua panitia tersebut adalah ....',
+        options: [
+          'Dekomposisi (memecah masalah kompleks menjadi bagian-bagian kecil yang lebih mudah dikelola)',
+          'Abstraksi (menghilangkan seluruh detail kepanitiaan)',
+          'Doksing (menyebarkan data pribadi anggota panitia ke internet)',
+          'Pengenalan pola (meniru seluruh jadwal sekolah tahun lalu tanpa perubahan)'
+        ],
+        correctIndex: 0,
+        explanation: 'Dekomposisi adalah proses memecah persoalan besar atau kompleks menjadi sub-masalah atau komponen yang lebih kecil agar lebih mudah dianalisis dan diselesaikan.'
+      },
+      {
+        number: 2,
+        type: 'single',
+        topic: '1. Dekomposisi (Berpikir Komputasional)',
+        stimulus: 'Seorang programmer diminta membuat aplikasi belanja daring (e-commerce). Sebelum menulis kode, ia memecah sistem menjadi modul login pengguna, modul katalog produk, modul keranjang belanja, dan modul pembayaran.',
+        prompt: 'Manfaat utama penerapan teknik dekomposisi pada pengembangan perangkat lunak tersebut adalah ....',
+        options: [
+          'Membuat program menjadi lebih rumit sehingga sulit diperbaiki saat terjadi galat (error)',
+          'Memudahkan tim bekerja secara paralel, mempermudah pelacakan kesalahan (debugging), dan mempercepat penyelesaian proyek',
+          'Menghapus kebutuhan akan algoritma dan diagram alir dalam pemrograman',
+          'Mencegah pengguna lain mengakses fitur pencarian produk di dalam aplikasi'
+        ],
+        correctIndex: 1,
+        explanation: 'Dengan dekomposisi, setiap bagian kecil dapat dikerjakan, diuji, dan diperbaiki secara terpisah tanpa mengganggu keseluruhan sistem.'
+      },
+      {
+        number: 3,
+        type: 'single',
+        topic: '2. Abstraksi (Berpikir Komputasional)',
+        stimulus: 'Ketika menggunakan aplikasi peta digital (navigasi) untuk mencari rute tercepat dari rumah ke sekolah, layar peta hanya menampilkan garis jalan raya, nama jalan, dan titik kemacetan, tanpa menampilkan warna cat rumah warga atau jenis pohon di pinggir jalan.',
+        prompt: 'Konsep berpikir komputasional yang diterapkan pada tampilan peta digital tersebut adalah ....',
+        options: [
+          'Abstraksi (fokus pada informasi inti yang relevan dan mengabaikan detail yang tidak penting)',
+          'Dekomposisi (memecah jalan raya menjadi potongan-potongan pendek)',
+          'Cyberbullying (mengganggu pengguna jalan melalui media sosial)',
+          'Hoaks (menampilkan informasi rute palsu kepada pengguna)'
+        ],
+        correctIndex: 0,
+        explanation: 'Abstraksi menyaring informasi yang esensial untuk menyelesaikan masalah (rute dan kondisi lalu lintas) dan mengabaikan detail yang tidak relevan.'
+      },
+      {
+        number: 4,
+        type: 'single',
+        topic: '2. Flowchart / Diagram Alir',
+        stimulus: 'Dalam penyusunan algoritma menggunakan flowchart (diagram alir), terdapat sebuah simbol berbentuk BELAH KETUPAT (diamond) yang memiliki dua jalur keluar bertuliskan “Ya” dan “Tidak”.',
+        prompt: 'Fungsi simbol belah ketupat dalam flowchart adalah untuk menyatakan ....',
+        options: [
+          'Titik awal (Start) atau titik akhir (End) dari sebuah program',
+          'Proses pengolahan data atau perhitungan aritmetika',
+          'Pengambilan keputusan (Decision) berdasarkan kondisi logika tertentu',
+          'Proses memasukkan data (Input) atau menampilkan hasil (Output)'
+        ],
+        correctIndex: 2,
+        explanation: 'Simbol belah ketupat (Decision) digunakan untuk menguji suatu syarat/kondisi yang menghasilkan percabangan logika (Ya/Benar atau Tidak/Salah).'
+      },
+      {
+        number: 5,
+        type: 'single',
+        topic: '2. Flowchart / Diagram Alir',
+        stimulus: 'Perhatikan urutan simbol flowchart program pengecekan kelulusan nilai ujian:\n[Mulai] → [Input Nilai] → <Apakah Nilai ≥ 75?> → Jika Ya: [Cetak “Lulus”], Jika Tidak: [Cetak “Remedial”] → [Selesai].',
+        prompt: 'Simbol flowchart yang tepat digunakan untuk bagian [Mulai] dan [Input Nilai] secara berurutan adalah ....',
+        options: [
+          'Persegi panjang dan belah ketupat',
+          'Terminator (oval/kapsul) dan jajar genjang',
+          'Jajar genjang dan lingkaran kecil',
+          'Belah ketupat dan persegi panjang'
+        ],
+        correctIndex: 1,
+        explanation: 'Mulai/Selesai menggunakan simbol Terminator (oval/kapsul), sedangkan Input/Output menggunakan simbol Jajar Genjang.'
+      },
+      {
+        number: 6,
+        type: 'single',
+        topic: '3. Pengenalan Pola (Pattern Recognition)',
+        stimulus: 'Perhatikan deret bilangan berikut:\n3, 7, 11, 15, 19, [ X ]',
+        prompt: 'Melalui proses pengenalan pola (pattern recognition), nilai yang tepat untuk mengisi [ X ] beserta aturan polanya adalah ....',
+        options: [
+          '21, karena setiap suku ditambah 2',
+          '22, karena setiap suku ditambah 3',
+          '23, karena setiap suku selalu bertambah 4 dari suku sebelumnya',
+          '25, karena setiap suku dikali 2 lalu dikurangi 5'
+        ],
+        correctIndex: 2,
+        explanation: 'Selisih antarbilangan berurutan selalu tetap yaitu +4 (3+4=7, 7+4=11, 11+4=15, 15+4=19), sehingga suku berikutnya adalah 19 + 4 = 23.'
+      },
+      {
+        number: 7,
+        type: 'single',
+        topic: '3. Pengenalan Pola (Pattern Recognition)',
+        stimulus: 'Sebuah toko buku mencatat bahwa setiap hari Sabtu dan Minggu penjualan buku komik dan novel remaja selalu meningkat dua kali lipat dibandingkan hari Senin hingga Jumat.',
+        prompt: 'Keputusan bisnis paling tepat berdasarkan hasil pengenalan pola data penjualan tersebut adalah ....',
+        options: [
+          'Menutup toko pada hari Sabtu dan Minggu agar karyawan dapat beristirahat',
+          'Menambah stok rak buku komik dan novel remaja menjelang akhir pekan serta menyiapkan kasir tambahan',
+          'Mengurangi jumlah buku novel remaja pada hari Sabtu karena pasti tidak laku',
+          'Menghapus seluruh catatan transaksi penjualan mingguan'
+        ],
+        correctIndex: 1,
+        explanation: 'Pengenalan pola membantu memprediksi lonjakan permintaan pada akhir pekan sehingga toko dapat menyiapkan stok dan layanan secara optimal.'
+      },
+      {
+        number: 8,
+        type: 'single',
+        topic: '4. Kecerdasan Artifisial (AI)',
+        stimulus: 'Kecerdasan Artifisial (Artificial Intelligence / AI) saat ini banyak diterapkan pada fitur pengenalan wajah (face unlock) di ponsel pintar, rekomendasi tontonan video, hingga asisten virtual.',
+        prompt: 'Pengertian paling tepat mengenai Kecerdasan Artifisial (AI) adalah ....',
+        options: [
+          'Perangkat keras komputer yang hanya berfungsi untuk menyimpan berkas dokumen tanpa koneksi listrik',
+          'Cabang ilmu komputer yang merancang sistem agar mampu meniru kemampuan kognitif manusia seperti belajar dari data, mengenali pola, dan mengambil keputusan',
+          'Jaringan kabel serat optik yang menghubungkan satu komputer ke komputer lain di ruang laboratorium',
+          'Peraturan perundang-undangan yang melarang penggunaan internet di lingkungan sekolah'
+        ],
+        correctIndex: 1,
+        explanation: 'AI adalah teknologi kecerdasan buatan yang memungkinkan mesin/sistem komputer belajar dari data (machine learning), menalar, dan menyelesaikan tugas layaknya kecerdasan manusia.'
+      },
+      {
+        number: 9,
+        type: 'single',
+        topic: '4. Kecerdasan Artifisial (AI)',
+        stimulus: 'Seorang siswa menggunakan AI generatif untuk mencari referensi rangkuman materi sejarah. Namun, setelah diperiksa pada buku paket resmi, ternyata terdapat tanggal peristiwa yang keliru pada jawaban AI tersebut (fenomena halusinasi AI).',
+        prompt: 'Sikap bijak dan kritis yang harus diterapkan pelajar saat memanfaatkan teknologi AI adalah ....',
+        options: [
+          'Menyalin mentah-mentah seluruh jawaban AI tanpa membacanya kembali',
+          'Selalu memverifikasi dan mengecek ulang fakta yang dihasilkan AI dengan sumber buku ajar atau referensi terpercaya',
+          'Menganggap bahwa jawaban AI selalu 100% benar lebih dari buku pelajaran',
+          'Menyerahkan seluruh tugas sekolah kepada AI tanpa proses belajar mandiri'
+        ],
+        correctIndex: 1,
+        explanation: 'AI dapat menghasilkan informasi yang tidak akurat (halusinasi), sehingga pengguna wajib bersikap kritis dan memverifikasi hasil AI dengan sumber tepercaya.'
+      },
+      {
+        number: 10,
+        type: 'single',
+        topic: '5. Teknik Menulis Prompt AI',
+        stimulus: 'Perhatikan dua contoh instruksi (prompt) kepada AI berikut:\n• Prompt A: “Buatkan soal IPA.”\n• Prompt B: “Buatkan 5 soal pilihan ganda IPA kelas IX tentang Hukum Coulomb beserta kunci jawaban dan pembahasannya dengan bahasa yang mudah dipahami siswa SMP.”',
+        prompt: 'Alasan Prompt B menghasilkan keluaran yang jauh lebih akurat dan sesuai kebutuhan dibandingkan Prompt A adalah ....',
+        options: [
+          'Prompt B lebih pendek sehingga mesin AI tidak perlu berpikir lama',
+          'Prompt B memberikan instruksi yang spesifik, memuat konteks sasaran (kelas IX SMP), topik jelas, jumlah soal, serta format keluaran yang diinginkan',
+          'Prompt A menggunakan tanda baca titik yang dilarang oleh sistem AI',
+          'Prompt B tidak memerlukan proses pemrosesan bahasa alami'
+        ],
+        correctIndex: 1,
+        explanation: 'Prompt engineering yang baik harus jelas, spesifik, memberikan konteks peran/audiens, batasan topik, dan format hasil yang diharapkan.'
+      },
+      {
+        number: 11,
+        type: 'single',
+        topic: '5. Teknik Menulis Prompt AI',
+        stimulus: 'Rani ingin meminta AI membuatkan jadwal belajar persiapan ASAS selama 7 hari untuk mata pelajaran IPA dan Informatika, dengan durasi belajar 2 jam setiap malam.',
+        prompt: 'Rumusan prompt yang paling efektif untuk digunakan Rani adalah ....',
+        options: [
+          '“Jadwal belajar dong.”',
+          '“Tolong bantu saya.”',
+          '“Buatkan tabel jadwal belajar 7 hari untuk siswa kelas IX persiapan ASAS mapel IPA dan Informatika, durasi 2 jam setiap malam pukul 19.00–21.00, lengkap dengan target materi harian.”',
+          '“IPA dan Informatika adalah pelajaran penting di sekolah.”'
+        ],
+        correctIndex: 2,
+        explanation: 'Prompt tersebut memuat perintah jelas (buatkan tabel jadwal), durasi (7 hari, pukul 19.00–21.00), materi spesifik (IPA & Informatika), dan rincian output (target materi).'
+      },
+      {
+        number: 12,
+        type: 'single',
+        topic: '6. Hoaks / Berita Palsu',
+        stimulus: 'Sebuah pesan berantai di grup percakapan berisi berita mengejutkan tanpa mencantumkan nama penulis maupun sumber media resmi, menggunakan huruf kapital berlebihan, serta mendesak pembaca untuk segera meneruskannya ke 10 grup lain.',
+        prompt: 'Langkah pertama yang paling tepat dilakukan saat menerima pesan dengan ciri-ciri tersebut adalah ....',
+        options: [
+          'Langsung meneruskannya ke semua kontak agar menjadi orang pertama yang memberi tahu',
+          'Menahan diri untuk tidak menyebarkan, lalu memeriksa kebenaran informasi melalui situs cek fakta resmi (misalnya turnbackhoax.id atau kanal berita kredibel)',
+          'Mengubah judul berita agar terdengar lebih dramatis sebelum dibagikan ulang',
+          'Mempercayai isi pesan sepenuhnya karena dikirim oleh teman dekat'
+        ],
+        correctIndex: 1,
+        explanation: 'Prinsip “Saring sebelum Sharing”: periksa sumber berita, tanggal terbit, dan verifikasi melalui kanal pemeriksa fakta sebelum mempercayai atau membagikannya.'
+      },
+      {
+        number: 13,
+        type: 'single',
+        topic: '6. Hoaks / Berita Palsu',
+        stimulus: 'Dampak penyebaran hoaks di lingkungan masyarakat dan sekolah antara lain memicu kepanikan massal, menimbulkan perpecahan antarwarga, serta merusak reputasi seseorang atau lembaga.',
+        prompt: 'Berikut ini yang merupakan ciri-ciri umum konten hoaks (berita palsu) adalah ....',
+        options: [
+          'Menggunakan bahasa yang objektif, berimbang, dan mencantumkan narasumber yang jelas serta terverifikasi',
+          'Judul bersifat provokatif/sensasional, tidak memiliki sumber jelas, sering mencatut nama tokoh tanpa bukti, dan memancing emosi pembaca',
+          'Diterbitkan oleh lembaga jurnalistik resmi yang terdaftar di Dewan Pers',
+          'Dilengkapi data statistik valid yang dapat ditelusuri keasliannya'
+        ],
+        correctIndex: 1,
+        explanation: 'Berita palsu umumnya dirancang untuk memancing emosi lewat judul sensasional/provokatif dan tidak memiliki rujukan sumber yang dapat dipertanggungjawabkan.'
+      },
+      {
+        number: 14,
+        type: 'single',
+        topic: '7. Etika dalam Internet (Netiket)',
+        stimulus: 'Saat mengikuti diskusi di forum pembelajaran daring atau kolom komentar media sosial, setiap pengguna internet terikat oleh aturan sopan santun digital yang dikenal sebagai netiket (network etiquette).',
+        prompt: 'Perilaku yang mencerminkan penerapan etika yang baik dalam berinternet adalah ....',
+        options: [
+          'Menulis komentar menggunakan huruf kapital semua untuk membentak peserta diskusi yang berbeda pendapat',
+          'Menghargai pendapat orang lain, menggunakan bahasa yang santun, serta mencantumkan sumber ketika mengutip karya orang lain',
+          'Mengunggah foto orang lain tanpa izin untuk dijadikan bahan lelucon',
+          'Menyebarkan tautan iklan penipuan di kolom komentar tugas kelas'
+        ],
+        correctIndex: 1,
+        explanation: 'Netiket menekankan penghormatan terhadap sesama pengguna, kesantunan berbahasa, serta penghargaan terhadap hak cipta dan privasi.'
+      },
+      {
+        number: 15,
+        type: 'single',
+        topic: '7. Etika dalam Internet (Netiket)',
+        stimulus: 'Andi menemukan sebuah artikel ilmiah dan foto ilustrasi di internet yang sangat bagus untuk tugas presentasinya. Ia menyalin isi artikel tersebut dan menampilkannya seolah-olah hasil tulisannya sendiri tanpa mencantumkan nama penulis aslinya.',
+        prompt: 'Pelanggaran etika digital yang dilakukan oleh Andi disebut ....',
+        options: [
+          'Plagiarisme (penjiplakan karya tanpa menyebutkan sumber aslinya)',
+          'Dekomposisi data',
+          'Enkripsi dokumen',
+          'Autentikasi dua faktor'
+        ],
+        correctIndex: 0,
+        explanation: 'Mengambil karya, tulisan, atau gambar milik orang lain dan mengakuinya sebagai karya sendiri tanpa mencantumkan sumber merupakan tindakan plagiarisme.'
+      },
+      {
+        number: 16,
+        type: 'single',
+        topic: '8. Perundungan Digital (Cyberbullying)',
+        stimulus: 'Bima sering menerima pesan bernada hinaan, ejekan fisik, dan ancaman melalui fitur pesan langsung (direct message) serta kolom komentar akun media sosialnya secara berulang-ulang oleh beberapa akun anonim.',
+        prompt: 'Fenomena negatif di ruang digital yang dialami oleh Bima tersebut dinamakan ....',
+        options: [
+          'Cyberbullying (perundungan siber)',
+          'Cloud computing (komputasi awan)',
+          'Prompt engineering',
+          'Algoritma pemrograman'
+        ],
+        correctIndex: 0,
+        explanation: 'Cyberbullying adalah tindakan perundungan, pelecehan, penghinaan, atau intimidasi yang dilakukan secara sengaja dan berulang menggunakan perangkat digital/media sosial.'
+      },
+      {
+        number: 17,
+        type: 'single',
+        topic: '8. Perundungan Digital (Cyberbullying)',
+        stimulus: 'Seorang siswa menjadi korban cyberbullying di media sosial sehingga mengalami stres, takut berangkat ke sekolah, dan menarik diri dari pergaulan.',
+        prompt: 'Langkah paling tepat dan aman yang harus dilakukan korban saat mengalami cyberbullying adalah ....',
+        options: [
+          'Membalas ejekan pelaku dengan kata-kata kasar yang lebih kejam di kolom komentar',
+          'Menyimpan bukti tangkapan layar (screenshot), memblokir dan melaporkan akun pelaku, serta menceritakan kejadian kepada orang tua atau guru BK',
+          'Menghapus seluruh bukti percakapan dan memendam masalah sendirian',
+          'Membagikan kata sandi akun pribadi kepada pelaku agar pelaku berhenti mengejek'
+        ],
+        correctIndex: 1,
+        explanation: 'Mengumpulkan bukti digital (screenshot), memblokir/melaporkan akun pelaku pada fitur platform, serta meminta bantuan orang dewasa terpercaya (orang tua/guru) adalah langkah perlindungan terbaik.'
+      },
+      {
+        number: 18,
+        type: 'single',
+        topic: '9. Doksing (Doxing)',
+        stimulus: 'Karena kesal setelah kalah bermain gim daring, seorang pengguna mencari dan menyebarluaskan alamat rumah lengkap, nomor telepon pribadi, dan foto kartu pelajar lawannya ke forum publik tanpa izin.',
+        prompt: 'Tindakan pelanggaran privasi digital tersebut dikenal dengan istilah ....',
+        options: [
+          'Doksing (Doxing)',
+          'Phishing',
+          'Abstraksi',
+          'Coding'
+        ],
+        correctIndex: 0,
+        explanation: 'Doksing (doxing) adalah tindakan mencari, mengumpulkan, dan menyebarluaskan informasi pribadi atau rahasia seseorang di internet tanpa persetujuan pemiliknya dengan tujuan merugikan atau mempermalukan.'
+      },
+      {
+        number: 19,
+        type: 'single',
+        topic: '9. Doksing (Doxing)',
+        stimulus: 'Penyebaran data pribadi melalui praktik doksing sangat berbahaya karena dapat memicu pencurian identitas, penipuan, hingga ancaman keselamatan fisik di dunia nyata.',
+        prompt: 'Upaya pencegahan yang paling efektif agar terhindar dari risiko menjadi korban doksing adalah ....',
+        options: [
+          'Mengunggah foto kartu identitas, nomor NIK, dan jadwal lokasi harian secara terbuka di bio media sosial',
+          'Membatasi pengaturan privasi akun, tidak mengunggah dokumen pribadi sensitif secara publik, dan menggunakan kata sandi yang kuat serta autentikasi dua langkah (2FA)',
+          'Menggunakan satu kata sandi yang sama dan mudah ditebak untuk semua akun digital',
+          'Menerima semua permintaan pertemanan dari akun asing yang mencurigakan'
+        ],
+        correctIndex: 1,
+        explanation: 'Menjaga kerahasiaan data sensitif (alamat, nomor ponsel, kartu identitas) dan mengaktifkan pengaturan privasi akun mengurangi celah pelaku doksing mengumpulkan informasi pribadi.'
+      },
+      {
+        number: 20,
+        type: 'single',
+        topic: 'Integrasi Berpikir Komputasional & Literasi Digital',
+        stimulus: 'Dalam menghadapi masalah kompleks di dunia digital, siswa menggabungkan kemampuan memecah masalah (dekomposisi), menyaring informasi penting (abstraksi), mengenali pola, serta menjaga etika dan keamanan data pribadi.',
+        prompt: 'Tujuan utama mempelajari berpikir komputasional dan literasi digital di tingkat SMP adalah ....',
+        options: [
+          'Agar siswa mampu merakit komponen prosesor komputer di pabrik elektronik',
+          'Melatih cara berpikir logis, sistematis, dan kritis dalam memecahkan masalah serta menjadi warga digital yang bertanggung jawab dan aman',
+          'Menghafal seluruh kode biner dari setiap aplikasi yang terpasang di ponsel',
+          'Menggantikan seluruh interaksi sosial tatap muka dengan komunikasi di dunia maya'
+        ],
+        correctIndex: 1,
+        explanation: 'Berpikir komputasional melatih pemecahan masalah secara terstruktur, sedangkan literasi digital membekali siswa agar etis, kritis, dan aman di ruang siber.'
+      },
 
-      return baseQuestionsData.map((q, qIdx) => {
-        const correctText = q.options[q.correctIndex];
-        const distractors = q.options.filter((_, idx) => idx !== q.correctIndex);
+      // --- 21 - 30: PILIHAN GANDA KOMPLEKS (10 SOAL • PILIH 2 JAWABAN BENAR) ---
+      {
+        number: 21,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Pilar Berpikir Komputasional (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Dalam berpikir komputasional terdapat empat pilar utama: Dekomposisi, Pengenalan Pola, Abstraksi, dan Algoritma.',
+        prompt: 'Pilihlah DUA pernyataan yang tepat mengenai hubungan antara pilar berpikir komputasional dan penerapannya!',
+        options: [
+          'Dekomposisi diterapkan saat membagi pembuatan majalah dinding digital menjadi tugas penulisan artikel, desain grafis, dan penyuntingan.',
+          'Abstraksi diterapkan dengan cara memasukkan semua detail yang tidak penting agar masalah terlihat semakin rumit.',
+          'Pengenalan pola diterapkan saat dokter menganalisis kesamaan gejala klinis dari beberapa pasien untuk menentukan diagnosis penyakit.',
+          'Flowchart merupakan cara mengacak urutan langkah kerja agar komputer bekerja secara acak.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Membagi tugas proyek adalah dekomposisi, dan mengenali kesamaan gejala penyakit adalah pengenalan pola.'
+      },
+      {
+        number: 22,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Simbol & Alur Flowchart (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Perhatikan kaidah pembuatan diagram alir (flowchart) yang baik dan benar dalam informatika.',
+        prompt: 'Pilihlah DUA pernyataan yang benar mengenai aturan penyusunan flowchart!',
+        options: [
+          'Setiap flowchart harus diawali dengan simbol Terminator (Mulai) dan diakhiri dengan simbol Terminator (Selesai).',
+          'Simbol Decision (belah ketupat) hanya boleh memiliki satu garis alir keluar tanpa cabang kondisi.',
+          'Garis alir (flowline) menggunakan tanda panah untuk menunjukkan arah urutan eksekusi langkah secara jelas.',
+          'Simbol persegi panjang digunakan untuk menuliskan pernyataan mulai dan berhenti.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Flowchart wajib memiliki titik awal/akhir (Terminator) dan tanda panah arah aliran proses yang jelas; simbol Decision memiliki minimal dua cabang kondisi.'
+      },
+      {
+        number: 23,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Pengenalan Pola Data (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Perhatikan pola barisan huruf dan angka berikut:\nA1, C3, E5, G7, ...',
+        prompt: 'Pilihlah DUA pernyataan yang benar berdasarkan analisis pola tersebut!',
+        options: [
+          'Suku berikutnya setelah G7 adalah I9.',
+          'Huruf pada setiap suku selalu melompati satu huruf abjad (A ke C ke E ke G).',
+          'Angka pada setiap suku merupakan urutan bilangan genap berurutan.',
+          'Suku keenam pada barisan tersebut adalah K10.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Pola huruf melompat 1 huruf abjad (A, C, E, G, I) dan pola angka merupakan bilangan ganjil (1, 3, 5, 7, 9), sehingga suku berikutnya adalah I9.'
+      },
+      {
+        number: 24,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Pemanfaatan & Etika AI (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Penggunaan Kecerdasan Artifisial (AI) dalam bidang pendidikan memberikan banyak kemudahan bagi pelajar apabila digunakan sesuai etika akademik.',
+        prompt: 'Pilihlah DUA contoh pemanfaatan AI yang etis dan mendukung proses belajar siswa!',
+        options: [
+          'Menggunakan AI sebagai teman diskusi untuk menjelaskan konsep materi sulit dengan analogi sederhana.',
+          'Meminta AI menuliskan seluruh karya ilmiah lomba lalu mengumpulkannya atas nama pribadi tanpa proses berpikir.',
+          'Memanfaatkan AI untuk membuat latihan soal mandiri guna menguji pemahaman sebelum ujian.',
+          'Menggunakan AI untuk memanipulasi foto wajah teman menjadi konten ejekan.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Menggunakan AI sebagai tutor virtual dan pembuat soal latihan mandiri mendukung pemahaman belajar tanpa melanggar kejujuran akademik maupun privasi.'
+      },
+      {
+        number: 25,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Komponen Prompt Efektif (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Untuk mendapatkan jawaban optimal dari model AI generatif, pengguna perlu menyusun prompt yang terstruktur.',
+        prompt: 'Pilihlah DUA unsur penting yang membuat sebuah prompt menghasilkan jawaban berkualitas tinggi!',
+        options: [
+          'Menjelaskan konteks, tujuan, serta peran atau tingkat pemahaman pembaca yang dituju.',
+          'Menuliskan perintah yang sangat samar hanya satu kata tanpa keterangan apa pun.',
+          'Menentukan batasan dan format keluaran yang diinginkan (misalnya dalam bentuk poin ringkas, tabel, atau langkah berurutan).',
+          'Menggunakan singkatan tidak baku yang membingungkan makna kalimat.'
+        ],
+        correctIndices: [0, 2],
+        explanation: 'Konteks/audiens yang jelas serta spesifikasi format keluaran membuat AI menghasilkan jawaban yang terarah dan akurat.'
+      },
+      {
+        number: 26,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Identifikasi & Pencegahan Hoaks (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Beredar sebuah unggahan video di media sosial dengan narasi bahwa besok seluruh sekolah diliburkan selama satu bulan penuh tanpa surat edaran resmi dari Dinas Pendidikan.',
+        prompt: 'Pilihlah DUA tindakan verifikasi yang tepat untuk membuktikan apakah informasi tersebut hoaks atau fakta!',
+        options: [
+          'Mengecek situs web resmi atau akun media sosial terverifikasi milik Dinas Pendidikan dan sekolah.',
+          'Menanyakan langsung kebenaran informasi tersebut kepada wali kelas atau pihak sekolah.',
+          'Segera membagikan video tersebut ke grup keluarga agar semua orang panik.',
+          'Melihat jumlah tanda suka (like) pada video; jika banyak berarti pasti berita resmi.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Verifikasi dilakukan melalui kanal resmi instansi terkait (Dinas Pendidikan/sekolah) dan konfirmasi kepada pihak berwenang (wali kelas).'
+      },
+      {
+        number: 27,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Etika dalam Internet / Netiket (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Setiap aktivitas yang kita lakukan di internet meninggalkan jejak digital (digital footprint) yang dapat dilihat orang lain di masa depan.',
+        prompt: 'Pilihlah DUA pernyataan yang mencerminkan tanggung jawab dan etika dalam berinternet!',
+        options: [
+          'Berpikir matang sebelum mengunggah status, foto, atau komentar karena jejak digital sulit dihapus sepenuhnya.',
+          'Menghormati perbedaan suku, agama, ras, dan antargolongan (SARA) saat berinteraksi di ruang publik digital.',
+          'Bebas menyebarkan ujaran kebencian selama menggunakan akun anonim.',
+          'Mengunduh karya berbayar secara ilegal dan menjualnya kembali tanpa izin pencipta.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Kesadaran atas jejak digital dan sikap toleran terhadap keberagaman merupakan fondasi utama etika warga digital.'
+      },
+      {
+        number: 28,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Bentuk-Bentuk Cyberbullying (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Perundungan siber (cyberbullying) dapat terjadi dalam berbagai bentuk di platform digital remaja.',
+        prompt: 'Pilihlah DUA tindakan yang termasuk kategori cyberbullying!',
+        options: [
+          'Mengucilkan seseorang secara sengaja dari grup percakapan kelas disertai penyebaran rumor jahat tentang dirinya.',
+          'Mengirimkan pesan ancaman, hinaan, atau mengedit foto teman menjadi meme yang mempermalukan secara berulang.',
+          'Memberikan kritik yang sopan dan membangun terhadap hasil presentasi kelompok sesuai fakta.',
+          'Mengingatkan teman secara pribadi melalui pesan santun agar segera mengumpulkan tugas.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Pengucilan sosial digital, penyebaran rumor jahat, penghinaan, dan penyebaran meme memalukan merupakan bentuk nyata cyberbullying.'
+      },
+      {
+        number: 29,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Bahaya & Perlindungan dari Doksing (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Kasus doksing (doxing) sering menyasar pengguna internet yang kurang memperhatikan keamanan data pribadinya.',
+        prompt: 'Pilihlah DUA data pribadi sensitif yang TIDAK BOLEH disebarluaskan ke publik untuk mencegah doksing!',
+        options: [
+          'Nomor Induk Kependudukan (NIK), foto Kartu Keluarga/KTP, dan alamat rumah lengkap.',
+          'Nomor telepon pribadi, kata sandi akun, dan kode OTP perbankan/aplikasi.',
+          'Hobi membaca buku fiksi dan warna favorit.',
+          'Nama mata pelajaran yang dipelajari di sekolah.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'NIK, dokumen kependudukan, alamat rumah, nomor telepon, kata sandi, dan kode OTP adalah data pribadi rahasia yang wajib dilindungi.'
+      },
+      {
+        number: 30,
+        type: 'complex',
+        requiredCount: 2,
+        topic: 'Keamanan Digital & Empati Daring (PGK • Pilih 2 Jawaban Benar)',
+        stimulus: 'Saat melihat teman sekelas menjadi korban perundungan siber atau doksing di grup media sosial, sikap siswa lain sangat menentukan keamanan ruang digital.',
+        prompt: 'Pilihlah DUA tindakan positif sebagai bystander (saksi) yang bertanggung jawab!',
+        options: [
+          'Tidak ikut menyebarkan, menyukai, atau menertawakan unggahan perundungan maupun data pribadi korban.',
+          'Memberikan dukungan moral kepada korban dan melaporkan unggahan berbahaya tersebut kepada moderator/guru.',
+          'Ikut meneruskan tangkapan layar alamat rumah korban ke grup lain agar semakin viral.',
+          'Menyalahkan korban karena dianggap terlalu sensitif.'
+        ],
+        correctIndices: [0, 1],
+        explanation: 'Memutus rantai penyebaran konten berbahaya, mendukung korban, dan melaporkannya kepada pihak berwenang membantu menghentikan dampak cyberbullying dan doksing.'
+      },
 
-        // Acak urutan pengecoh
-        for (let i = distractors.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [distractors[i], distractors[j]] = [distractors[j], distractors[i]];
-        }
-
-        const desiredCorrectIdx = targetSlots[qIdx];
-        const newOptions = [];
-        let dPtr = 0;
-        for (let slot = 0; slot < 4; slot++) {
-          if (slot === desiredCorrectIdx) {
-            newOptions.push(correctText);
-          } else {
-            newOptions.push(distractors[dPtr++]);
+      // --- 31 - 35: BENAR / SALAH PER PERNYATAAN (5 SOAL) ---
+      {
+        number: 31,
+        type: 'tf',
+        topic: 'Dekomposisi, Abstraksi, dan Pengenalan Pola (Benar/Salah)',
+        stimulus: 'Penerapan tiga konsep berpikir komputasional dalam penyelesaian masalah sehari-hari.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan berikut!',
+        statements: [
+          {
+            text: 'Dekomposisi bertujuan menggabungkan banyak masalah kecil yang tidak berhubungan menjadi satu masalah raksasa.',
+            answer: false
+          },
+          {
+            text: 'Abstraksi membantu pemecah masalah berfokus pada informasi penting dan mengabaikan detail yang tidak relevan.',
+            answer: true
+          },
+          {
+            text: 'Pengenalan pola memungkinkan kita menggunakan solusi yang pernah berhasil pada masalah serupa sebelumnya.',
+            answer: true
           }
-        }
+        ],
+        explanation: '1) Salah, dekomposisi memecah masalah besar menjadi bagian kecil. 2) Benar. 3) Benar.'
+      },
+      {
+        number: 32,
+        type: 'tf',
+        topic: 'Flowchart / Diagram Alir Algoritma (Benar/Salah)',
+        stimulus: 'Sebuah flowchart dirancang untuk menghitung luas persegi panjang dengan rumus Luas = Panjang × Lebar.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan penyusunan flowchart tersebut!',
+        statements: [
+          {
+            text: 'Langkah memasukkan nilai Panjang dan Lebar digambarkan menggunakan simbol jajar genjang (Input/Output).',
+            answer: true
+          },
+          {
+            text: 'Langkah perhitungan rumus Luas = Panjang × Lebar digambarkan menggunakan simbol persegi panjang (Process).',
+            answer: true
+          },
+          {
+            text: 'Flowchart boleh dibuat tanpa garis penghubung berpanah karena pembaca dapat menebak sendiri urutannya.',
+            answer: false
+          }
+        ],
+        explanation: '1) Benar. 2) Benar. 3) Salah, garis alir (flowline) berpanah wajib digunakan untuk menunjukkan urutan eksekusi algoritma.'
+      },
+      {
+        number: 33,
+        type: 'tf',
+        topic: 'Kecerdasan Artifisial (AI) dan Prompt (Benar/Salah)',
+        stimulus: 'Pemanfaatan teknologi Kecerdasan Artifisial (AI) dan penulisan instruksi (prompt) dalam pembelajaran.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan berikut!',
+        statements: [
+          {
+            text: 'Semakin jelas konteks, batasan, dan format jawaban yang ditulis dalam prompt, semakin relevan hasil yang diberikan AI.',
+            answer: true
+          },
+          {
+            text: 'Informasi yang dihasilkan oleh AI tidak pernah mengandung kesalahan sehingga tidak perlu diperiksa ulang.',
+            answer: false
+          },
+          {
+            text: 'AI bekerja dengan cara mempelajari pola dari kumpulan data latih yang sangat besar.',
+            answer: true
+          }
+        ],
+        explanation: '1) Benar. 2) Salah, AI dapat mengalami halusinasi/kesalahan fakta sehingga tetap perlu diverifikasi. 3) Benar.'
+      },
+      {
+        number: 34,
+        type: 'tf',
+        topic: 'Hoaks dan Etika dalam Internet (Benar/Salah)',
+        stimulus: 'Literasi informasi dan etika berkomunikasi di ruang digital.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan berikut!',
+        statements: [
+          {
+            text: 'Mengecek tanggal terbit berita dan membandingkannya dengan media kredibel merupakan cara efektif menangkal hoaks.',
+            answer: true
+          },
+          {
+            text: 'Menggunakan kata-kata kasar dan merendahkan orang lain di kolom komentar diperbolehkan asalkan menggunakan nama samaran.',
+            answer: false
+          },
+          {
+            text: 'Mencantumkan sumber rujukan saat mengutip gambar atau tulisan dari internet merupakan wujud penghargaan hak cipta.',
+            answer: true
+          }
+        ],
+        explanation: '1) Benar. 2) Salah, netiket tetap berlaku bagi seluruh pengguna internet tanpa terkecuali. 3) Benar.'
+      },
+      {
+        number: 35,
+        type: 'tf',
+        topic: 'Cyberbullying dan Doksing (Benar/Salah)',
+        stimulus: 'Perlindungan diri dari ancaman kejahatan dan perundungan di ruang siber.',
+        prompt: 'Tentukan BENAR atau SALAH untuk setiap pernyataan mengenai cyberbullying dan doksing berikut!',
+        statements: [
+          {
+            text: 'Doksing adalah tindakan menyebarkan informasi pribadi seseorang (seperti alamat rumah atau nomor HP) ke publik tanpa izin.',
+            answer: true
+          },
+          {
+            text: 'Cyberbullying hanya terjadi apabila pelaku dan korban bertemu secara fisik di luar jaringan.',
+            answer: false
+          },
+          {
+            text: 'Menyimpan tangkapan layar (screenshot) pesan perundungan penting dilakukan sebagai barang bukti pelaporan.',
+            answer: true
+          }
+        ],
+        explanation: '1) Benar. 2) Salah, cyberbullying terjadi melalui media digital/internet (daring). 3) Benar.'
+      }
+    ];
 
-        return {
-          ...q,
-          options: newOptions,
-          correctIndex: desiredCorrectIdx
-        };
-      });
-    }
+    // =========================================================================
+    // STATE APLIKASI & KONFIGURASI SESI
+    // =========================================================================
+    const SESSIONS = {
+      session1: {
+        id: 'session1',
+        name: 'Sesi 1 • IPA',
+        headerTitle: 'ASAS Kelas IX • Sesi 1 (IPA)',
+        headerSubtitle: '40 Butir Soal Sesuai Kisi-Kisi • Durasi 2 Jam 15 Menit',
+        durationSeconds: (2 * 3600) + (15 * 60), // 2 Jam 15 Menit = 8100 detik
+        durationLabel: '2 jam 15 menit',
+        questions: ipaQuestionsData,
+        resultSummary: 'Anda telah menyelesaikan seluruh 40 butir soal Sesi 1 (Ilmu Pengetahuan Alam) sesuai kisi-kisi ASAS Kelas IX. Berikut adalah rincian pencapaian Anda:'
+      },
+      session2: {
+        id: 'session2',
+        name: 'Sesi 2 • Informatika',
+        headerTitle: 'ASAS Kelas IX • Sesi 2 (Informatika)',
+        headerSubtitle: '35 Butir Soal Materi TIK • Durasi 1 Jam 15 Menit',
+        durationSeconds: (1 * 3600) + (15 * 60), // 1 Jam 15 Menit = 4500 detik
+        durationLabel: '1 jam 15 menit',
+        questions: informatikaQuestionsData,
+        resultSummary: 'Anda telah menyelesaikan seluruh 35 butir soal Sesi 2 (Informatika / TIK) sesuai materi ASAS Kelas IX. Berikut adalah rincian pencapaian Anda:'
+      }
+    };
 
-    let questionsData = buildRandomizedQuestions();
-
-    // ================= STATE APLIKASI & KEAMANAN =================
+    let activeSessionKey = 'session1';
+    let questionsData = SESSIONS.session1.questions;
     let currentIndex = 0;
-    let questionStatus = new Array(questionsData.length).fill(null);
-    let tempSingleSelection = null;
+    let questionStatus = [];
 
-    // State Timer Ujian: 1 jam 15 menit = (1 * 3600) + (15 * 60) = 4500 detik
-    const EXAM_DURATION_SECONDS = (1 * 3600) + (15 * 60);
-    let remainingSeconds = EXAM_DURATION_SECONDS;
+    // State sementara untuk soal yang sedang aktif
+    let tempSingleSelection = null;
+    let tempComplexSelections = [];
+    let tempTfSelections = [null, null, null];
+
+    // State Timer
+    let remainingSeconds = 0;
     let timerInterval = null;
 
-    // ================= REFERENSI ELEMEN DOM =================
-    const welcomeScreen = document.getElementById('welcome-screen');
+    // =========================================================================
+    // REFERENSI ELEMEN DOM
+    // =========================================================================
+    const headerTitle = document.getElementById('header-title');
+    const headerSubtitle = document.getElementById('header-subtitle');
+
+    const pageHome = document.getElementById('page-home');
+    const pageSession1Intro = document.getElementById('page-session1-intro');
+    const pageSession2Intro = document.getElementById('page-session2-intro');
     const quizScreen = document.getElementById('quiz-screen');
     const resultScreen = document.getElementById('result-screen');
     const statsBar = document.getElementById('stats-bar');
@@ -924,16 +1715,25 @@
 
     const questionNavGrid = document.getElementById('question-nav-grid');
     const qNumberBadge = document.getElementById('q-number-badge');
-    const qChapterBadge = document.getElementById('q-chapter-badge');
+    const qTypeBadge = document.getElementById('q-type-badge');
     const qTopicBadge = document.getElementById('q-topic-badge');
     const qStimulusBox = document.getElementById('q-stimulus-box');
     const qPrompt = document.getElementById('q-prompt');
     const optionsContainer = document.getElementById('options-container');
 
-    const btnStart = document.getElementById('btn-start');
+    // Tombol Navigasi Antarhalaman
+    const btnGoSession1 = document.getElementById('btn-go-session1');
+    const btnGoSession2 = document.getElementById('btn-go-session2');
+    const btnBackHome1 = document.getElementById('btn-back-home-1');
+    const btnBackHome2 = document.getElementById('btn-back-home-2');
+    const btnStartSession1 = document.getElementById('btn-start-session1');
+    const btnStartSession2 = document.getElementById('btn-start-session2');
+
+    // Tombol Navigasi Kuis & Hasil
     const btnPrevUnanswered = document.getElementById('btn-prev-unanswered');
     const btnNextUnanswered = document.getElementById('btn-next-unanswered');
-    const btnRestart = document.getElementById('btn-restart');
+    const btnRetrySession = document.getElementById('btn-retry-session');
+    const btnBackHomeResult = document.getElementById('btn-back-home-result');
 
     // Elemen Modal Popup
     const feedbackModal = document.getElementById('feedback-modal');
@@ -943,7 +1743,48 @@
     const modalBody = document.getElementById('modal-body');
     const btnModalContinue = document.getElementById('btn-modal-continue');
 
-    // ================= FUNGSI PEMBANTU STATISTIK & NAVIGASI =================
+    // =========================================================================
+    // NAVIGASI ANTARHALAMAN (HALAMAN 1, HALAMAN 2, HALAMAN 3, KUIS, HASIL)
+    // =========================================================================
+    function hideAllScreens() {
+      pageHome.classList.add('hidden');
+      pageSession1Intro.classList.add('hidden');
+      pageSession2Intro.classList.add('hidden');
+      quizScreen.classList.add('hidden');
+      resultScreen.classList.add('hidden');
+      statsBar.classList.add('hidden');
+    }
+
+    function showHomePage() {
+      stopExamTimer();
+      hideAllScreens();
+      headerTitle.textContent = 'ASAS Kelas IX • IPA & Informatika';
+      headerSubtitle.textContent = 'SMP Negeri 86 Jakarta • Latihan Terpadu Semester Ganjil';
+      pageHome.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showSession1Intro() {
+      stopExamTimer();
+      hideAllScreens();
+      headerTitle.textContent = 'Halaman 2 • Sesi 1 (Mapel IPA)';
+      headerSubtitle.textContent = 'Pembahasan Materi & Persiapan Latihan (Durasi 2 Jam 15 Menit)';
+      pageSession1Intro.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showSession2Intro() {
+      stopExamTimer();
+      hideAllScreens();
+      headerTitle.textContent = 'Halaman 3 • Sesi 2 (Mapel Informatika)';
+      headerSubtitle.textContent = 'Pembahasan Materi & Persiapan Latihan (Durasi 1 Jam 15 Menit)';
+      pageSession2Intro.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // FUNGSI PEMBANTU STATISTIK, TIMER, & NAVIGASI SOAL
+    // =========================================================================
     function getStats() {
       let correct = 0;
       let wrong = 0;
@@ -970,7 +1811,6 @@
       statUnanswered.textContent = unanswered;
     }
 
-    // Format detik ke JJ:MM:DD (contoh: 01:15:00)
     function formatTime(totalSec) {
       const hrs = Math.floor(totalSec / 3600);
       const mins = Math.floor((totalSec % 3600) / 60);
@@ -989,9 +1829,9 @@
       }
     }
 
-    function startExamTimer() {
+    function startExamTimer(durationSec) {
       stopExamTimer();
-      remainingSeconds = EXAM_DURATION_SECONDS;
+      remainingSeconds = durationSec;
       statTimer.textContent = formatTime(remainingSeconds);
 
       timerInterval = setInterval(() => {
@@ -1017,11 +1857,12 @@
       }
       updateStatsUI();
 
+      const sessionObj = SESSIONS[activeSessionKey];
       showModal({
         mode: 'wrong',
         badgeText: 'WAKTU HABIS',
         titleText: 'Waktu Ujian Telah Berakhir!',
-        bodyHtml: '<p>Durasi ujian <strong>1 jam 15 menit</strong> telah habis. Seluruh jawaban Anda telah dikumpulkan secara otomatis.</p>',
+        bodyHtml: `<p>Durasi ujian <strong>${sessionObj.durationLabel}</strong> untuk <strong>${sessionObj.name}</strong> telah habis. Seluruh jawaban Anda telah dikumpulkan secara otomatis.</p>`,
         buttonText: 'Lihat Rekapitulasi Hasil →',
         onClose: () => {
           showFinalResult();
@@ -1029,7 +1870,6 @@
       });
     }
 
-    // Mencari indeks soal belum dijawab sebelum currentIndex
     function findPrevUnansweredIndex(fromIdx) {
       for (let i = fromIdx - 1; i >= 0; i--) {
         if (questionStatus[i] === null) return i;
@@ -1037,7 +1877,6 @@
       return -1;
     }
 
-    // Mencari indeks soal belum dijawab setelah currentIndex (melingkar jika di ujung)
     function findNextUnansweredIndex(fromIdx) {
       for (let i = fromIdx + 1; i < questionsData.length; i++) {
         if (questionStatus[i] === null) return i;
@@ -1048,7 +1887,6 @@
       return -1;
     }
 
-    // Render grid tombol nomor 1-40 (Soal yang sudah dijawab dikunci permanen / disabled)
     function renderNavGrid() {
       questionNavGrid.innerHTML = '';
       questionsData.forEach((q, idx) => {
@@ -1077,9 +1915,10 @@
       });
     }
 
-    // ================= RENDER SOAL AKTIF =================
+    // =========================================================================
+    // RENDER SOAL AKTIF
+    // =========================================================================
     function loadQuestion(index) {
-      // Pastikan hanya soal yang belum dijawab yang dapat dibuka
       if (questionStatus[index] !== null) {
         const nextIdx = findNextUnansweredIndex(index);
         if (nextIdx === -1) {
@@ -1091,20 +1930,29 @@
 
       currentIndex = index;
       const q = questionsData[currentIndex];
+
       tempSingleSelection = null;
+      tempComplexSelections = [];
+      tempTfSelections = [null, null, null];
 
       updateStatsUI();
       renderNavGrid();
 
-      // Atur status tombol navigasi soal yang belum dijawab
       const prevIdx = findPrevUnansweredIndex(currentIndex);
       const nextIdx = findNextUnansweredIndex(currentIndex);
       btnPrevUnanswered.disabled = (prevIdx === -1);
       btnNextUnanswered.disabled = (nextIdx === -1 || nextIdx === currentIndex);
 
-      qNumberBadge.textContent = `Soal ${q.number}/${questionsData.length}`;
-      qChapterBadge.textContent = q.chapter;
+      qNumberBadge.textContent = `Soal ${q.number} dari ${questionsData.length}`;
       qTopicBadge.textContent = q.topic;
+
+      if (q.type === 'single') {
+        qTypeBadge.textContent = 'Pilihan Ganda';
+      } else if (q.type === 'complex') {
+        qTypeBadge.textContent = `Pilihan Ganda Kompleks (Pilih ${q.requiredCount})`;
+      } else {
+        qTypeBadge.textContent = 'Benar / Salah per Pernyataan';
+      }
 
       if (q.stimulus && q.stimulus.trim() !== '') {
         qStimulusBox.textContent = q.stimulus;
@@ -1115,7 +1963,15 @@
       }
 
       qPrompt.textContent = q.prompt;
-      renderSingleOptions(q);
+      optionsContainer.innerHTML = '';
+
+      if (q.type === 'single') {
+        renderSingleOptions(q);
+      } else if (q.type === 'complex') {
+        renderComplexOptions(q);
+      } else if (q.type === 'tf') {
+        renderTrueFalseOptions(q);
+      }
     }
 
     function renderSingleOptions(q) {
@@ -1147,7 +2003,95 @@
       });
     }
 
-    // ================= POPUP MODAL (HIJAU BENAR / MERAH SALAH) =================
+    function renderComplexOptions(q) {
+      optionsContainer.innerHTML = '';
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isSelected = tempComplexSelections.includes(idx);
+
+        btn.className = `w-full text-left p-4 rounded-xl border-2 border-black flex items-start gap-3 transition-colors cursor-pointer ${
+          isSelected ? 'bg-black text-white font-semibold' : 'bg-white text-black hover:bg-neutral-100'
+        }`;
+
+        btn.innerHTML = `
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg border-2 ${
+            isSelected ? 'border-white bg-white text-black' : 'border-black bg-white text-black'
+          } text-xs font-extrabold shrink-0 mt-0.5">${isSelected ? '✓' : letters[idx]}</span>
+          <span class="text-sm sm:text-base leading-relaxed">${optText}</span>
+        `;
+
+        btn.addEventListener('click', () => {
+          if (tempComplexSelections.includes(idx)) {
+            tempComplexSelections = tempComplexSelections.filter(item => item !== idx);
+          } else {
+            tempComplexSelections.push(idx);
+          }
+          renderComplexOptions(q);
+          if (tempComplexSelections.length === q.requiredCount) {
+            handleSubmitAnswer();
+          }
+        });
+
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function renderTrueFalseOptions(q) {
+      optionsContainer.innerHTML = '';
+      q.statements.forEach((stmt, idx) => {
+        const row = document.createElement('div');
+        row.className = 'p-4 rounded-xl border-2 border-black bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-4';
+
+        const textDiv = document.createElement('div');
+        textDiv.className = 'text-sm sm:text-base leading-relaxed font-medium';
+        textDiv.innerHTML = `<span class="font-extrabold mr-1.5">${idx + 1}.</span> ${stmt.text}`;
+
+        const btnGroup = document.createElement('div');
+        btnGroup.className = 'flex items-center gap-2 shrink-0';
+
+        const btnTrue = document.createElement('button');
+        btnTrue.type = 'button';
+        btnTrue.textContent = 'BENAR';
+        const isTrueSelected = tempTfSelections[idx] === true;
+        btnTrue.className = `px-4 py-2 rounded-lg border-2 border-black text-xs font-extrabold cursor-pointer transition-colors ${
+          isTrueSelected ? 'bg-black text-white' : 'bg-white text-black hover:bg-neutral-100'
+        }`;
+        btnTrue.addEventListener('click', () => {
+          tempTfSelections[idx] = true;
+          renderTrueFalseOptions(q);
+          if (!tempTfSelections.includes(null)) {
+            handleSubmitAnswer();
+          }
+        });
+
+        const btnFalse = document.createElement('button');
+        btnFalse.type = 'button';
+        btnFalse.textContent = 'SALAH';
+        const isFalseSelected = tempTfSelections[idx] === false;
+        btnFalse.className = `px-4 py-2 rounded-lg border-2 border-black text-xs font-extrabold cursor-pointer transition-colors ${
+          isFalseSelected ? 'bg-black text-white' : 'bg-white text-black hover:bg-neutral-100'
+        }`;
+        btnFalse.addEventListener('click', () => {
+          tempTfSelections[idx] = false;
+          renderTrueFalseOptions(q);
+          if (!tempTfSelections.includes(null)) {
+            handleSubmitAnswer();
+          }
+        });
+
+        btnGroup.appendChild(btnTrue);
+        btnGroup.appendChild(btnFalse);
+        row.appendChild(textDiv);
+        row.appendChild(btnGroup);
+        optionsContainer.appendChild(row);
+      });
+    }
+
+    // =========================================================================
+    // POPUP MODAL (HIJAU BENAR / MERAH SALAH)
+    // =========================================================================
     function showModal({ mode, badgeText, titleText, bodyHtml, buttonText, onClose }) {
       modalCard.className = 'w-full max-w-lg rounded-2xl border-4 p-6 sm:p-7 shadow-2xl transition-all';
       modalBadge.className = 'px-3 py-1 rounded-lg text-xs sm:text-sm font-extrabold uppercase tracking-wider';
@@ -1178,17 +2122,38 @@
       };
     }
 
-    // ================= PEMERIKSAAN & PENGUNCIAN JAWABAN =================
+    // =========================================================================
+    // PEMERIKSAAN & PENGUNCIAN JAWABAN
+    // =========================================================================
     function handleSubmitAnswer() {
       const q = questionsData[currentIndex];
-      const letters = ['A', 'B', 'C', 'D'];
+      const letters = ['A', 'B', 'C', 'D', 'E'];
 
-      if (tempSingleSelection === null) return;
+      let isCorrect = false;
+      let correctAnswerText = '';
 
-      const isCorrect = (tempSingleSelection === q.correctIndex);
-      const correctAnswerText = `${letters[q.correctIndex]}. ${q.options[q.correctIndex]}`;
+      if (q.type === 'single') {
+        if (tempSingleSelection === null) return;
+        isCorrect = (tempSingleSelection === q.correctIndex);
+        correctAnswerText = `${letters[q.correctIndex]}. ${q.options[q.correctIndex]}`;
+      } else if (q.type === 'complex') {
+        if (tempComplexSelections.length !== q.requiredCount) return;
+        const sortedUser = [...tempComplexSelections].sort((a, b) => a - b);
+        const sortedCorrect = [...q.correctIndices].sort((a, b) => a - b);
+        isCorrect = (
+          sortedUser.length === sortedCorrect.length &&
+          sortedUser.every((val, i) => val === sortedCorrect[i])
+        );
+        correctAnswerText = sortedCorrect.map(i => `${letters[i]}. ${q.options[i]}`).join('<br>');
+      } else if (q.type === 'tf') {
+        if (tempTfSelections.includes(null)) return;
+        isCorrect = q.statements.every((stmt, idx) => tempTfSelections[idx] === stmt.answer);
+        correctAnswerText = q.statements
+          .map((stmt, idx) => `${idx + 1}. <strong>${stmt.answer ? 'BENAR' : 'SALAH'}</strong>`)
+          .join(' &nbsp;|&nbsp; ');
+      }
 
-      // Kunci permanen jawaban soal ini agar tidak bisa diubah atau dibuka kembali
+      // Kunci permanen jawaban soal ini
       questionStatus[currentIndex] = { isCorrect };
       updateStatsUI();
       renderNavGrid();
@@ -1219,38 +2184,58 @@
       });
     }
 
-    // ================= TAMPILKAN HASIL AKHIR =================
-    function showFinalResult(customSummary) {
+    // =========================================================================
+    // MULAI SESI KUIS & TAMPILKAN HASIL AKHIR
+    // =========================================================================
+    function startSessionQuiz(sessionKey) {
+      activeSessionKey = sessionKey;
+      const sessionObj = SESSIONS[sessionKey];
+
+      questionsData = sessionObj.questions;
+      questionStatus = new Array(questionsData.length).fill(null);
+      currentIndex = 0;
+
+      hideAllScreens();
+      headerTitle.textContent = sessionObj.headerTitle;
+      headerSubtitle.textContent = sessionObj.headerSubtitle;
+
+      quizScreen.classList.remove('hidden');
+      statsBar.classList.remove('hidden');
+
+      startExamTimer(sessionObj.durationSeconds);
+      loadQuestion(0);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function showFinalResult() {
       stopExamTimer();
+      const sessionObj = SESSIONS[activeSessionKey];
       const { correct, wrong } = getStats();
       const score = Math.round((correct / questionsData.length) * 100);
 
-      quizScreen.classList.add('hidden');
+      hideAllScreens();
       resultScreen.classList.remove('hidden');
 
-      const summaryParagraph = resultScreen.querySelector('p');
-      if (customSummary && summaryParagraph) {
-        summaryParagraph.textContent = customSummary;
-      } else if (summaryParagraph) {
-        summaryParagraph.textContent = 'Anda telah menyelesaikan seluruh 40 butir soal pemahaman bacaan materi Sepak Bola/Futsal, Bola Voli, Bola Basket, Bulu Tangkis, dan Pencak Silat (Bab 1 & Bab 2). Berikut adalah rincian hasil Anda:';
-      }
-
+      document.getElementById('result-badge').textContent = `${sessionObj.name} Selesai`;
+      document.getElementById('result-title').textContent = `Rekapitulasi Hasil ${sessionObj.name}`;
+      document.getElementById('result-summary').textContent = sessionObj.resultSummary;
+      document.getElementById('final-total').textContent = questionsData.length;
       document.getElementById('final-correct').textContent = correct;
       document.getElementById('final-wrong').textContent = wrong;
       document.getElementById('final-score').textContent = score;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // ================= EVENT LISTENERS =================
-    btnStart.addEventListener('click', () => {
-      questionsData = buildRandomizedQuestions();
-      questionStatus = new Array(questionsData.length).fill(null);
+    // =========================================================================
+    // EVENT LISTENERS
+    // =========================================================================
+    btnGoSession1.addEventListener('click', showSession1Intro);
+    btnGoSession2.addEventListener('click', showSession2Intro);
+    btnBackHome1.addEventListener('click', showHomePage);
+    btnBackHome2.addEventListener('click', showHomePage);
 
-      welcomeScreen.classList.add('hidden');
-      quizScreen.classList.remove('hidden');
-      statsBar.classList.remove('hidden');
-      startExamTimer();
-      loadQuestion(0);
-    });
+    btnStartSession1.addEventListener('click', () => startSessionQuiz('session1'));
+    btnStartSession2.addEventListener('click', () => startSessionQuiz('session2'));
 
     btnPrevUnanswered.addEventListener('click', () => {
       const prevIdx = findPrevUnansweredIndex(currentIndex);
@@ -1266,17 +2251,15 @@
       }
     });
 
-    btnRestart.addEventListener('click', () => {
-      stopExamTimer();
-      questionsData = buildRandomizedQuestions();
-      questionStatus = new Array(questionsData.length).fill(null);
-      currentIndex = 0;
-      remainingSeconds = EXAM_DURATION_SECONDS;
-      statTimer.textContent = formatTime(remainingSeconds);
-      resultScreen.classList.add('hidden');
-      statsBar.classList.add('hidden');
-      welcomeScreen.classList.remove('hidden');
+    btnRetrySession.addEventListener('click', () => {
+      if (activeSessionKey === 'session1') {
+        showSession1Intro();
+      } else {
+        showSession2Intro();
+      }
     });
+
+    btnBackHomeResult.addEventListener('click', showHomePage);
   </script>
 </body>
 </html>
