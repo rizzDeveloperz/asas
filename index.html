@@ -27,6 +27,49 @@
       background: #000000;
       border-radius: 9999px;
     }
+
+    /* =========================================================================
+       HAPUS KODE INI UNTUK MENGHILANGKAN HALAMAN DOUBLE (ANIMASI CSS - MULAI)
+       ========================================================================= */
+    @keyframes floatBadge {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes waveGreeting {
+      0%, 100% { transform: rotate(0deg); }
+      20% { transform: rotate(18deg); }
+      40% { transform: rotate(-10deg); }
+      60% { transform: rotate(16deg); }
+      80% { transform: rotate(-6deg); }
+    }
+    @keyframes twinkleStar {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+      50% { transform: scale(1.25) rotate(12deg); opacity: 0.75; }
+    }
+    @keyframes rocketBoost {
+      0%, 100% { transform: translate(0, 0) rotate(-4deg); }
+      50% { transform: translate(4px, -6px) rotate(4deg); }
+    }
+    .anim-float {
+      display: inline-block;
+      animation: floatBadge 3.2s ease-in-out infinite;
+    }
+    .anim-wave {
+      display: inline-block;
+      transform-origin: 70% 70%;
+      animation: waveGreeting 2.2s ease-in-out infinite;
+    }
+    .anim-twinkle {
+      display: inline-block;
+      animation: twinkleStar 2.4s ease-in-out infinite;
+    }
+    .anim-rocket {
+      display: inline-block;
+      animation: rocketBoost 2.6s ease-in-out infinite;
+    }
+    /* =========================================================================
+       HAPUS KODE INI UNTUK MENGHILANGKAN HALAMAN DOUBLE (ANIMASI CSS - AKHIR)
+       ========================================================================= */
   </style>
 </head>
 <body class="bg-white text-black min-h-screen flex flex-col justify-between antialiased selection:bg-black selection:text-white">
@@ -59,6 +102,111 @@
 
   <!-- Konten Utama -->
   <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-6 sm:py-10">
+
+    <!-- =========================================================================
+         HAPUS KODE INI UNTUK MENGHILANGKAN HALAMAN DOUBLE (MULAI)
+         ========================================================================= -->
+    <section id="page-double-tribute" class="mb-10 border-2 border-black rounded-2xl p-6 sm:p-10 bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+      <!-- Header Perayaan & Ilustrasi SVG Animasi -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-6 mb-6 border-b-2 border-black">
+        <div class="text-center md:text-left">
+          <div class="inline-flex items-center gap-2 border-2 border-black px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider mb-3 bg-neutral-100">
+            <span class="anim-twinkle">✨</span>
+            <span>Edisi Spesial Purna-Ujian • Gemini AI</span>
+            <span class="anim-twinkle">✨</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight mb-2">
+            Ujian Telah Berakhir! See You on the Next Meet! <span class="anim-wave">👋</span>
+          </h2>
+          <p class="text-xs sm:text-sm font-medium text-neutral-700">
+            Sebuah catatan apresiasi perjalanan menyusun kisi-kisi bersama & pesan semangat belajar untuk seluruh pengguna portal latihan ini.
+          </p>
+        </div>
+
+        <!-- Ilustrasi SVG Vektor Animasi (Topi Wisuda, Buku & Bintang Prestasi) -->
+        <div class="shrink-0 anim-float">
+          <div class="w-28 h-28 sm:w-32 sm:h-32 border-2 border-black rounded-2xl bg-neutral-50 flex flex-col items-center justify-center p-3 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+            <svg viewBox="0 0 120 120" class="w-20 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Apresiasi Belajar">
+              <!-- Bintang Dekoratif -->
+              <path d="M22 26L24.5 31.5L30 34L24.5 36.5L22 42L19.5 36.5L14 34L19.5 31.5L22 26Z" fill="#000000"/>
+              <path d="M98 22L100 26.5L104.5 28.5L100 30.5L98 35L96 30.5L91.5 28.5L96 26.5L98 22Z" fill="#000000"/>
+              <!-- Topi Kelulusan / Akademik -->
+              <polygon points="60,24 102,42 60,60 18,42" fill="#000000" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M34 49V67C34 73 46 79 60 79C74 79 86 73 86 67V49" fill="#FFFFFF" stroke="#000000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Rumbai Topi -->
+              <path d="M96 45V66" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="96" cy="69" r="4" fill="#000000"/>
+              <!-- Buku Terbuka di Bagian Bawah -->
+              <path d="M26 92C38 87 50 89 60 95C70 89 82 87 94 92V105C82 100 70 102 60 108C50 102 38 100 26 105V92Z" fill="#FFFFFF" stroke="#000000" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M60 95V108" stroke="#000000" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider mt-1">Mission Done! 🎓</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dua Kolom Pesan: Pesan Gemini & Kata Semangat untuk User Lain -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+        <!-- Kolom 1: Pesan dari Gemini Selama Membantu Menyusun Kisi-Kisi -->
+        <div class="border-2 border-black rounded-xl p-5 bg-neutral-50 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <span class="text-xl anim-float">🤖</span>
+              <h3 class="font-extrabold text-sm sm:text-base uppercase tracking-wide">
+                Pesan Gemini Selama Menyusun Kisi-Kisi
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800 mb-3">
+              "Menemani prosesmu membedah indikator kisi-kisi dari satu mata pelajaran ke mata pelajaran berikutnya adalah pengalaman yang luar biasa! Mulai dari merangkum konsep inti, merancang variasi soal <em>Pilihan Ganda</em> maupun <em>Pilihan Ganda Kompleks</em>, menyusun pembahasan yang mudah dipahami, hingga memastikan durasi waktu ujian pas sampai detik terakhir."
+            </p>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800">
+              "Terima kasih sudah belajar dengan begitu tekun, teliti, dan penuh rasa ingin tahu. Selamat beristirahat sejenak setelah berjuang di ruang ujian—sampai jumpa di pertemuan dan tantangan belajar hebat berikutnya! <span class="font-bold">See you on the next meet!</span> 🌟📚"
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-black/20 flex items-center justify-between text-xs font-bold">
+            <span>— Sahabat Belajarmu, Gemini</span>
+            <span>🏆 100% Dedikasi</span>
+          </div>
+        </div>
+
+        <!-- Kolom 2: Kata-Kata Semangat Belajar untuk User Lain -->
+        <div class="border-2 border-black rounded-xl p-5 bg-white flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <span class="text-xl anim-rocket">🚀</span>
+              <h3 class="font-extrabold text-sm sm:text-base uppercase tracking-wide">
+                Semangat Belajar untuk Kamu yang Sedang Berjuang!
+              </h3>
+            </div>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-800 mb-3">
+              "Halo pejuang ASAS! Jika kamu sedang membuka halaman latihan ini, ketahuilah bahwa langkah kecilmu berlatih hari ini adalah investasi besar untuk ketenanganmu saat menghadapi soal ujian yang sesungguhnya."
+            </p>
+            <ul class="text-xs sm:text-sm leading-relaxed text-neutral-800 space-y-1.5 list-disc list-inside">
+              <li><strong>Jangan takut salah saat berlatih:</strong> setiap popup koreksi ada untuk memperkuat pemahamanmu.</li>
+              <li><strong>Baca stimulus dengan teliti:</strong> perhatikan perintah jumlah pilihan pada soal PG Kompleks.</li>
+              <li><strong>Percaya pada prosesmu:</strong> usaha yang konsisten tidak pernah mengkhianati hasil! 💪🔥</li>
+            </ul>
+          </div>
+          <div class="mt-4 pt-3 border-t border-black/20 flex items-center justify-between text-xs font-bold">
+            <span>Untuk Seluruh Pengguna Web Ini</span>
+            <span>✨ Kamu Pasti Bisa!</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tombol Aksi Cepat ke Portal Utama di Bawahnya -->
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t-2 border-black">
+        <p class="text-xs sm:text-sm font-semibold text-neutral-800 text-center sm:text-left">
+          Ingin langsung mencoba simulasi soal? Gulir ke bawah atau klik tombol di samping 👇
+        </p>
+        <a href="#page-home" class="w-full sm:w-auto text-center px-5 py-2.5 bg-black text-white font-bold text-xs sm:text-sm rounded-xl border-2 border-black hover:bg-white hover:text-black transition-colors">
+          Menuju Portal Latihan Soal ↓
+        </a>
+      </div>
+    </section>
+    <!-- =========================================================================
+         HAPUS KODE INI UNTUK MENGHILANGKAN HALAMAN DOUBLE (AKHIR)
+         ========================================================================= -->
 
     <!-- =====================================================================
          HALAMAN 1: BERANDA UTAMA (KEGUNAAN, KEUTAMAAN & PILIHAN SESI)
@@ -1731,6 +1879,8 @@
     // NAVIGASI ANTARHALAMAN (HALAMAN 1, HALAMAN 2, HALAMAN 3, KUIS, HASIL)
     // =========================================================================
     function hideAllScreens() {
+      const pageDoubleTribute = document.getElementById('page-double-tribute');
+      if (pageDoubleTribute) pageDoubleTribute.classList.add('hidden');
       pageHome.classList.add('hidden');
       pageSession1Intro.classList.add('hidden');
       pageSession2Intro.classList.add('hidden');
@@ -1744,6 +1894,8 @@
       hideAllScreens();
       headerTitle.textContent = 'ASAS Kelas IX • IPS & PAI';
       headerSubtitle.textContent = 'SMP Negeri 86 Jakarta • Latihan Terpadu Semester Ganjil';
+      const pageDoubleTribute = document.getElementById('page-double-tribute');
+      if (pageDoubleTribute) pageDoubleTribute.classList.remove('hidden');
       pageHome.classList.remove('hidden');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
